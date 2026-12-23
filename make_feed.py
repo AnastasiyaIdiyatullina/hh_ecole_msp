@@ -3,15 +3,18 @@
 Запуск: python3 make_feed.py [домен] [папка]     по умолчанию ecole.kz и текущая папка
 Результат: feed_<домен>.xml и feed_<домен>.xlsx (таблица для проверки, нужен openpyxl).
 Курсы с пометкой «Программа дорабатывается» (без цены на странице) идут с available="false".
+Ещё собирается feed_<домен>_meta.xml (RSS для каталога Meta) и папка img_<домен> с квадратными
+картинками 1080x1080: обложки на сайте меньше 500x500. Адрес картинок задаёт PUBLIC.
 Файлы переписываются, только если данные изменились. Если страницы не читаются или курсов стало
 заметно меньше, скрипт завершается с ошибкой и оставляет прежний фид."""
-import os, re, sys, json, html, time, datetime, urllib.request
+import os, re, sys, json, io, hashlib, html, time, datetime, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from xml.sax.saxutils import escape
 
 DOMAIN = sys.argv[1] if len(sys.argv) > 1 else 'ecole.kz'
 OUT = sys.argv[2] if len(sys.argv) > 2 else '.'
 BASE = 'https://' + DOMAIN
+PUBLIC = 'https://anastasiyaidiyatullina.github.io/hh_ecole_msp'   # где опубликована папка docs
 SCHOOLS = ['cosmetology-school', 'massage-school', 'manicure-school', 'browmaker-lashmaker', 'makeup-school',
            'barber-school', 'tatu-i-permanent', 'style-school', 'sewing-school', 'beauty-marketing']
 BUNDLE = 'programm-beauty-specialist'   # абонемент: одна и та же страница во всех школах
@@ -87,6 +90,41 @@ def table(rows, path):
     ws.row_dimensions[1].height = 32; ws.freeze_panes = 'D2'; ws.auto_filter.ref = ws.dimensions
     wb.save(path)
 
+def square(url, folder):
+    """Обложка целиком на размытом фоне из неё же. Имя файла зависит от исходной картинки."""
+    from PIL import Image, ImageFilter
+    path = os.path.join(folder, hashlib.md5(url.encode()).hexdigest()[:16] + '.jpg')
+    if not os.path.exists(path):
+        rq = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        src = Image.open(io.BytesIO(urllib.request.urlopen(rq, timeout=40).read())).convert('RGBA')
+        im = Image.new('RGB', src.size, 'white'); im.paste(src, mask=src.getchannel('A'))
+        S = 1080; w, h = im.size
+        k = S / min(w, h); bg = im.resize((max(S, round(w * k)), max(S, round(h * k))))
+        x, y = (bg.width - S) // 2, (bg.height - S) // 2
+        bg = bg.crop((x, y, x + S, y + S)).filter(ImageFilter.GaussianBlur(45))
+        k = S / max(w, h); fg = im.resize((round(w * k), round(h * k)), Image.LANCZOS)
+        bg.paste(fg, ((S - fg.width) // 2, (S - fg.height) // 2)); bg.save(path, quality=88)
+    return os.path.basename(path)
+
+def meta(rows, name):
+    folder = os.path.join(OUT, 'img_' + DOMAIN.replace('.', '_')); os.makedirs(folder, exist_ok=True)
+    with ThreadPoolExecutor(6) as ex: pics = list(ex.map(lambda r: square(r['picture'], folder), rows))
+    x = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">', '  <channel>',
+         '    <title>Академия Эколь</title>', f'    <link>{BASE}</link>', '    <description>Курсы Академии красоты Эколь</description>']
+    for r, pic in zip(rows, pics):
+        sale = r['old'] > r['price']
+        f = [('id', r['id']), ('title', r['title'][:200]), ('description', r['text'][:5000]),
+             ('availability', 'out of stock' if r['wip'] else 'in stock'), ('condition', 'new'),
+             ('price', f"{r['old'] if sale else r['price']} KZT")] + ([('sale_price', f"{r['price']} KZT")] if sale else []) + [
+             ('link', r['url']), ('image_link', f'{PUBLIC}/{os.path.basename(folder)}/{pic}'), ('brand', 'Академия Эколь'),
+             ('product_type', r['school']), ('custom_label_0', 'Абонемент' if r['bundle'] else 'Профессия' if r['is_prof'] else 'Курс')]
+        if r['month']: f.append(('custom_label_1', f"{r['month']} ₸/мес"))
+        x += ['    <item>'] + [f'      <g:{k}>{escape(v)}</g:{k}>' for k, v in f] + ['    </item>']
+    text = '\n'.join(x + ['  </channel>', '</rss>', ''])
+    path = name + '_meta.xml'
+    if not os.path.exists(path) or open(path, encoding='utf8').read() != text:
+        open(path, 'w', encoding='utf8').write(text); print('обновлён', path)
+
 def safe_parse(url):
     try:
         r = parse(url)
@@ -136,6 +174,7 @@ def main():
     if len(out) < max(1, 0.9 * prev.count('<offer ')):
         sys.exit(f'Собрано {len(out)} офферов, было {prev.count("<offer ")}: фид не перезаписан')
     strip = lambda s: re.sub(r'<yml_catalog date="[^"]*">', '', s)
+    meta(out, name)
     if strip(xml) == strip(prev): return print(f'{len(out)} офферов, изменений нет')
     open(name + '.xml', 'w', encoding='utf8').write(xml)
     table(out, name + '.xlsx')
