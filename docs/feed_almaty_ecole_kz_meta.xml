@@ -1377,5 +1377,85 @@
       <g:custom_label_0>Абонемент</g:custom_label_0>
       <g:custom_label_1>109300 ₸/мес</g:custom_label_1>
     </item>
+    <item>
+      <g:id>abc9fe22-650b-0ffe-45d1-68dd55138d66-card</g:id>
+      <g:title>Профессия «Косметолог-эстетист (без мед. образования)»</g:title>
+      <g:description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала понять логику работы с кожей и безопасность процедур, затем поставить руку на практических занятиях и только после — выходить к клиентам</g:description>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>633400 KZT</g:price>
+      <g:sale_price>253300 KZT</g:sale_price>
+      <g:link>https://almaty.ecole.kz/cosmetology-school/programm-professiya-kosmetolog-estetist</g:link>
+      <g:image_link>https://anastasiyaidiyatullina.github.io/hh_ecole_msp/cards_almaty/cosmetologist.jpg</g:image_link>
+      <g:brand>Академия Эколь</g:brand>
+      <g:product_type>Школа косметологии</g:product_type>
+      <g:custom_label_0>Профессия</g:custom_label_0>
+      <g:custom_label_1>21200 ₸/мес</g:custom_label_1>
+      <g:custom_label_2>AB карточка</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>acda0fc5-a29e-11d4-1b5f-631841d8c95d-card</g:id>
+      <g:title>Профессия «Массажист»</g:title>
+      <g:description>Сомневаетесь, что сможете работать руками и не навредить? Это нормально. В Эколь учат входить в профессию постепенно: сначала разобраться, как устроено тело и принципы безопасной работы, затем поставить руки на практических занятиях — и только после выходить к реальным клиентам</g:description>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>526500 KZT</g:price>
+      <g:sale_price>210600 KZT</g:sale_price>
+      <g:link>https://almaty.ecole.kz/massage-school/programm-massage_therapist</g:link>
+      <g:image_link>https://anastasiyaidiyatullina.github.io/hh_ecole_msp/cards_almaty/massage.jpg</g:image_link>
+      <g:brand>Академия Эколь</g:brand>
+      <g:product_type>Школа массажа лица и тела</g:product_type>
+      <g:custom_label_0>Профессия</g:custom_label_0>
+      <g:custom_label_1>17600 ₸/мес</g:custom_label_1>
+      <g:custom_label_2>AB карточка</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>36bdea1d-5236-b6cd-33e8-6a2708ae6b68-card</g:id>
+      <g:title>Профессия «Мастер маникюра»</g:title>
+      <g:description>Сомневаетесь, что сможете освоить всё с нуля? Это нормально. В Эколь вы пройдете путь от первых шагов до уверенной работы: классический и аппаратный маникюр, покрытие, выравнивание, ремонт, Спа, френч и дизайны. Курс с практикой на моделях — и вы готовы к самостоятельной работе.</g:description>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>400000 KZT</g:price>
+      <g:sale_price>160000 KZT</g:sale_price>
+      <g:link>https://almaty.ecole.kz/manicure-school/programm-professiya-master-manikyura</g:link>
+      <g:image_link>https://anastasiyaidiyatullina.github.io/hh_ecole_msp/cards_almaty/manicure.jpg</g:image_link>
+      <g:brand>Академия Эколь</g:brand>
+      <g:product_type>Школа маникюра</g:product_type>
+      <g:custom_label_0>Профессия</g:custom_label_0>
+      <g:custom_label_1>13400 ₸/мес</g:custom_label_1>
+      <g:custom_label_2>AB карточка</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>21726141-db1d-0117-0d59-6a905807b4ff-card</g:id>
+      <g:title>Профессия «Мастер по наращиванию ресниц (лэшмейкер)»</g:title>
+      <g:description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы учитесь правильно работать с материалами, ставить ресницы аккуратно и безопасно, отрабатываете техники наращивания ресниц и шаг за шагом переходите к практике</g:description>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>314700 KZT</g:price>
+      <g:sale_price>125800 KZT</g:sale_price>
+      <g:link>https://almaty.ecole.kz/browmaker-lashmaker/programm-professiya-leshmejker</g:link>
+      <g:image_link>https://anastasiyaidiyatullina.github.io/hh_ecole_msp/cards_almaty/lashmaker.jpg</g:image_link>
+      <g:brand>Академия Эколь</g:brand>
+      <g:product_type>Школа бровей и ресниц</g:product_type>
+      <g:custom_label_0>Профессия</g:custom_label_0>
+      <g:custom_label_1>10500 ₸/мес</g:custom_label_1>
+      <g:custom_label_2>AB карточка</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>7000003-card</g:id>
+      <g:title>Профессия «Визажист»</g:title>
+      <g:description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала вы разбираетесь, как подготовить кожу, подобрать макияж под черты лица и не перегрузить образ, а потом отрабатываете техники на практике и шаг за шагом переходите к более сложным образам</g:description>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>353200 KZT</g:price>
+      <g:sale_price>141200 KZT</g:sale_price>
+      <g:link>https://almaty.ecole.kz/makeup-school/programm-visage</g:link>
+      <g:image_link>https://anastasiyaidiyatullina.github.io/hh_ecole_msp/cards_almaty/makeup.jpg</g:image_link>
+      <g:brand>Академия Эколь</g:brand>
+      <g:product_type>Школа визажа</g:product_type>
+      <g:custom_label_0>Профессия</g:custom_label_0>
+      <g:custom_label_1>11800 ₸/мес</g:custom_label_1>
+      <g:custom_label_2>AB карточка</g:custom_label_2>
+    </item>
   </channel>
 </rss>

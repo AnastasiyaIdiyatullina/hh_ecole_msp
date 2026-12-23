@@ -17,6 +17,10 @@ BASE = 'https://' + DOMAIN
 PUBLIC = 'https://anastasiyaidiyatullina.github.io/hh_ecole_msp'   # где опубликована папка docs
 SCHOOLS = ['cosmetology-school', 'massage-school', 'manicure-school', 'browmaker-lashmaker', 'makeup-school',
            'barber-school', 'tatu-i-permanent', 'style-school', 'sewing-school', 'beauty-marketing']
+# Карточки для A/B-теста: курс идёт в фид Meta вторым товаром (id + «-card») с готовой картинкой docs/cards_almaty/<имя>.jpg
+CARDS = {'almaty.ecole.kz': {
+    '7000003': 'makeup', '36bdea1d-5236-b6cd-33e8-6a2708ae6b68': 'manicure', '21726141-db1d-0117-0d59-6a905807b4ff': 'lashmaker',
+    'acda0fc5-a29e-11d4-1b5f-631841d8c95d': 'massage', 'abc9fe22-650b-0ffe-45d1-68dd55138d66': 'cosmetologist'}}
 BUNDLE = 'programm-beauty-specialist'   # абонемент: одна и та же страница во всех школах
 
 def get(url):
@@ -111,14 +115,18 @@ def meta(rows, name):
     with ThreadPoolExecutor(6) as ex: pics = list(ex.map(lambda r: square(r['picture'], folder), rows))
     x = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">', '  <channel>',
          '    <title>Академия Эколь</title>', f'    <link>{BASE}</link>', '    <description>Курсы Академии красоты Эколь</description>']
-    for r, pic in zip(rows, pics):
+    cards = CARDS.get(DOMAIN, {})
+    items = [(r, r['id'], f'{os.path.basename(folder)}/{pic}', '') for r, pic in zip(rows, pics)]
+    items += [(r, r['id'] + '-card', f"cards_almaty/{cards[r['id']]}.jpg", 'AB карточка') for r in rows if r['id'] in cards]
+    for r, item_id, pic, variant in items:
         sale = r['old'] > r['price']
-        f = [('id', r['id']), ('title', r['title'][:200]), ('description', r['text'][:5000]),
+        f = [('id', item_id), ('title', r['title'][:200]), ('description', r['text'][:5000]),
              ('availability', 'out of stock' if r['wip'] else 'in stock'), ('condition', 'new'),
              ('price', f"{r['old'] if sale else r['price']} KZT")] + ([('sale_price', f"{r['price']} KZT")] if sale else []) + [
-             ('link', r['url']), ('image_link', f'{PUBLIC}/{os.path.basename(folder)}/{pic}'), ('brand', 'Академия Эколь'),
+             ('link', r['url']), ('image_link', f'{PUBLIC}/{pic}'), ('brand', 'Академия Эколь'),
              ('product_type', r['school']), ('custom_label_0', 'Абонемент' if r['bundle'] else 'Профессия' if r['is_prof'] else 'Курс')]
         if r['month']: f.append(('custom_label_1', f"{r['month']} ₸/мес"))
+        if variant: f.append(('custom_label_2', variant))
         x += ['    <item>'] + [f'      <g:{k}>{escape(v)}</g:{k}>' for k, v in f] + ['    </item>']
     text = '\n'.join(x + ['  </channel>', '</rss>', ''])
     path = name + '_meta.xml'
@@ -126,13 +134,15 @@ def meta(rows, name):
         open(path, 'w', encoding='utf8').write(text); print('обновлён', path)
 
 def safe_parse(url):
-    try:
-        r = parse(url)
-        if not r['id'] or not r['name'] or not r['price']: raise ValueError('нет id, названия или цены')
-        if r['price'] != r['price_ld'] or r['price_shown'] not in (0, r['price']): raise ValueError('цены на странице расходятся')
-        return r
-    except Exception as e:
-        print(f'ПРОПУСК {url}: {e!r}')
+    for n in range(3):   # сайт иногда отдаёт страницу без данных курса: пробуем ещё раз
+        try:
+            r = parse(url)
+            if not r['id'] or not r['name'] or not r['price']: raise ValueError('нет id, названия или цены')
+            if r['price'] != r['price_ld'] or r['price_shown'] not in (0, r['price']): raise ValueError('цены на странице расходятся')
+            return r
+        except Exception as e:
+            if n == 2: print(f'ПРОПУСК {url}: {e!r}')
+            else: time.sleep(3)
 
 def main():
     urls = [u for u in re.findall(r'<loc>\s*([^<\s]+)', get(BASE + '/sitemap.xml'))
