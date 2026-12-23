@@ -1457,5 +1457,21 @@
       <g:custom_label_1>11800 ₸/мес</g:custom_label_1>
       <g:custom_label_2>AB карточка</g:custom_label_2>
     </item>
+    <item>
+      <g:id>c92e582f-9c91-5cc8-5255-693305ef2395-card</g:id>
+      <g:title>Профессия «Парикмахер»</g:title>
+      <g:description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала вы осваиваете базовые упражнения и основы дизайна, затем переходите к женским и мужским стрижкам. Каждая техника отрабатывается на манекенах и живых моделях под контролем наставника</g:description>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>562500 KZT</g:price>
+      <g:sale_price>225000 KZT</g:sale_price>
+      <g:link>https://almaty.ecole.kz/barber-school/programm-professiya-parikmaher</g:link>
+      <g:image_link>https://anastasiyaidiyatullina.github.io/hh_ecole_msp/cards_almaty/hairdresser.jpg</g:image_link>
+      <g:brand>Академия Эколь</g:brand>
+      <g:product_type>Школа парикмахеров</g:product_type>
+      <g:custom_label_0>Профессия</g:custom_label_0>
+      <g:custom_label_1>18800 ₸/мес</g:custom_label_1>
+      <g:custom_label_2>AB карточка</g:custom_label_2>
+    </item>
   </channel>
 </rss>

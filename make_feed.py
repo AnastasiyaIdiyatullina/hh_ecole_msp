@@ -20,7 +20,8 @@ SCHOOLS = ['cosmetology-school', 'massage-school', 'manicure-school', 'browmaker
 # Карточки для A/B-теста: курс идёт в фид Meta вторым товаром (id + «-card») с готовой картинкой docs/cards_almaty/<имя>.jpg
 CARDS = {'almaty.ecole.kz': {
     '7000003': 'makeup', '36bdea1d-5236-b6cd-33e8-6a2708ae6b68': 'manicure', '21726141-db1d-0117-0d59-6a905807b4ff': 'lashmaker',
-    'acda0fc5-a29e-11d4-1b5f-631841d8c95d': 'massage', 'abc9fe22-650b-0ffe-45d1-68dd55138d66': 'cosmetologist'}}
+    'acda0fc5-a29e-11d4-1b5f-631841d8c95d': 'massage', 'abc9fe22-650b-0ffe-45d1-68dd55138d66': 'cosmetologist',
+    'c92e582f-9c91-5cc8-5255-693305ef2395': 'hairdresser'}}
 BUNDLE = 'programm-beauty-specialist'   # абонемент: одна и та же страница во всех школах
 
 def get(url):
