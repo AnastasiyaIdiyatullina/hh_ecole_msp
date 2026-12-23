@@ -1,0 +1,1460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-23T17:22:24+03:00">
+  <shop>
+    <name>Академия Эколь</name>
+    <company>Академия красоты Эколь</company>
+    <url>https://almaty.ecole.kz</url>
+    <currencies>
+      <currency id="KZT" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Школа косметологии</category>
+      <category id="2">Школа массажа лица и тела</category>
+      <category id="3">Школа маникюра</category>
+      <category id="4">Школа бровей и ресниц</category>
+      <category id="5">Школа визажа</category>
+      <category id="6">Школа парикмахеров</category>
+      <category id="7">Школа тату и перманентного макияжа</category>
+      <category id="8">Школа моды и стиля</category>
+      <category id="9">Школа шитья</category>
+      <category id="10">Школа маркетинга в индустрии красоты</category>
+      <category id="11">Абонементы</category>
+    </categories>
+    <offers>
+      <offer id="b895a4fd-1b46-d66a-1c3a-672b726af734" available="true">
+        <name>Профессия «Нутрициолог»</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/programm-nutriciolog</url>
+        <price>137500</price>
+        <oldprice>343900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2024/11/a8dad4d42d127ad358cd05f001df89f1_thumbs/1280x720.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Освойте востребованную профессию нутрициолога по системе Эколь. Фундаментальная теория, протоколы, диагностика и практика под руководством врачей-диетологов помогут уверенно вести клиентов и зарабатывать на консультациях</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">36</param>
+        <param name="Срок обучения">1-3 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="abc9fe22-650b-0ffe-45d1-68dd55138d66" available="true">
+        <name>Профессия «Косметолог-эстетист (без мед. образования)»</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/programm-professiya-kosmetolog-estetist</url>
+        <price>253300</price>
+        <oldprice>633400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/04/8eae4ed0d3813c7a1ceabdcc3c13e314.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала понять логику работы с кожей и безопасность процедур, затем поставить руку на практических занятиях и только после — выходить к клиентам</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">158</param>
+        <param name="Срок обучения">2-4 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">21200</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="cbf9175b-8aee-6dd4-f42a-69247536cd1e" available="true">
+        <name>Профессия «Мастер по депиляции»</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/programm-professiya-master-depilyacii</url>
+        <price>93800</price>
+        <oldprice>234700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/c06d299783fe87cca1517c14d7d2a66d.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы учитесь понимать логику работы с разными типами кожи и волос, ставить руку и аккуратно выполнять удаление волос, а потом отрабатываете депиляцию зон на моделях и шаг за шагом переходите к практике с клиентами.</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">47</param>
+        <param name="Срок обучения">2-5 недель</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7900</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="21830603-d59a-a26b-696e-63bd2af02d95" available="true">
+        <name>Курсы дерматологии и анатомии лица</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/cosmetology</url>
+        <price>15500</price>
+        <oldprice>38900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/03/65222ece8d7e78a119e7bb28954aab76_thumbs/343x500.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Курс по системе Эколь: вы изучите анатомию лица и шеи, основы дерматологии и принципы работы с кожей. Эти знания помогут безопасно работать косметологом, правильно подбирать процедуры и организовывать рабочее место по стандартам индустрии</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">2</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">2600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="5bdf278c-098c-1a95-2623-68dd5747ba18" available="true">
+        <name>Курсы депиляции</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/depilyaciya-voskom</url>
+        <price>41600</price>
+        <oldprice>104000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/8ce44cbb052d47dcf5014314cc46b248.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы разбираете строение волос, фазы роста, причины врастания и технику безопасности, затем отрабатываете шпательную и бандажную технику на живых моделях под контролем преподавателя</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">20</param>
+        <param name="Срок обучения">5 дней</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7000</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="83c2d3b7-26a0-3811-32fd-672b712f72d3" available="true">
+        <name>Курсы интегративной нутрициологии</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/integrativ-nutrition</url>
+        <price>54000</price>
+        <oldprice>135200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/integrativ-nutrition-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс по системе Эколь: научитесь составлять программы питания под цель, особенности здоровья и образ жизни человека. Теория, разборы кейсов и наставничество подготовят вас к работе с клиентами и формированию собственного подхода</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9000</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="680a0e58-a5d1-d359-f818-68dd5727bbab" available="true">
+        <name>Курсы аппаратной косметологии</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/kursy-apparatnoj-kosmetologii</url>
+        <price>162800</price>
+        <oldprice>407200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/728fd0109fc343c6af7de76eb1aa2a73.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала разбираете анатомию и стадии целлюлита, затем отрабатываете каждую процедуру под контролем преподавателя, и только после этого переходите к самостоятельной работе с клиентами</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">44</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="a72ab422-239a-b65b-1ead-66fd4b281f6d" available="true">
+        <name>Курсы шугаринга</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/kursy-depilyacii</url>
+        <price>53200</price>
+        <oldprice>133000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/29b4d375be907dae2067b2c06832fbdb.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Боитесь, что не справитесь с пастой или не поймете технику? Это нормально. В Эколь системный подход: вы поймете физику процесса и перестанете бояться даже самых сложных зон.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">11</param>
+        <param name="Срок обучения">1-2 дня</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8900</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="ced5ff6b-beb4-3061-015d-6578729805b2" available="true">
+        <name>Курсы повышения квалификации по депиляции</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/kursy-depilyacii-povishenie-kvalifikacii</url>
+        <price>59500</price>
+        <oldprice>148900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/8fe9c477b90ef857fb17c1500354f189.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Чувствуете, что работаете медленно или боитесь сложных зон? На этом курсе мы пересоберем ваши навыки. Вы освоите современные техники, чтобы проводить процедуры в 2 раза быстрее и качественнее.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">2 дня</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10000</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="83c7d0d2-4577-6da7-2f9d-68dd56a84116" available="true">
+        <name>Курсы эстетической косметологии</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/kursy-esteticheskoj-kosmetologii</url>
+        <price>162800</price>
+        <oldprice>407200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/92a6ec90702ebdc797e013d8500bda98.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь вы сможете сделать первый шаг в профессию: Вы разберетесь в строении кожи, научитесь делать чистку, пилинги и карбокситерапию. Сначала база и безопасность, потом отработка практических навыков — и только после этого выход к клиентам</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">50</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="31e6bcf0-03a4-3cec-fc17-68dd5791b20f" available="true">
+        <name>Курсы косметологии Спа</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/kursy-kosmetologii-spa</url>
+        <price>46800</price>
+        <oldprice>117000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/5077bcc136476b5bd797a31f763f5ce1.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что что сможете освоить уходовые процедуры и не навредить клиенту? Это нормально. В Эколь мы разбираем все шаги с нуля: сначала изучаете теорию, затем отрабатываете техники под контролем наставника, и только почувствовав уверенность, переходите к работе с реальными людьми</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">3 дня</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="9196d20f-e7e4-29ff-43f0-672b6ef4a161" available="true">
+        <name>Курсы основы нутрициологии</name>
+        <url>https://almaty.ecole.kz/cosmetology-school/nutrition-courses</url>
+        <price>101600</price>
+        <oldprice>254000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://almaty.ecole.kz/files/2022/05/0d5b2b6cda344e740927766813616b38_thumbs/343x500.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Курс по системе Эколь: погрузитесь в нутрициологию, научитесь составлять рацион без жестких ограничений, разбираться в витаминах и минералах. Практика и кейсы помогут применять знания для себя и клиентов и зарабатывать на консультациях</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">32</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="acda0fc5-a29e-11d4-1b5f-631841d8c95d" available="true">
+        <name>Профессия «Массажист»</name>
+        <url>https://almaty.ecole.kz/massage-school/programm-massage_therapist</url>
+        <price>210600</price>
+        <oldprice>526500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/43599810d2ab28a7d7901d5f7cef795a.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете работать руками и не навредить? Это нормально. В Эколь учат входить в профессию постепенно: сначала разобраться, как устроено тело и принципы безопасной работы, затем поставить руки на практических занятиях — и только после выходить к реальным клиентам</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">88</param>
+        <param name="Срок обучения">2-3 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">17600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="9866b49d-231b-28b4-f22c-692476bc659c" available="false">
+        <name>Профессия «Мастер массажа лица»</name>
+        <url>https://almaty.ecole.kz/massage-school/programm-professiya-master-massazha-lica</url>
+        <price>244600</price>
+        <oldprice>611500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/f0f5daccbc57cf271a6fb1c074d4ec32.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы понимаете, как правильно работать руками и не навредить клиенту, а потом под руководством наставника отрабатываете техники и шаг за шагом переходите к реальной практике</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">43</param>
+        <param name="Срок обучения">2-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20400</param>
+      </offer>
+      <offer id="7000060" available="true">
+        <name>Курсы антицеллюлитного массажа</name>
+        <url>https://almaty.ecole.kz/massage-school/course-anticellulite-massage</url>
+        <price>51900</price>
+        <oldprice>129900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/b0d5966076bfdf785c3507a262432baf.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход к освоению антицеллюлитного массажа: сначала разбираете анатомию и стадии целлюлита, затем отрабатываете технику под контролем преподавателя и только после этого переходите к самостоятельной работе с клиентами</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">24</param>
+        <param name="Срок обучения">2-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="93e63258-d033-9cac-eaea-5d07a2dd8fd8" available="true">
+        <name>Курсы фейсбилдинга и гимнастики лица</name>
+        <url>https://almaty.ecole.kz/massage-school/course-facebuilding</url>
+        <price>61400</price>
+        <oldprice>153700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/course-facebuilding-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Курс по системе Эколь, где вы освоите техники фейсбилдинга, укрепите мышцы лица и научитесь корректировать овал. Практика, демонстрации и разборы движений помогут применять методику для себя или включать ее в услуги как косметолог</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="98127647-23d7-e84a-40f2-613f70aac571" available="false">
+        <name>Курсы буккального массажа</name>
+        <url>https://almaty.ecole.kz/massage-school/courses-buccal-massage</url>
+        <price>30700</price>
+        <oldprice>76900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/f0db28d92759f273155cc1bb8ea5a836.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете освоить внутренние техники и сделать все безопасно? Это нормально. В École вы шаг за шагом разбираете строение лица и ротовой полости, учитесь сначала на практических занятиях, получаете подробную обратную связь и только после переходите к самостоятельной работе — со спокойствием и уверенностью</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">8</param>
+      </offer>
+      <offer id="a7e27f7c-b99e-f0e9-bb08-61e67e7ad5d0" available="true">
+        <name>Курсы фейслифтинга</name>
+        <url>https://almaty.ecole.kz/massage-school/face-lifting</url>
+        <price>19200</price>
+        <oldprice>48000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/face-lifting-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс по системе Эколь, где вы освоите эффективные техники самомассажа Гуаша. Узнаете, как улучшать овал лица, уменьшать отечность и возвращать тонус коже. Знания помогут экономить на салонах и применять методику как для себя, так и в работе с клиентами</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">1.5</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">3200</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="d36fe275-1846-c88c-02c9-613fbea1731e" available="false">
+        <name>Курсы лимфодренажного массажа лица</name>
+        <url>https://almaty.ecole.kz/massage-school/facial-massage</url>
+        <price>40100</price>
+        <oldprice>100400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/3874c92cda51cce179cd12ba46e81d72.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь вы поймёте, куда и как движется лимфа, освоите техники дренажа и отработаете их на практике под руководством преподавателя. Научитесь убирать застой жидкости, освежать лицо и мягко воздействовать на кожу — для клиентов и для себя</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">6</param>
+        <param name="Срок обучения">1 день</param>
+      </offer>
+      <offer id="3bb58b3c-f87a-7a99-857e-613fbe548ace" available="true">
+        <name>Курсы миофасциального массажа лица</name>
+        <url>https://almaty.ecole.kz/massage-school/facial-massage-2</url>
+        <price>40100</price>
+        <oldprice>100400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/8429ecbdae033d2fb6540293c94e0b4c.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: от понимания причин боли до уверенной практики под руководством преподавателя. Научитесь убирать спазмы и зажимы — и сможете применять массаж как для клиентов, так и для себя</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">6</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="47259370-c2f3-821a-7309-5fc76632274c" available="false">
+        <name>Курсы массажа Гуаша</name>
+        <url>https://almaty.ecole.kz/massage-school/guasha_massage</url>
+        <price>18100</price>
+        <oldprice>45300</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/d114b15d5fcac83c226b4fe94e88aa7f.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что освоите эту методику? Это нормально. В Эколь вы освоите технику Гуаша: поймёте направления, силу воздействия и логику движений. Отработаете на лице и спине под руководством преподавателя — и сможете применять массаж как для клиентов, так и для себя.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">6</param>
+        <param name="Срок обучения">1 день</param>
+      </offer>
+      <offer id="d8ad2dfd-4304-65d1-d741-5d95e862e789" available="false">
+        <name>Курсы массажа Кобидо</name>
+        <url>https://almaty.ecole.kz/massage-school/kobido-courses</url>
+        <price>175600</price>
+        <oldprice>439000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/76894ee9645da32739cac7770a843235.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете освоить тонкую технику Кобидо и не навредить клиенту? Это нормально. В École вы постепенно разбираетесь в алгоритме движений, тренируетесь на практике, получаете честную обратную связь, и только после чувствуете себя уверенно для самостоятельной практики</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">8</param>
+        <param name="Срок обучения">1 день</param>
+      </offer>
+      <offer id="5b05ceb5-da74-e54d-9680-68dd57b88da9" available="true">
+        <name>Курсы косметического массажа лица</name>
+        <url>https://almaty.ecole.kz/massage-school/kursy-kosmeticheskogo-massazha-lica</url>
+        <price>55200</price>
+        <oldprice>138000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/78eb33a6c928dfe82f36e35ab58724d6.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что получится освоить сложную технику и не навредить клиенту? Это нормально. В École вы постепенно осваиваете анатомию, принципы работы с мышцами и фасциями, отрабатываете техники массажа и только потом переходите к самостоятельной практике — с поддержкой и честными объяснениями на каждом этапе.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">29</param>
+        <param name="Срок обучения">1 неделя</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="36f3ae0a-d3a0-b41b-e7f5-631f001e3b0f" available="true">
+        <name>Курсы классического массажа</name>
+        <url>https://almaty.ecole.kz/massage-school/kursy-massazha</url>
+        <price>66200</price>
+        <oldprice>165700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/843a9731ac33d5caba64fa4d1d41c16c.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь вы сможете сделать первый шаг в профессию: изучите техники, анатомию и научитесь работать с реальными клиентами</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">32</param>
+        <param name="Срок обучения">2-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="1c882eaa-6fb6-487c-4cc0-631f0048ed9b" available="true">
+        <name>Курсы миофасциального массажа тела</name>
+        <url>https://almaty.ecole.kz/massage-school/kursy-miofascionalnogo-massazha</url>
+        <price>95400</price>
+        <oldprice>238500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/a0ef68a9dbcee7b620f43a93b6c3c343.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что получится освоить сложную технику и не навредить клиенту? Это нормально. В Эколь вы постепенно осваиваете анатомию, принципы работы с мышцами и фасциями, тренируетесь на практике и только потом переходите к самостоятельной практике — с поддержкой и честными объяснениями на каждом этапе.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8000</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="a1d1d5ec-f374-8e8a-e36c-6706608a1033" available="true">
+        <name>Практическое занятие по массажу</name>
+        <url>https://almaty.ecole.kz/massage-school/praktika-massaja</url>
+        <price>21100</price>
+        <oldprice>52900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2025/09/c07e971ab62963086eb969c33aec67f4_thumbs/343x500.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Проведите полную процедуру массажа на модели под присмотром опытного наставника. Отработайте технику, разберите ошибки и приобретите уверенность в своих силах</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">3</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">3600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="7000099" available="true">
+        <name>Курсы расслабляющего массажа</name>
+        <url>https://almaty.ecole.kz/massage-school/relaxing_massage</url>
+        <price>33800</price>
+        <oldprice>84500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/8d0de9ff6213b7f150125a03fc703227.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете делать что-то полезное руками или боитесь навредить? Это нормально. В Эколь вы сначала разбираетесь в основе и технике, дальше много тренируетесь на практике, и только потом переходите к работе с настоящими клиентами — все спокойно и с поддержкой преподавателя</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">5700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="f35154c3-d71b-e5ee-413d-5e820b387f18" available="false">
+        <name>Курсы тейпирования</name>
+        <url>https://almaty.ecole.kz/massage-school/teypirovanie</url>
+        <price>45400</price>
+        <oldprice>113500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/teypirovanie-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс по системе Эколь: изучите анатомию, принципы работы мышц и техники эстетического тейпирования. Научитесь корректировать лицо и фигуру безопасно и эффективно. Практика на моделях поможет расширить спектр услуг и повысить доход</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">2</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7600</param>
+      </offer>
+      <offer id="36bdea1d-5236-b6cd-33e8-6a2708ae6b68" available="true">
+        <name>Профессия «Мастер маникюра»</name>
+        <url>https://almaty.ecole.kz/manicure-school/programm-professiya-master-manikyura</url>
+        <price>160000</price>
+        <oldprice>400000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/1da60854aa80972f264e7611708f6e26.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете освоить всё с нуля? Это нормально. В Эколь вы пройдете путь от первых шагов до уверенной работы: классический и аппаратный маникюр, покрытие, выравнивание, ремонт, Спа, френч и дизайны. Курс с практикой на моделях — и вы готовы к самостоятельной работе.</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">58</param>
+        <param name="Срок обучения">3-7 недель</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13400</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="deb7c56b-0eff-2f86-9bfd-6a26fbaf9545" available="true">
+        <name>Курсы маникюра для начинающих</name>
+        <url>https://almaty.ecole.kz/manicure-school/kursy-manikyura-dlya-nachinayushchih</url>
+        <price>66600</price>
+        <oldprice>166700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/af276f80e482a616628033d538a53295.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь вы сможете сделать первый шаг в профессию: от теории к практике на моделях под руководством преподавателя. Научитесь делать маникюр, который держится, и перестанете бояться работать руками</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">24</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="d437090c-7b38-1d34-c1ab-6a2703ce70fb" available="true">
+        <name>Курсы наращивания ногтей гелем и полигелем</name>
+        <url>https://almaty.ecole.kz/manicure-school/kursy-narashchivaniya-nogtej-gelem</url>
+        <price>86600</price>
+        <oldprice>216700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/8ae244d8b07afc937f9bbefd5cfe5fb6.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что освоите наращивание ногтей без постоянного контроля преподавателя? Это нормально. В Эколь вы будете учиться на реальной практике: от подготовки ногтевой пластины до коррекции и снятия материала.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">30</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7300</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="7000013" available="true">
+        <name>Курсы педикюра</name>
+        <url>https://almaty.ecole.kz/manicure-school/kursy-pedikyura</url>
+        <price>76600</price>
+        <oldprice>191700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/03/666f7a942c5ea4f4dea50fe2726d001e_thumbs/343x500.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс, на котором вы научитесь выполнять эстетический педикюр и освоите востребованные техники: от классической и аппаратной до Спа- и экспресс-педикюра</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6400</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="43d3097d-f86e-b9f2-8c6a-6a26fc62dda7" available="true">
+        <name>Курсы повышения квалификации по маникюру</name>
+        <url>https://almaty.ecole.kz/manicure-school/kursy-povysheniya-kvalifikacii-po-manikyuru</url>
+        <price>53300</price>
+        <oldprice>133400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/df96b07644d16006ada7d19db4ea9cdd.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы уже начинающий мастер, но хотите повысить мастерство и повысить чек? Это точно для вас. В Эколь вы освоите технически сложные темы: от архитектуры ногтя до парафинотерапии и симметричного френча. Научитесь делать ремонт ногтей, выравнивать пластину и проводить Spa-процедуры, чтобы ваши клиенты возвращались снова и снова.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8900</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="9c07da56-b056-a25e-5858-623c762aa461" available="false">
+        <name>Курсы дизайна ногтей</name>
+        <url>https://almaty.ecole.kz/manicure-school/nail-art</url>
+        <price>79700</price>
+        <oldprice>199400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/09/b121e223e5fb5bc0afd424483e5507aa.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. На курсе дизайна ногтей под руководством преподавателя вы освоите современные техники дизайна ногтей, расширите профессиональные навыки и научитесь создавать актуальные дизайны, которые помогут выделяться среди конкурентов и привлекать клиентов</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">1 неделя</param>
+      </offer>
+      <offer id="44025405-f748-e105-ebd2-6a9061a12b52" available="true">
+        <name>Профессия «Эксперт по дизайну взгляда»</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-ekspert-po-modelirovaniyu-vzglyada</url>
+        <price>147000</price>
+        <oldprice>367500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/09/d915136c2287df7c10efa5e37c9ae094.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы осваиваете коррекцию и окрашивание бровей, затем переходите к наращиванию ресниц, а после — к ламинированию и ботоксу. Каждая техника отрабатывается под контролем преподавателя</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">66</param>
+        <param name="Срок обучения">3-6 недель</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12300</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="91ab5118-5795-5185-bf8c-68dd23b02d9b" available="true">
+        <name>Профессия «Специалист по ламинированию ресниц и бровей (ламимейкер)»</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-lamimaker</url>
+        <price>91600</price>
+        <oldprice>229200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/07/6c27dd8ff2c9fd50b8b4f08d2b407504.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы учитесь понимать логику работы с разными формами глаз, ставить руку и аккуратно выполнять процедуры ламинирования и ботокса, а потом отрабатываете техники на практике и шаг за шагом переходите к практике с клиентами</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">20</param>
+        <param name="Срок обучения">1-2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="21726141-db1d-0117-0d59-6a905807b4ff" available="true">
+        <name>Профессия «Мастер по наращиванию ресниц (лэшмейкер)»</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-professiya-leshmejker</url>
+        <price>125800</price>
+        <oldprice>314700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/09/7125704845ebf2736ac3fb1e6c99f499.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы учитесь правильно работать с материалами, ставить ресницы аккуратно и безопасно, отрабатываете техники наращивания ресниц и шаг за шагом переходите к практике</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">51</param>
+        <param name="Срок обучения">2-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="8b684f4d-5a5c-5990-805b-6a90529c1447" available="true">
+        <name>Профессия «Курс мастера: классика и объемные техники»</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-professiya-master-klassiki-i-obemnyh-tekhnik</url>
+        <price>104700</price>
+        <oldprice>261900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/09/c588a251f847c6feb8383209af43df6e.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь что у вас получится? Это нормально. В Эколь системный подход: вы поймете логику наращивания и перестанете бояться даже самых сложных случаев</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">36</param>
+        <param name="Срок обучения">1-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8800</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="929b3cda-7667-1bc8-051b-6454d965980c" available="true">
+        <name>Профессия «Специалист по коррекции бровей (бровист)»</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-program-brow-master</url>
+        <price>91400</price>
+        <oldprice>228500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/e8eb27789bc79b1d080d14cd1d90c3e7.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы учитесь видеть форму и цвет, потом отрабатываете коррекцию бровей на практике, разбираете сложные случаи и собираете первые работы в портфолио</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">22</param>
+        <param name="Срок обучения">1-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="dc351ccd-e402-471d-0a1d-627e0a5f16d7" available="true">
+        <name>Курсы коррекции и окрашивания бровей</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/course_correction_and_coloring_eyebrows</url>
+        <price>30600</price>
+        <oldprice>76500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/199e03eb79f4baa6e0799201a57371b2.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала осваиваете теорию, затем оттачиваете технику и только после — работаете с клиентами</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">8</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">5100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="1d85daec-6194-9ad9-62e8-6454cc6ae6b4" available="true">
+        <name>Курсы моделирования и сложного окрашивания бровей</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/eyebrow-correction-thread</url>
+        <price>37800</price>
+        <oldprice>94500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/08b60703beee929459766525f634cc63.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете “почувствовать” форму и цвет бровей? Это нормально. В Эколь — системный подход: сначала разбираетесь в теории цвета и пропорциях, потом тренируетесь на манекенах и моделях, и только после этого переходите к работе с реальными людьми</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">10</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="1f7571dd-b336-cf38-7bd6-627e0bad00d1" available="true">
+        <name>Курсы классического наращивания ресниц</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/kursy-naraschivaniya-resnic-i-pokraski-brovei</url>
+        <price>46800</price>
+        <oldprice>117200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/a3a23152b01eff1216c1d2a7246db927.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала освоить логику работы с ресницами, затем отточить практические навыки и только после — выходить к клиентам</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">2 дня</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="eee30692-7d1b-24ae-1007-6a902d9c0ff8" available="true">
+        <name>Курсы объемного наращивания ресниц</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/kursy-obemnogo-narashchivaniya-resnic</url>
+        <price>65400</price>
+        <oldprice>163500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/a2a63eea36606b9e845c44e5e55b2559.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится и боитесь повредить натуральные ресницы клиента? Это нормально. В Эколь системный подход: вы поймете технику формирования пучка и перестанете бояться даже 3D-объемов</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">20</param>
+        <param name="Срок обучения">3 дня</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10900</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="6817261d-7f93-82b7-815f-6454ec57f41e" available="true">
+        <name>Курсы ламинирования и ботокса ресниц</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/laminating_eyelashes</url>
+        <price>29700</price>
+        <oldprice>74400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/33191da9f8de8906c7ef0a91b506a2c8.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что получится освоить технику и не навредить клиенту? Это нормально. В École все построено поэтапно: сначала разбираетесь с материалами и основами, дальше — учитесь на практике, и только потом переходите к работе с реальными клиентами. На каждом этапе — поддержка и честная обратная связь</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">8</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">5000</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="b2cc0ad9-5639-90e5-5882-627e0a097433" available="true">
+        <name>Курсы ламинирования и ботокса бровей</name>
+        <url>https://almaty.ecole.kz/browmaker-lashmaker/laminirovanie-brovei</url>
+        <price>34600</price>
+        <oldprice>86500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/07/223d0eecae5229ffec69951ea34b2b8d.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Есть сомнения, получится ли безопасно сделать процедуру? Это нормально. В Эколь вы шаг за шагом осваиваете технологию: сначала изучаете материалы и этапы, дальше — практическая отработка навыков, и только потом переходите к работе с настоящими клиентами. Всё — спокойно, с поддержкой и разбором ошибок</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">4</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">5800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="b60d586b-1d39-5d57-9673-638889fe2395" available="true">
+        <name>Профессия «Визажист-стилист»</name>
+        <url>https://almaty.ecole.kz/makeup-school/programm-makeup_artist_hair_stylist</url>
+        <price>266700</price>
+        <oldprice>666900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/83ce57291a3145bdd74deafa091706f1.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: сначала вы учитесь понимать логику работы с лицом, типами кожи и цветотипами, ставить руку и аккуратно выполнять техники макияжа , а потом отрабатываете образы на моделях и шаг за шагом переходите к практике с клиентами.</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">108</param>
+        <param name="Срок обучения">2-4 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">22300</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="7000003" available="true">
+        <name>Профессия «Визажист»</name>
+        <url>https://almaty.ecole.kz/makeup-school/programm-visage</url>
+        <price>141200</price>
+        <oldprice>353200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/71c17d6b68dc31953ee9ba96564893c5.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала вы разбираетесь, как подготовить кожу, подобрать макияж под черты лица и не перегрузить образ, а потом отрабатываете техники на практике и шаг за шагом переходите к более сложным образам</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">60</param>
+        <param name="Срок обучения">3-8 недель</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11800</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="c925e30a-54df-a93c-f1ae-64de27eb11ba" available="true">
+        <name>Профессия «Визажист-специалист по коррекции бровей (бровист)»</name>
+        <url>https://almaty.ecole.kz/makeup-school/programm-vizazhist-brovist</url>
+        <price>241900</price>
+        <oldprice>604900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/fa5c83f64d7d3cc71a871e52ce4dbcdb.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы осваиваете техники макияжа — от естественного до свадебного и лифтинга — затем переходите к архитектуре, коррекции и окрашиванию бровей. Каждая техника отрабатывается на живых моделях под контролем преподавателя</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">82</param>
+        <param name="Срок обучения">1-3 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20200</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="7000126" available="true">
+        <name>Курсы профессионального макияжа</name>
+        <url>https://almaty.ecole.kz/makeup-school/professional-makeup</url>
+        <price>91400</price>
+        <oldprice>228700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/17e479b1739eb0ddf85c814a82ee841b.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь мы разбираем все шаги с нуля: сначала изучаете теорию, затем отрабатываете техники на моделях, и только почувствовав уверенность, переходите к работе с реальными людьми</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">1,5 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="7000026" available="true">
+        <name>Курсы визажистов для начинающих</name>
+        <url>https://almaty.ecole.kz/makeup-school/visage</url>
+        <price>74600</price>
+        <oldprice>186700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/ed1755d971bba9748d6ea4ee142d01ef.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь вы сможете сделать первый шаг в профессию: научитесь делать ровный тон, рисовать стрелки, создавать смоки айз и понимать, какие средства действительно работают</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">20</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6300</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="d3d6b412-f03b-0e84-ac19-60d9e17f0d4c" available="true">
+        <name>Профессия «Мастер барбершопа»</name>
+        <url>https://almaty.ecole.kz/barber-school/programm-barber</url>
+        <price>210000</price>
+        <oldprice>525000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/7d6f951efc068b1b0bb2117a4ce20504.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь в профессию входят постепенно: от первых движений на манекенах — к практике на моделях, полноценным мужским стрижкам и оформлению бороды, с которыми уже не страшно переходить к первым клиентам</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">116</param>
+        <param name="Срок обучения">2-3 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">17500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="8dffc852-7925-d7d4-4156-6932feb4fe39" available="true">
+        <name>Профессия «Колорист»</name>
+        <url>https://almaty.ecole.kz/barber-school/programm-professiya-colorist</url>
+        <price>200100</price>
+        <oldprice>500400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/a66380e65ba0a06670bd798898f1e767.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: понимать логику окрашивания, подбирать оттенок под задачу и не теряться в работе с клиентом. Сначала — основа и отработка на моделях, потом — практика на клиентах</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">130</param>
+        <param name="Срок обучения">3-6 недель</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">16700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="c92e582f-9c91-5cc8-5255-693305ef2395" available="true">
+        <name>Профессия «Парикмахер»</name>
+        <url>https://almaty.ecole.kz/barber-school/programm-professiya-parikmaher</url>
+        <price>225000</price>
+        <oldprice>562500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/07/e5848370c59bf6c2fba87edc99680d5f.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала вы осваиваете базовые упражнения и основы дизайна, затем переходите к женским и мужским стрижкам. Каждая техника отрабатывается на манекенах и живых моделях под контролем наставника</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">302</param>
+        <param name="Срок обучения">2-4 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">18800</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="7c58d2e4-009e-0406-01a6-6933024b2203" available="true">
+        <name>Профессия «Парикмахер-стилист»</name>
+        <url>https://almaty.ecole.kz/barber-school/programm-professiya-parikmaher-stilist</url>
+        <price>354000</price>
+        <oldprice>885000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/82c5392ca29902982387f37aa8de6bc2.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала вы осваиваете женские и мужские стрижки, затем переходите к окрашиванию, прическам и базовому макияжу. Каждая техника отрабатывается на живых моделях под контролем преподавателя</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">524</param>
+        <param name="Срок обучения">4-8 месяцев</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">29500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="f0e2865d-7d03-c01b-43e4-6932fb36a51f" available="true">
+        <name>Профессия «Парикмахер-универсал»</name>
+        <url>https://almaty.ecole.kz/barber-school/programm-professiya-parikmaher-universal</url>
+        <price>293300</price>
+        <oldprice>733400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/a5887e41facc52e439e2c49b7d74872b.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала освоить логику работы с волосами, затем поставить руку на моделях и только после — выходить к клиентам</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">432</param>
+        <param name="Срок обучения">3-6 месяцев</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">24500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="b387c88a-022e-9682-3624-693306282c50" available="true">
+        <name>Профессия «Женский парикмахер»</name>
+        <url>https://almaty.ecole.kz/barber-school/programm-zhenskij-parikmaher</url>
+        <price>247800</price>
+        <oldprice>619700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/a39b77aff7a365db1164f14aa2402d3d.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы осваиваете дизайн женской стрижки, базовые техники, и теорию цвета, затем отрабатываете современные формы и окрашивания на манекенах, а после закрепляете каждую технику на живых моделях под контролем преподавателя.</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">376</param>
+        <param name="Срок обучения">2-5 месяцев</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="7000174" available="true">
+        <name>Курсы барбера. Повышение квалификации</name>
+        <url>https://almaty.ecole.kz/barber-school/barber_course</url>
+        <price>107800</price>
+        <oldprice>269700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/6e51ff590179ea592aaf0bf51f7a441a.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы уже прошли базу. Стрижёте классику, чувствуете себя уверенно у кресла. Но клиент приходит не просто за стрижкой — он приходит за образом. И если вы пока не можете сделать ему бороду, усы, камуфляж и укладку, которые завершают картинку, — вы теряете деньги. Этот курс для тех, кто готов перестать быть просто стригунком и стать настоящим барбером. Кто хочет принимать любого клиента, поднимать чек и уходить в более дорогой сегмент.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">32</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9000</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="cba520ca-e0f0-18ff-4b04-620d1c1485ae" available="false">
+        <name>Курсы реконструкции волос</name>
+        <url>https://almaty.ecole.kz/barber-school/hair-reconstruction</url>
+        <price>55000</price>
+        <oldprice>137500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/03/cf947ff465c79d06aa0a277ee6d98e2f_thumbs/343x500.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы освоите четыре популярных салонных процедуры для восстановления и выпрямления волос: коллагенирование, каутеризацию, ботокс и выпрямление. Практика и наставничество Эколь позволят повысить чек, расширить прайс и зарабатывать больше на комплексном уходе</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">20</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+      </offer>
+      <offer id="7000041" available="false">
+        <name>Курсы косоплетения</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-kosopleteniya</url>
+        <price>28400</price>
+        <oldprice>71200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/kursy-kosopleteniya-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы освоите базовые и сложные техники плетения, научитесь создавать трендовые прически на любой длине. Практика и разборы Эколь помогут выйти на первые оплачиваемые заказы и расширить спектр услуг</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">8</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">4800</param>
+      </offer>
+      <offer id="20997ce2-cc53-8697-b47a-6936bb6d70ca" available="true">
+        <name>Курсы мужских стрижек</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-muzhskih-strizhek</url>
+        <price>189700</price>
+        <oldprice>474400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/04a109ce7741636bfa96bc7c4854211e.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы разбираете анатомические особенности мужского черепа, затем осваиваете классические формы мужской стрижки, а после отрабатываете каждую стрижку на манекенах и живых моделях под контролем преподавателя</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">56</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">15900</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="51890c22-26f2-60e9-0923-60d98ff9900c" available="true">
+        <name>Курсы мужских стрижек для начинающих</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-muzhskix-strizhek</url>
+        <price>227600</price>
+        <oldprice>569200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/1ee1b5d76d239abe110efb9c3ed9487d.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Мы создали эту программу для тех, кто впервые берёт машинку и ножницы. Вы начнёте с азов: анатомия черепа, правильная постановка рук, первые пробы на манекенах. И только когда движения станут уверенными — перейдёте к живым моделям.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">84</param>
+        <param name="Срок обучения">1-2 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">19000</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="6f2f1ea2-c2df-c892-e096-6579bb4aa018" available="false">
+        <name>Курсы наращивания волос</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-narashhivaniya-volos</url>
+        <price>114200</price>
+        <oldprice>285500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/101454841c0b7a8abcd915a4ce69c1bb.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат постепенно: от ленточной до микро- и итальянской. Отработаете на манекенах, поймёте, как распределять нагрузку и подбирать материал — и сможете брать первых клиентов без страха за результат.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">24</param>
+        <param name="Срок обучения">3 дня</param>
+      </offer>
+      <offer id="bc3aea69-f9c4-16b1-8801-6936ca19e908" available="true">
+        <name>Курсы окрашивания волос для начинающих</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-okrashivaniya-dlya-nachinayushchih</url>
+        <price>138800</price>
+        <oldprice>347000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/31b0fd1bb407a01dbab518bf382955ac.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала осваиваете теорию цвета, затем тренируетесь на манекенах и моделях, и только после — работаете с клиентами</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">60</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="d33f2500-876f-31a7-d4c0-6936d8a0cb47" available="true">
+        <name>Курсы салонных техник окрашивания</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-salonnyh-tekhnik-okrashivaniya</url>
+        <price>198200</price>
+        <oldprice>495700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/12/09722374177e1be5cc7227937d8ffd26.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы разбираете работу с блондом и осветлением, техники градиента и рельефного окрашивания на манекенах, а после отрабатываете окрашивание на моделях под контролем преподавателя</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">70</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">16600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="b97689e7-7e6d-2806-d9c7-62cd2e0325a8" available="true">
+        <name>Курсы причесок и укладок</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-stilista-po-volosam</url>
+        <price>97400</price>
+        <oldprice>243700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/a1f49fbd453d17823aa286a80d3595ee.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что справитесь со сложными прическами? Это нормально. В Эколь вы освоите прически от простых к сложным: начнете с базы и постановки рук, закончите объемными пучками и голливудской волной.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">1-2 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8200</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="60dd51ca-bb83-7ecb-8885-6936a2f85c83" available="true">
+        <name>Курсы женских стрижек</name>
+        <url>https://almaty.ecole.kz/barber-school/kursy-zhenskih-strizhek</url>
+        <price>245400</price>
+        <oldprice>613500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/f8192301eff8cfb2e28c0d267ab69415.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала осваиваете базовые техники, затем тренируетесь на манекенах и моделях, и только после — работаете с клиентами</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">246</param>
+        <param name="Срок обучения">3-4 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="79c55749-77df-09dc-6bf7-5daef63db947" available="false">
+        <name>Курсы нанопластики волос</name>
+        <url>https://almaty.ecole.kz/barber-school/nanoplastics-hair</url>
+        <price>47000</price>
+        <oldprice>117700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/07/3723bbe0eec987d3eea6c73be91bd2cd_thumbs/343x500.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы освоите современные методы выпрямления и оздоровления волос. Практика на моделях и разбор техники по системе Эколь помогут уверенно выполнять процедуры и расширять клиентскую базу за счет востребованных услуг</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">8</param>
+        <param name="Срок обучения">1 день</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7900</param>
+      </offer>
+      <offer id="644ab6fe-9d68-b172-7dfc-6641f8fb8705" available="false">
+        <name>Курсы биозавивки и прикорневого объема волос</name>
+        <url>https://almaty.ecole.kz/barber-school/perming</url>
+        <price>74000</price>
+        <oldprice>185000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/perming-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы освоите современные методы биозавивки волос, а также процедуру прикорневого объема. Сможете грамотно проводить диагностику волос клиента и подбирать составы для завивки</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">32</param>
+        <param name="Срок обучения">2-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6200</param>
+      </offer>
+      <offer id="d025ce84-604d-d770-a700-671670f851c0" available="true">
+        <name>Профессия «Мастер перманентного макияжа»</name>
+        <url>https://almaty.ecole.kz/tatu-i-permanent/programm-master-permanentnogo-makiyazha</url>
+        <price>283400</price>
+        <oldprice>708700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/0fee407beb32b5419495b8af13eeb81f.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Хотите освоить перманентный макияж, но боитесь начинать без опыта? В Эколь вы научитесь работать с бровями, губами и веками: от построения эскизов и подбора пигментов до выполнения процедур. Сначала отработаете техники на фейс-чартах и искусственной коже, а затем закрепите навыки на практических занятиях под контролем преподавателя</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">79</param>
+        <param name="Срок обучения">3-8 недель</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">23700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="ea7b8972-f4bc-a44e-0759-63493c1fa506" available="true">
+        <name>Профессия «Тату-мастер»</name>
+        <url>https://almaty.ecole.kz/tatu-i-permanent/programm-tattoo-artist</url>
+        <price>416600</price>
+        <oldprice>1041500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://almaty.ecole.kz/files/2021/07/ce192177b3069e0c5cbbb3ad18d877e1_thumbs/1280x720.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс, на котором вы научитесь популярным техникам нанесения тату. Программа курса разработана для людей, которые не имеют художественного образования и раньше не пробовали себя в этой сфере</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">127</param>
+        <param name="Срок обучения">2-3 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">34800</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="8a3e75a4-4200-bba4-69cc-63493cced371" available="true">
+        <name>Курсы тату для начинающих</name>
+        <url>https://almaty.ecole.kz/tatu-i-permanent/courses-tattoo</url>
+        <price>216800</price>
+        <oldprice>542200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/03/de74ef766ba52fc3c5847324a9488937_thumbs/343x500.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы научитесь работать с тату-машинкой, выбирать пигменты, создавать модные тату даже без навыков рисования. Практика Эколь и разборы помогут уверенно выполнять первые работы и зарабатывать на татуировках сразу после обучения</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">42</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">18100</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="6b1a6d25-8b9e-258c-bd45-66acf8265911" available="true">
+        <name>Курсы современных стилей в татуировке</name>
+        <url>https://almaty.ecole.kz/tatu-i-permanent/courses-tattoo-styles</url>
+        <price>283400</price>
+        <oldprice>708500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://almaty.ecole.kz/files/2024/08/602bbb7c64ff70ec236d39266b32d1d0_thumbs/343x500.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Научитесь работать в современных и востребованных стилях тату. Изучите психологию общения с клиентом, узнаете все бесплатные способы продвижения и начнете их применять</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">85</param>
+        <param name="Срок обучения">1-2 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">23700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="87a91ac8-f0f5-e033-e620-6716697e99cd" available="true">
+        <name>Курсы перманентного макияжа для начинающих</name>
+        <url>https://almaty.ecole.kz/tatu-i-permanent/kursy-permanentnogo-makiyazha-nachalo</url>
+        <price>149100</price>
+        <oldprice>372900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/ffd2c53273d0cbab4fb360e20511ac6b.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете освоить перманентный макияж с нуля? В Эколь вы начнете с основ: изучите строение кожи, научитесь подбирать форму и цвет бровей, освоите пудровую технику и отработаете процедуру на практике под контролем преподавателя. Всего за 5 занятий получите базовые навыки для старта в профессии</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">37</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="cc00a9cc-af6f-2cd9-dd3f-67166c6bcced" available="true">
+        <name>Курсы повышения квалификации по перманентному макияжу</name>
+        <url>https://almaty.ecole.kz/tatu-i-permanent/kursy-permanentnogo-makiyazha-povyshenie</url>
+        <price>165800</price>
+        <oldprice>414500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/12/2e309db5ba8c71b866fe5c1bdd431651.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Хотите расширить свои навыки и освоить перманентный макияж губ и век? В Эколь вы изучите акварельную и помадную техники, научитесь выполнять межресничку и классическую стрелку. Отработаете движения на искусственной коже и закрепите навыки на практических занятиях под руководством преподавателя</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">42</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13900</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="79ec4b70-f963-dfa6-2e52-69c545e6cde1" available="true">
+        <name>Профессия «Стилист-имиджмейкер»</name>
+        <url>https://almaty.ecole.kz/style-school/programm-stilist-imidzhmejker</url>
+        <price>146100</price>
+        <oldprice>365400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://almaty.ecole.kz/files/2021/01/49291e4003aa75f70b4a1e44eb891518_thumbs/1280x720.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Станьте специалистом по индивидуальному сопровождению покупок и организации модных съемок. Обучение построено по системе Эколь: разделы программы, разборы и фундаментальные принципы помогут создавать уникальные образы, развивать стиль и зарабатывать на консультациях. Актуальные материалы и тенденции 2026 года</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">53</param>
+        <param name="Срок обучения">1-3 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12200</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="cb6d51e6-9d6b-1461-c5d2-69c540c454f2" available="true">
+        <name>Курсы стилистов для начинающих</name>
+        <url>https://almaty.ecole.kz/style-school/aspiring-stylist</url>
+        <price>59400</price>
+        <oldprice>148600</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/05/9c2a08aaf99a36b9f175ad953afbb5f8.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что чувство стиля можно освоить? Это нормально. В Эколь системный подход: сначала вы разбираете теорию цвета, типы фигур и принципы композиции, затем учитесь сочетать фактуры и принты, работаете над образами и только после — берете первых клиентов</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">20</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9900</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="9e240664-e3c4-9e0f-8f0c-69c543f91ff0" available="true">
+        <name>Курсы капсульного гардероба</name>
+        <url>https://almaty.ecole.kz/style-school/kursy-ehffektivnogo-shopinga</url>
+        <price>51300</price>
+        <oldprice>128300</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/37f3dad970bfbe6bb0fa1d1463d86d76.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь обучение начинается с простых алгоритмов и честного разбора, затем вы разбираете свои вещи на практике, и только потом переходите к новым покупкам — с поддержкой и без чувства стыда.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">12</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="4f9df095-b4cc-49d1-0955-61654b9f5fd9" available="true">
+        <name>Курсы консультирования по стилю</name>
+        <url>https://almaty.ecole.kz/style-school/kursy-stilistiki-na-praktike</url>
+        <price>77000</price>
+        <oldprice>192500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/06/baf7376d7159e65eb84239fdd986ca9e.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете помочь другому человеку разобраться в стиле? Это нормально. На курсе École вы сначала поймёте основы и алгоритмы подбора, затем потренируетесь консультировать “на живых людях” — и только потом перейдёте к самостоятельным консультациям, уже с пониманием и без излишнего волнения.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">21</param>
+        <param name="Срок обучения">2-3 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="cf05379d-1fdc-dd18-4b72-651d395caf4e" available="true">
+        <name>Профессия «Швея-портной»</name>
+        <url>https://almaty.ecole.kz/sewing-school/programm-designer-of-clothes</url>
+        <price>287400</price>
+        <oldprice>718500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2021/01/f4526cbdcf9be4e6b4f54acd4ea8a949_thumbs/1280x720.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс, на котором вы научитесь шить с нуля стильную одежду, идеально подходящую вам по размеру и фасону. Сможете шить оригинальные вещи для своих близких или начнёте брать частные заказы</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">148</param>
+        <param name="Срок обучения">2-5 месяцев</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">24000</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="a9507949-ed5d-7659-6c7d-651d9e5c6c61" available="true">
+        <name>Профессия «Модельер-конструктор одежды»</name>
+        <url>https://almaty.ecole.kz/sewing-school/programm-fashion-designer</url>
+        <price>282200</price>
+        <oldprice>705500</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2022/03/79868b7f68a0ee3a06960842d98c139c_thumbs/1280x720.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы научитесь делать эскизы, моделировать комплекты, конструировать изделия и работать на швейной машине и оверлоке. Обучение построено по системе Эколь: фундаментальные принципы, практика на моделях и разборы работ помогут создавать коллекции, формировать портфолио и зарабатывать в сфере моды</description>
+        <param name="Тип">Профессия</param>
+        <param name="Академические часы">190</param>
+        <param name="Срок обучения">3-7 месяцев</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">23600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="95892b84-2ac9-201d-a1bf-670e71b4c874" available="true">
+        <name>Базовый курс по кройке и шитью</name>
+        <url>https://almaty.ecole.kz/sewing-school/bazovyj-kurs-po-krojke-i-shityu</url>
+        <price>55200</price>
+        <oldprice>138000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/11/e73875abd6234b4141132b0f00713d13.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Давно хотите попробовать шить, но не знаете, с чего начать? Научитесь пользоваться швейной машинкой и оверлоком, разбираться в тканях, выполнять основные швы и правильно раскраивать материал. На практических занятия вы познакомитесь с главными этапами шитья и получите базовые навыки, с которыми сможете продолжить создавать одежду, аксессуары и домашний текстиль</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Срок обучения">1-2 недели</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="6597c814-f54f-c2dd-4d64-6229f4d7bc92" available="true">
+        <name>Курсы по созданию своего бренда одежды</name>
+        <url>https://almaty.ecole.kz/sewing-school/clothing-manufacturing</url>
+        <price>46000</price>
+        <oldprice>115200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/clothing-manufacturing-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы погрузитесь в процесс создания бренда: научитесь подбирать материалы, работать с командой, готовить ТЗ и формировать коллекцию. Практические модули и наставничество Эколь помогут уверенно запустить собственный бренд и начать зарабатывать на авторских изделиях</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">16</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="e4a8e43a-b90e-d133-c219-670e759d1a6d" available="false">
+        <name>Курсы дизайна и пошива нижнего белья</name>
+        <url>https://almaty.ecole.kz/sewing-school/courses-sewing-underwear</url>
+        <price>84300</price>
+        <oldprice>210900</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2024/11/b6f1b6c500b63d2f02c5d58fd88e63dd_thumbs/343x500.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы разберете процесс создания белья: мерки, конструирование, моделирование и пошив. Практика и поддержка наставников Эколь помогут собрать портфолио и начать зарабатывать на пошиве белья с идеальной посадкой</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">53</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7100</param>
+      </offer>
+      <offer id="482e0336-0711-da46-5621-651d85170add" available="true">
+        <name>Курсы конструирования, моделирования и пошива женской рубашки</name>
+        <url>https://almaty.ecole.kz/sewing-school/poshiv-rubashki</url>
+        <price>150800</price>
+        <oldprice>377000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/images/courses/poshiv-rubashki-kz.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс, на котором вы освоите полный процесс создания женской рубашки: от выбора ткани до снятия мерок; сможете проектировать и моделировать женскую рубашку индивидуального фасона</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">36</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="4f810b17-6c62-1635-c5e6-651706b705f1" available="true">
+        <name>Курсы конструирования, моделирования и пошива платья</name>
+        <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-1</url>
+        <price>150800</price>
+        <oldprice>377000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/10/aed9195b939fc1633a319ae255456cb0_thumbs/343x500.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы научитесь строить базовую конструкцию, выполнять пошив рукавов и воротника, моделировать изделие по фигуре. Сможете шить платья любых фасонов по индивидуальным меркам</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12600</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="d8660e67-a1bc-f49b-d24c-6513e38e8fb8" available="true">
+        <name>Курсы конструирования, моделирования и пошива брюк</name>
+        <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-3</url>
+        <price>76500</price>
+        <oldprice>191400</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/03/558b86c4a9ade3447f21f7a13c4692df_thumbs/343x500.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>На нашем курсе вы создадите собственную базовую конструкцию. На ее основе изучите все типы моделирования брюк. Научитесь обрабатывать необходимые узлы и сошьете брюки собственного дизайна</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6400</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="ddf3db0d-8486-75d9-2ff0-6513224cac04" available="true">
+        <name>Курсы конструирования, моделирования и пошива юбки</name>
+        <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-4</url>
+        <price>75000</price>
+        <oldprice>187700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/10/8203db1be9eacff172687fcb36dd5fe7_thumbs/343x500.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Практический курс, на котором вы освоите методику построения, моделирования и пошива не только базовой юбки, но и сможете создать юбку собственного дизайна</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">32</param>
+        <param name="Срок обучения">1 месяц</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6300</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="edd7cb8a-112a-4bcd-751b-6229f9aa04ec" available="true">
+        <name>Курсы дизайна одежды</name>
+        <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-5</url>
+        <price>77200</price>
+        <oldprice>193200</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://almaty.ecole.kz/files/2023/03/51aa76e6f0d81b7500f4869d7afbdff9_thumbs/343x500.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Вы освоите дизайн одежды: поиск вдохновения, создание мудбордов, эскизов и структуры коллекции. Научитесь моделировать базовые модели и считать смету. Наставничество Эколь поможет формировать гардеробы клиентам и уверенно начать карьеру дизайнера</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">1-2 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">6500</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="cfa84741-be6e-c97b-f587-6a71f730552f" available="true">
+        <name>Курсы старта карьеры в сфере красоты</name>
+        <url>https://almaty.ecole.kz/beauty-marketing/beauty-salon</url>
+        <price>54600</price>
+        <oldprice>136700</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>10</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/5803317ae359e787da4db53fdabe9eb0.png</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, с чего начать работу после обучения на мастера? Это нормально. На курсе вы пошагово разберёте старт в сфере красоты: как выбрать формат работы, понять свою аудиторию, оформить себя как специалиста, найти первых клиентов, начать вести соцсети, общаться с клиентами и действовать уверенно даже в сложных ситуациях.</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">5</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="a853ac1d-2c99-2008-7eaf-667e7559576b" available="true">
+        <name>Курсы маркетинга в сфере красоты: практический курс по продвижению салонов и мастеров</name>
+        <url>https://almaty.ecole.kz/beauty-marketing/marketing-v-byuti</url>
+        <price>115600</price>
+        <oldprice>289000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>10</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/08/c55b83f73e69a33fda4bf450eb3fcf75.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете продвигать салон или свои услуги без маркетолога? Это нормально. На курсе вы разберете маркетинг бьюти-бизнеса пошагово: от позиционирования и упаковки до рекламы в Яндекс Картах, 2ГИС, ВКонтакте, работы с клиентской базой и построения стратегии роста</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">52</param>
+        <param name="Срок обучения">2-3 месяца</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9700</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="3737d1a7-53c4-db37-ea30-698da98dafff" available="true">
+        <name>Курсы по нейросетям для мастеров красоты</name>
+        <url>https://almaty.ecole.kz/beauty-marketing/nejroseti-dlya-masterov-krasoty</url>
+        <price>54800</price>
+        <oldprice>137000</oldprice>
+        <currencyId>KZT</currencyId>
+        <categoryId>10</categoryId>
+        <picture>https://almaty.ecole.kz/files/2026/07/c8dba715c8f0d482b9eba3ee550ab0cb.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Сомневаетесь, что сможете разобраться в нейросетях и применять их в работе без технических знаний? Это нормально. На курсе вы простыми словами разберете, как ИИ помогает бьюти-мастеру: создавать контент, писать тексты, делать визуал и видео, общаться с клиентами, повышать записи и экономить время каждый день</description>
+        <param name="Тип">Курс</param>
+        <param name="Академические часы">20</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="ea69f0aa-aca9-9572-60d0-5d77cad38a47" available="true">
+        <name>Абонемент: Мастер полного образа</name>
+        <url>https://almaty.ecole.kz/manicure-school/programm-beauty-specialist</url>
+        <price>1310800</price>
+        <currencyId>KZT</currencyId>
+        <categoryId>11</categoryId>
+        <picture>https://almaty.ecole.kz/images/abonement/hero-6f65e647.jpg</picture>
+        <vendor>Академия Эколь</vendor>
+        <description>Пройдите обучение на расширенном курсе специалистов индустрии красоты в школе маникюра в Алматы. Научитесь современным техникам в области косметологии, парикмахерского дела и визажа и получите первую профессию уже через 3 месяца</description>
+        <param name="Тип">Абонемент</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">109300</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
