@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Товарный YML-фид курсов Академии Эколь (Казахстан).
-Запуск: python3 make_feed.py [домен]     по умолчанию ecole.kz
+Запуск: python3 make_feed.py [домен] [папка]     по умолчанию ecole.kz и текущая папка
 Результат: feed_<домен>.xml и feed_<домен>.xlsx (таблица для проверки, нужен openpyxl).
-Курсы с пометкой «Программа дорабатывается» (без цены на странице) идут с available="false"."""
-import re, sys, json, html, time, datetime, urllib.request
+Курсы с пометкой «Программа дорабатывается» (без цены на странице) идут с available="false".
+Файлы переписываются, только если данные изменились. Если страницы не читаются или курсов стало
+заметно меньше, скрипт завершается с ошибкой и оставляет прежний фид."""
+import os, re, sys, json, html, time, datetime, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from xml.sax.saxutils import escape
 
 DOMAIN = sys.argv[1] if len(sys.argv) > 1 else 'ecole.kz'
+OUT = sys.argv[2] if len(sys.argv) > 2 else '.'
 BASE = 'https://' + DOMAIN
 SCHOOLS = ['cosmetology-school', 'massage-school', 'manicure-school', 'browmaker-lashmaker', 'makeup-school',
            'barber-school', 'tatu-i-permanent', 'style-school', 'sewing-school', 'beauty-marketing']
@@ -84,16 +87,25 @@ def table(rows, path):
     ws.row_dimensions[1].height = 32; ws.freeze_panes = 'D2'; ws.auto_filter.ref = ws.dimensions
     wb.save(path)
 
+def safe_parse(url):
+    try:
+        r = parse(url)
+        if not r['id'] or not r['name'] or not r['price']: raise ValueError('нет id, названия или цены')
+        if r['price'] != r['price_ld'] or r['price_shown'] not in (0, r['price']): raise ValueError('цены на странице расходятся')
+        return r
+    except Exception as e:
+        print(f'ПРОПУСК {url}: {e!r}')
+
 def main():
     urls = [u for u in re.findall(r'<loc>\s*([^<\s]+)', get(BASE + '/sitemap.xml'))
             if u.startswith(BASE + '/') and u.count('/') == 4 and u.split('/')[3] in SCHOOLS]
-    with ThreadPoolExecutor(8) as ex: rows = list(ex.map(parse, dict.fromkeys(urls)))
+    with ThreadPoolExecutor(8) as ex: rows = [r for r in ex.map(safe_parse, dict.fromkeys(urls)) if r]
     seen, out = set(), []
     for r in sorted(rows, key=lambda r: (not (r['bundle'] and r['school_id'] == 'manicure-school'), SCHOOLS.index(r['school_id']), not r['is_prof'], r['path'])):
         if r['bundle']: r['school_id'], r['school'] = 'bundle', 'Абонементы'
         if r['id'] in seen or not r['price']: continue
         seen.add(r['id']); out.append(r)
-    out.append(out.pop(0)) if out[0]['bundle'] else None
+    if out and out[0]['bundle']: out.append(out.pop(0))
     cats = {}
     for r in out: r['cat'] = cats.setdefault(r['school'], len(cats) + 1)
     now = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
@@ -118,8 +130,14 @@ def main():
         par('Платёж в рассрочку', r['month'], ' unit="₸/мес"'); par('Срок рассрочки', r['months'], ' unit="мес"')
         x.append('      </offer>')
     x += ['    </offers>', '  </shop>', '</yml_catalog>', '']
-    name = 'feed_' + DOMAIN.replace('.', '_')
-    open(name + '.xml', 'w', encoding='utf8').write('\n'.join(x))
+    name = os.path.join(OUT, 'feed_' + DOMAIN.replace('.', '_'))
+    xml, prev = '\n'.join(x), ''
+    if os.path.exists(name + '.xml'): prev = open(name + '.xml', encoding='utf8').read()
+    if len(out) < max(1, 0.9 * prev.count('<offer ')):
+        sys.exit(f'Собрано {len(out)} офферов, было {prev.count("<offer ")}: фид не перезаписан')
+    strip = lambda s: re.sub(r'<yml_catalog date="[^"]*">', '', s)
+    if strip(xml) == strip(prev): return print(f'{len(out)} офферов, изменений нет')
+    open(name + '.xml', 'w', encoding='utf8').write(xml)
     table(out, name + '.xlsx')
     print(f'{len(urls)} страниц → {len(out)} офферов, {len(cats)} категорий → {name}.xml')
 

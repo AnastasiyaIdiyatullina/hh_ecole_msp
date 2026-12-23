@@ -32,12 +32,16 @@ jobs:
         if: "!cancelled()"
         run: python build_feed.py --feed docs/feed_ecole.xml
 
+      - name: Пересобрать фид Эколь Казахстан
+        if: "!cancelled()"
+        run: python make_feed.py ecole.kz docs
+
       - name: Закоммитить, если цены изменились
         if: "!cancelled()"
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add docs/feed.xml docs/feed_ecole.xml
+          git add docs/feed.xml docs/feed_ecole.xml docs/feed_ecole_kz.xml docs/feed_ecole_kz.xlsx
           if git diff --cached --quiet; then
             echo "Изменений нет"
           else
