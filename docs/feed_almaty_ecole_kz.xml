@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23T20:38:58+03:00">
+<yml_catalog date="2026-12-24T23:02:09+00:00">
   <shop>
     <name>Академия Эколь</name>
     <company>Академия красоты Эколь</company>
@@ -24,7 +24,7 @@
       <offer id="b895a4fd-1b46-d66a-1c3a-672b726af734" available="true">
         <name>Профессия «Нутрициолог»</name>
         <url>https://almaty.ecole.kz/cosmetology-school/programm-nutriciolog</url>
-        <price>137500</price>
+        <price>206300</price>
         <oldprice>343900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -34,13 +34,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">36</param>
         <param name="Срок обучения">1-3 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">11500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">17200</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="abc9fe22-650b-0ffe-45d1-68dd55138d66" available="true">
         <name>Профессия «Косметолог-эстетист (без мед. образования)»</name>
         <url>https://almaty.ecole.kz/cosmetology-school/programm-professiya-kosmetolog-estetist</url>
-        <price>253300</price>
+        <price>380000</price>
         <oldprice>633400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -50,13 +50,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">158</param>
         <param name="Срок обучения">2-4 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">21200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">31700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="cbf9175b-8aee-6dd4-f42a-69247536cd1e" available="true">
         <name>Профессия «Мастер по депиляции»</name>
         <url>https://almaty.ecole.kz/cosmetology-school/programm-professiya-master-depilyacii</url>
-        <price>93800</price>
+        <price>140800</price>
         <oldprice>234700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -66,13 +66,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">47</param>
         <param name="Срок обучения">2-5 недель</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11800</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="21830603-d59a-a26b-696e-63bd2af02d95" available="true">
         <name>Курсы дерматологии и анатомии лица</name>
         <url>https://almaty.ecole.kz/cosmetology-school/cosmetology</url>
-        <price>15500</price>
+        <price>23300</price>
         <oldprice>38900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -81,13 +81,13 @@
         <description>Курс по системе Эколь: вы изучите анатомию лица и шеи, основы дерматологии и принципы работы с кожей. Эти знания помогут безопасно работать косметологом, правильно подбирать процедуры и организовывать рабочее место по стандартам индустрии</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">2</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">2600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">3900</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="5bdf278c-098c-1a95-2623-68dd5747ba18" available="true">
         <name>Курсы депиляции</name>
         <url>https://almaty.ecole.kz/cosmetology-school/depilyaciya-voskom</url>
-        <price>41600</price>
+        <price>62400</price>
         <oldprice>104000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -97,13 +97,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">20</param>
         <param name="Срок обучения">5 дней</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10400</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="83c2d3b7-26a0-3811-32fd-672b712f72d3" available="true">
         <name>Курсы интегративной нутрициологии</name>
         <url>https://almaty.ecole.kz/cosmetology-school/integrativ-nutrition</url>
-        <price>54000</price>
+        <price>81100</price>
         <oldprice>135200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -112,13 +112,13 @@
         <description>Практический курс по системе Эколь: научитесь составлять программы питания под цель, особенности здоровья и образ жизни человека. Теория, разборы кейсов и наставничество подготовят вас к работе с клиентами и формированию собственного подхода</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13600</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="680a0e58-a5d1-d359-f818-68dd5727bbab" available="true">
         <name>Курсы аппаратной косметологии</name>
         <url>https://almaty.ecole.kz/cosmetology-school/kursy-apparatnoj-kosmetologii</url>
-        <price>162800</price>
+        <price>244300</price>
         <oldprice>407200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -128,13 +128,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">44</param>
         <param name="Срок обучения">2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">13600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="a72ab422-239a-b65b-1ead-66fd4b281f6d" available="true">
         <name>Курсы шугаринга</name>
         <url>https://almaty.ecole.kz/cosmetology-school/kursy-depilyacii</url>
-        <price>53200</price>
+        <price>79800</price>
         <oldprice>133000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -144,13 +144,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">11</param>
         <param name="Срок обучения">1-2 дня</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13300</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="ced5ff6b-beb4-3061-015d-6578729805b2" available="true">
         <name>Курсы повышения квалификации по депиляции</name>
         <url>https://almaty.ecole.kz/cosmetology-school/kursy-depilyacii-povishenie-kvalifikacii</url>
-        <price>59500</price>
+        <price>89300</price>
         <oldprice>148900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -160,13 +160,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">2 дня</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">10000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">14900</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="83c7d0d2-4577-6da7-2f9d-68dd56a84116" available="true">
         <name>Курсы эстетической косметологии</name>
         <url>https://almaty.ecole.kz/cosmetology-school/kursy-esteticheskoj-kosmetologii</url>
-        <price>162800</price>
+        <price>244300</price>
         <oldprice>407200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -176,13 +176,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">50</param>
         <param name="Срок обучения">2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">13600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="31e6bcf0-03a4-3cec-fc17-68dd5791b20f" available="true">
         <name>Курсы косметологии Спа</name>
         <url>https://almaty.ecole.kz/cosmetology-school/kursy-kosmetologii-spa</url>
-        <price>46800</price>
+        <price>70200</price>
         <oldprice>117000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -192,13 +192,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">3 дня</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11700</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="9196d20f-e7e4-29ff-43f0-672b6ef4a161" available="true">
         <name>Курсы основы нутрициологии</name>
         <url>https://almaty.ecole.kz/cosmetology-school/nutrition-courses</url>
-        <price>101600</price>
+        <price>152400</price>
         <oldprice>254000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>1</categoryId>
@@ -207,13 +207,13 @@
         <description>Курс по системе Эколь: погрузитесь в нутрициологию, научитесь составлять рацион без жестких ограничений, разбираться в витаминах и минералах. Практика и кейсы помогут применять знания для себя и клиентов и зарабатывать на консультациях</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">32</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="acda0fc5-a29e-11d4-1b5f-631841d8c95d" available="true">
         <name>Профессия «Массажист»</name>
         <url>https://almaty.ecole.kz/massage-school/programm-massage_therapist</url>
-        <price>210600</price>
+        <price>315900</price>
         <oldprice>526500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -223,13 +223,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">88</param>
         <param name="Срок обучения">2-3 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">17600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">26400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="9866b49d-231b-28b4-f22c-692476bc659c" available="false">
         <name>Профессия «Мастер массажа лица»</name>
         <url>https://almaty.ecole.kz/massage-school/programm-professiya-master-massazha-lica</url>
-        <price>244600</price>
+        <price>366900</price>
         <oldprice>611500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -239,12 +239,12 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">43</param>
         <param name="Срок обучения">2-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">20400</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">30600</param>
       </offer>
       <offer id="7000060" available="true">
         <name>Курсы антицеллюлитного массажа</name>
         <url>https://almaty.ecole.kz/massage-school/course-anticellulite-massage</url>
-        <price>51900</price>
+        <price>77900</price>
         <oldprice>129900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -254,13 +254,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">24</param>
         <param name="Срок обучения">2-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13000</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="93e63258-d033-9cac-eaea-5d07a2dd8fd8" available="true">
         <name>Курсы фейсбилдинга и гимнастики лица</name>
         <url>https://almaty.ecole.kz/massage-school/course-facebuilding</url>
-        <price>61400</price>
+        <price>92200</price>
         <oldprice>153700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -270,13 +270,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">10300</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">15400</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="98127647-23d7-e84a-40f2-613f70aac571" available="false">
         <name>Курсы буккального массажа</name>
         <url>https://almaty.ecole.kz/massage-school/courses-buccal-massage</url>
-        <price>30700</price>
+        <price>46100</price>
         <oldprice>76900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -289,7 +289,7 @@
       <offer id="a7e27f7c-b99e-f0e9-bb08-61e67e7ad5d0" available="true">
         <name>Курсы фейслифтинга</name>
         <url>https://almaty.ecole.kz/massage-school/face-lifting</url>
-        <price>19200</price>
+        <price>28800</price>
         <oldprice>48000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -298,13 +298,13 @@
         <description>Практический курс по системе Эколь, где вы освоите эффективные техники самомассажа Гуаша. Узнаете, как улучшать овал лица, уменьшать отечность и возвращать тонус коже. Знания помогут экономить на салонах и применять методику как для себя, так и в работе с клиентами</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">1.5</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">3200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">4800</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="d36fe275-1846-c88c-02c9-613fbea1731e" available="false">
         <name>Курсы лимфодренажного массажа лица</name>
         <url>https://almaty.ecole.kz/massage-school/facial-massage</url>
-        <price>40100</price>
+        <price>60200</price>
         <oldprice>100400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -318,7 +318,7 @@
       <offer id="3bb58b3c-f87a-7a99-857e-613fbe548ace" available="true">
         <name>Курсы миофасциального массажа лица</name>
         <url>https://almaty.ecole.kz/massage-school/facial-massage-2</url>
-        <price>40100</price>
+        <price>60200</price>
         <oldprice>100400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -328,13 +328,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">6</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10100</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="47259370-c2f3-821a-7309-5fc76632274c" available="false">
         <name>Курсы массажа Гуаша</name>
         <url>https://almaty.ecole.kz/massage-school/guasha_massage</url>
-        <price>18100</price>
+        <price>27200</price>
         <oldprice>45300</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -348,7 +348,7 @@
       <offer id="d8ad2dfd-4304-65d1-d741-5d95e862e789" available="false">
         <name>Курсы массажа Кобидо</name>
         <url>https://almaty.ecole.kz/massage-school/kobido-courses</url>
-        <price>175600</price>
+        <price>263400</price>
         <oldprice>439000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -362,7 +362,7 @@
       <offer id="5b05ceb5-da74-e54d-9680-68dd57b88da9" available="true">
         <name>Курсы косметического массажа лица</name>
         <url>https://almaty.ecole.kz/massage-school/kursy-kosmeticheskogo-massazha-lica</url>
-        <price>55200</price>
+        <price>82800</price>
         <oldprice>138000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -372,13 +372,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">29</param>
         <param name="Срок обучения">1 неделя</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13800</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="36f3ae0a-d3a0-b41b-e7f5-631f001e3b0f" available="true">
         <name>Курсы классического массажа</name>
         <url>https://almaty.ecole.kz/massage-school/kursy-massazha</url>
-        <price>66200</price>
+        <price>99400</price>
         <oldprice>165700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -388,13 +388,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">32</param>
         <param name="Срок обучения">2-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">11100</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">16600</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="1c882eaa-6fb6-487c-4cc0-631f0048ed9b" available="true">
         <name>Курсы миофасциального массажа тела</name>
         <url>https://almaty.ecole.kz/massage-school/kursy-miofascionalnogo-massazha</url>
-        <price>95400</price>
+        <price>143100</price>
         <oldprice>238500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -404,13 +404,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12000</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="a1d1d5ec-f374-8e8a-e36c-6706608a1033" available="true">
         <name>Практическое занятие по массажу</name>
         <url>https://almaty.ecole.kz/massage-school/praktika-massaja</url>
-        <price>21100</price>
+        <price>31700</price>
         <oldprice>52900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -420,13 +420,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">3</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">3600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">5300</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="7000099" available="true">
         <name>Курсы расслабляющего массажа</name>
         <url>https://almaty.ecole.kz/massage-school/relaxing_massage</url>
-        <price>33800</price>
+        <price>50700</price>
         <oldprice>84500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -436,13 +436,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">5700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8500</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="f35154c3-d71b-e5ee-413d-5e820b387f18" available="false">
         <name>Курсы тейпирования</name>
         <url>https://almaty.ecole.kz/massage-school/teypirovanie</url>
-        <price>45400</price>
+        <price>68100</price>
         <oldprice>113500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>2</categoryId>
@@ -451,12 +451,12 @@
         <description>Практический курс по системе Эколь: изучите анатомию, принципы работы мышц и техники эстетического тейпирования. Научитесь корректировать лицо и фигуру безопасно и эффективно. Практика на моделях поможет расширить спектр услуг и повысить доход</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">2</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11400</param>
       </offer>
       <offer id="36bdea1d-5236-b6cd-33e8-6a2708ae6b68" available="true">
         <name>Профессия «Мастер маникюра»</name>
         <url>https://almaty.ecole.kz/manicure-school/programm-professiya-master-manikyura</url>
-        <price>160000</price>
+        <price>240000</price>
         <oldprice>400000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>3</categoryId>
@@ -466,13 +466,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">58</param>
         <param name="Срок обучения">3-7 недель</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">13400</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20000</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="deb7c56b-0eff-2f86-9bfd-6a26fbaf9545" available="true">
         <name>Курсы маникюра для начинающих</name>
         <url>https://almaty.ecole.kz/manicure-school/kursy-manikyura-dlya-nachinayushchih</url>
-        <price>66600</price>
+        <price>100000</price>
         <oldprice>166700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>3</categoryId>
@@ -482,13 +482,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">24</param>
         <param name="Срок обучения">3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">11100</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">16700</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="d437090c-7b38-1d34-c1ab-6a2703ce70fb" available="true">
         <name>Курсы наращивания ногтей гелем и полигелем</name>
         <url>https://almaty.ecole.kz/manicure-school/kursy-narashchivaniya-nogtej-gelem</url>
-        <price>86600</price>
+        <price>130000</price>
         <oldprice>216700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>3</categoryId>
@@ -497,13 +497,13 @@
         <description>Сомневаетесь, что освоите наращивание ногтей без постоянного контроля преподавателя? Это нормально. В Эколь вы будете учиться на реальной практике: от подготовки ногтевой пластины до коррекции и снятия материала.</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">30</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7300</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10900</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="7000013" available="true">
         <name>Курсы педикюра</name>
         <url>https://almaty.ecole.kz/manicure-school/kursy-pedikyura</url>
-        <price>76600</price>
+        <price>115000</price>
         <oldprice>191700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>3</categoryId>
@@ -513,13 +513,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6400</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9600</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="43d3097d-f86e-b9f2-8c6a-6a26fc62dda7" available="true">
         <name>Курсы повышения квалификации по маникюру</name>
         <url>https://almaty.ecole.kz/manicure-school/kursy-povysheniya-kvalifikacii-po-manikyuru</url>
-        <price>53300</price>
+        <price>80000</price>
         <oldprice>133400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>3</categoryId>
@@ -529,13 +529,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13400</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="9c07da56-b056-a25e-5858-623c762aa461" available="false">
         <name>Курсы дизайна ногтей</name>
         <url>https://almaty.ecole.kz/manicure-school/nail-art</url>
-        <price>79700</price>
+        <price>119600</price>
         <oldprice>199400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>3</categoryId>
@@ -549,7 +549,7 @@
       <offer id="44025405-f748-e105-ebd2-6a9061a12b52" available="true">
         <name>Профессия «Эксперт по дизайну взгляда»</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-ekspert-po-modelirovaniyu-vzglyada</url>
-        <price>147000</price>
+        <price>220500</price>
         <oldprice>367500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -559,13 +559,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">66</param>
         <param name="Срок обучения">3-6 недель</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">12300</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">18400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="91ab5118-5795-5185-bf8c-68dd23b02d9b" available="true">
         <name>Профессия «Специалист по ламинированию ресниц и бровей (ламимейкер)»</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-lamimaker</url>
-        <price>91600</price>
+        <price>137500</price>
         <oldprice>229200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -575,13 +575,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">20</param>
         <param name="Срок обучения">1-2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="21726141-db1d-0117-0d59-6a905807b4ff" available="true">
         <name>Профессия «Мастер по наращиванию ресниц (лэшмейкер)»</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-professiya-leshmejker</url>
-        <price>125800</price>
+        <price>188800</price>
         <oldprice>314700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -591,13 +591,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">51</param>
         <param name="Срок обучения">2-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">10500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">15800</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="8b684f4d-5a5c-5990-805b-6a90529c1447" available="true">
         <name>Профессия «Курс мастера: классика и объемные техники»</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-professiya-master-klassiki-i-obemnyh-tekhnik</url>
-        <price>104700</price>
+        <price>157100</price>
         <oldprice>261900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -607,13 +607,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">36</param>
         <param name="Срок обучения">1-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13100</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="929b3cda-7667-1bc8-051b-6454d965980c" available="true">
         <name>Профессия «Специалист по коррекции бровей (бровист)»</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/programm-program-brow-master</url>
-        <price>91400</price>
+        <price>137100</price>
         <oldprice>228500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -623,13 +623,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">22</param>
         <param name="Срок обучения">1-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="dc351ccd-e402-471d-0a1d-627e0a5f16d7" available="true">
         <name>Курсы коррекции и окрашивания бровей</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/course_correction_and_coloring_eyebrows</url>
-        <price>30600</price>
+        <price>45900</price>
         <oldprice>76500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -639,13 +639,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">8</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">5100</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="1d85daec-6194-9ad9-62e8-6454cc6ae6b4" available="true">
         <name>Курсы моделирования и сложного окрашивания бровей</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/eyebrow-correction-thread</url>
-        <price>37800</price>
+        <price>56700</price>
         <oldprice>94500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -655,13 +655,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">10</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6300</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9500</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="1f7571dd-b336-cf38-7bd6-627e0bad00d1" available="true">
         <name>Курсы классического наращивания ресниц</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/kursy-naraschivaniya-resnic-i-pokraski-brovei</url>
-        <price>46800</price>
+        <price>70300</price>
         <oldprice>117200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -671,13 +671,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">2 дня</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11800</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="eee30692-7d1b-24ae-1007-6a902d9c0ff8" available="true">
         <name>Курсы объемного наращивания ресниц</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/kursy-obemnogo-narashchivaniya-resnic</url>
-        <price>65400</price>
+        <price>98100</price>
         <oldprice>163500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -687,13 +687,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">20</param>
         <param name="Срок обучения">3 дня</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">10900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">16400</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="6817261d-7f93-82b7-815f-6454ec57f41e" available="true">
         <name>Курсы ламинирования и ботокса ресниц</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/laminating_eyelashes</url>
-        <price>29700</price>
+        <price>44600</price>
         <oldprice>74400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -703,13 +703,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">8</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">5000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7500</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="b2cc0ad9-5639-90e5-5882-627e0a097433" available="true">
         <name>Курсы ламинирования и ботокса бровей</name>
         <url>https://almaty.ecole.kz/browmaker-lashmaker/laminirovanie-brovei</url>
-        <price>34600</price>
+        <price>51900</price>
         <oldprice>86500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>4</categoryId>
@@ -719,13 +719,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">4</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">5800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">8700</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="b60d586b-1d39-5d57-9673-638889fe2395" available="true">
         <name>Профессия «Визажист-стилист»</name>
         <url>https://almaty.ecole.kz/makeup-school/programm-makeup_artist_hair_stylist</url>
-        <price>266700</price>
+        <price>400100</price>
         <oldprice>666900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>5</categoryId>
@@ -735,13 +735,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">108</param>
         <param name="Срок обучения">2-4 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">22300</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">33400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="7000003" available="true">
         <name>Профессия «Визажист»</name>
         <url>https://almaty.ecole.kz/makeup-school/programm-visage</url>
-        <price>141200</price>
+        <price>211900</price>
         <oldprice>353200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>5</categoryId>
@@ -751,13 +751,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">60</param>
         <param name="Срок обучения">3-8 недель</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">11800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">17700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="c925e30a-54df-a93c-f1ae-64de27eb11ba" available="true">
         <name>Профессия «Визажист-специалист по коррекции бровей (бровист)»</name>
         <url>https://almaty.ecole.kz/makeup-school/programm-vizazhist-brovist</url>
-        <price>241900</price>
+        <price>362900</price>
         <oldprice>604900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>5</categoryId>
@@ -767,13 +767,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">82</param>
         <param name="Срок обучения">1-3 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">20200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">30300</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="7000126" available="true">
         <name>Курсы профессионального макияжа</name>
         <url>https://almaty.ecole.kz/makeup-school/professional-makeup</url>
-        <price>91400</price>
+        <price>137200</price>
         <oldprice>228700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>5</categoryId>
@@ -783,13 +783,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">40</param>
         <param name="Срок обучения">1,5 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="7000026" available="true">
         <name>Курсы визажистов для начинающих</name>
         <url>https://almaty.ecole.kz/makeup-school/visage</url>
-        <price>74600</price>
+        <price>112000</price>
         <oldprice>186700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>5</categoryId>
@@ -799,13 +799,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">20</param>
         <param name="Срок обучения">3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6300</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="d3d6b412-f03b-0e84-ac19-60d9e17f0d4c" available="true">
         <name>Профессия «Мастер барбершопа»</name>
         <url>https://almaty.ecole.kz/barber-school/programm-barber</url>
-        <price>210000</price>
+        <price>315000</price>
         <oldprice>525000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -815,13 +815,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">116</param>
         <param name="Срок обучения">2-3 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">17500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">26300</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="8dffc852-7925-d7d4-4156-6932feb4fe39" available="true">
         <name>Профессия «Колорист»</name>
         <url>https://almaty.ecole.kz/barber-school/programm-professiya-colorist</url>
-        <price>200100</price>
+        <price>300200</price>
         <oldprice>500400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -831,13 +831,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">130</param>
         <param name="Срок обучения">3-6 недель</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">16700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">25100</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="c92e582f-9c91-5cc8-5255-693305ef2395" available="true">
         <name>Профессия «Парикмахер»</name>
         <url>https://almaty.ecole.kz/barber-school/programm-professiya-parikmaher</url>
-        <price>225000</price>
+        <price>337500</price>
         <oldprice>562500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -847,13 +847,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">302</param>
         <param name="Срок обучения">2-4 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">18800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">28200</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="7c58d2e4-009e-0406-01a6-6933024b2203" available="true">
         <name>Профессия «Парикмахер-стилист»</name>
         <url>https://almaty.ecole.kz/barber-school/programm-professiya-parikmaher-stilist</url>
-        <price>354000</price>
+        <price>531000</price>
         <oldprice>885000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -863,13 +863,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">524</param>
         <param name="Срок обучения">4-8 месяцев</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">29500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">44300</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="f0e2865d-7d03-c01b-43e4-6932fb36a51f" available="true">
         <name>Профессия «Парикмахер-универсал»</name>
         <url>https://almaty.ecole.kz/barber-school/programm-professiya-parikmaher-universal</url>
-        <price>293300</price>
+        <price>440000</price>
         <oldprice>733400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -879,13 +879,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">432</param>
         <param name="Срок обучения">3-6 месяцев</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">24500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">36700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="b387c88a-022e-9682-3624-693306282c50" available="true">
         <name>Профессия «Женский парикмахер»</name>
         <url>https://almaty.ecole.kz/barber-school/programm-zhenskij-parikmaher</url>
-        <price>247800</price>
+        <price>371800</price>
         <oldprice>619700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -895,13 +895,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">376</param>
         <param name="Срок обучения">2-5 месяцев</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">20700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">31000</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="7000174" available="true">
         <name>Курсы барбера. Повышение квалификации</name>
         <url>https://almaty.ecole.kz/barber-school/barber_course</url>
-        <price>107800</price>
+        <price>161800</price>
         <oldprice>269700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -911,13 +911,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">32</param>
         <param name="Срок обучения">3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="cba520ca-e0f0-18ff-4b04-620d1c1485ae" available="false">
         <name>Курсы реконструкции волос</name>
         <url>https://almaty.ecole.kz/barber-school/hair-reconstruction</url>
-        <price>55000</price>
+        <price>82500</price>
         <oldprice>137500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -927,12 +927,12 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">20</param>
         <param name="Срок обучения">3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13800</param>
       </offer>
       <offer id="7000041" available="false">
         <name>Курсы косоплетения</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-kosopleteniya</url>
-        <price>28400</price>
+        <price>42700</price>
         <oldprice>71200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -942,12 +942,12 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">8</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">4800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">7200</param>
       </offer>
       <offer id="20997ce2-cc53-8697-b47a-6936bb6d70ca" available="true">
         <name>Курсы мужских стрижек</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-muzhskih-strizhek</url>
-        <price>189700</price>
+        <price>284600</price>
         <oldprice>474400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -957,13 +957,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">56</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">15900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">23800</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="51890c22-26f2-60e9-0923-60d98ff9900c" available="true">
         <name>Курсы мужских стрижек для начинающих</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-muzhskix-strizhek</url>
-        <price>227600</price>
+        <price>341500</price>
         <oldprice>569200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -973,13 +973,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">84</param>
         <param name="Срок обучения">1-2 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">19000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">28500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="6f2f1ea2-c2df-c892-e096-6579bb4aa018" available="false">
         <name>Курсы наращивания волос</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-narashhivaniya-volos</url>
-        <price>114200</price>
+        <price>171300</price>
         <oldprice>285500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -993,7 +993,7 @@
       <offer id="bc3aea69-f9c4-16b1-8801-6936ca19e908" available="true">
         <name>Курсы окрашивания волос для начинающих</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-okrashivaniya-dlya-nachinayushchih</url>
-        <price>138800</price>
+        <price>208200</price>
         <oldprice>347000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -1002,13 +1002,13 @@
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала осваиваете теорию цвета, затем тренируетесь на манекенах и моделях, и только после — работаете с клиентами</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">60</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">11600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">17400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="d33f2500-876f-31a7-d4c0-6936d8a0cb47" available="true">
         <name>Курсы салонных техник окрашивания</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-salonnyh-tekhnik-okrashivaniya</url>
-        <price>198200</price>
+        <price>297400</price>
         <oldprice>495700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -1017,13 +1017,13 @@
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы разбираете работу с блондом и осветлением, техники градиента и рельефного окрашивания на манекенах, а после отрабатываете окрашивание на моделях под контролем преподавателя</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">70</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">16600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">24800</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="b97689e7-7e6d-2806-d9c7-62cd2e0325a8" available="true">
         <name>Курсы причесок и укладок</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-stilista-po-volosam</url>
-        <price>97400</price>
+        <price>146200</price>
         <oldprice>243700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -1033,13 +1033,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">40</param>
         <param name="Срок обучения">1-2 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12200</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="60dd51ca-bb83-7ecb-8885-6936a2f85c83" available="true">
         <name>Курсы женских стрижек</name>
         <url>https://almaty.ecole.kz/barber-school/kursy-zhenskih-strizhek</url>
-        <price>245400</price>
+        <price>368100</price>
         <oldprice>613500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -1049,13 +1049,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">246</param>
         <param name="Срок обучения">3-4 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">20500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">30700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="79c55749-77df-09dc-6bf7-5daef63db947" available="false">
         <name>Курсы нанопластики волос</name>
         <url>https://almaty.ecole.kz/barber-school/nanoplastics-hair</url>
-        <price>47000</price>
+        <price>70600</price>
         <oldprice>117700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -1065,12 +1065,12 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">8</param>
         <param name="Срок обучения">1 день</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11800</param>
       </offer>
       <offer id="644ab6fe-9d68-b172-7dfc-6641f8fb8705" available="false">
         <name>Курсы биозавивки и прикорневого объема волос</name>
         <url>https://almaty.ecole.kz/barber-school/perming</url>
-        <price>74000</price>
+        <price>111000</price>
         <oldprice>185000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
@@ -1080,12 +1080,12 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">32</param>
         <param name="Срок обучения">2-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9300</param>
       </offer>
       <offer id="d025ce84-604d-d770-a700-671670f851c0" available="true">
         <name>Профессия «Мастер перманентного макияжа»</name>
         <url>https://almaty.ecole.kz/tatu-i-permanent/programm-master-permanentnogo-makiyazha</url>
-        <price>283400</price>
+        <price>425200</price>
         <oldprice>708700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>7</categoryId>
@@ -1095,13 +1095,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">79</param>
         <param name="Срок обучения">3-8 недель</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">23700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">35500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="ea7b8972-f4bc-a44e-0759-63493c1fa506" available="true">
         <name>Профессия «Тату-мастер»</name>
         <url>https://almaty.ecole.kz/tatu-i-permanent/programm-tattoo-artist</url>
-        <price>416600</price>
+        <price>624900</price>
         <oldprice>1041500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>7</categoryId>
@@ -1111,13 +1111,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">127</param>
         <param name="Срок обучения">2-3 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">34800</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">52100</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="8a3e75a4-4200-bba4-69cc-63493cced371" available="true">
         <name>Курсы тату для начинающих</name>
         <url>https://almaty.ecole.kz/tatu-i-permanent/courses-tattoo</url>
-        <price>216800</price>
+        <price>325300</price>
         <oldprice>542200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>7</categoryId>
@@ -1127,13 +1127,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">42</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">18100</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">27200</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="6b1a6d25-8b9e-258c-bd45-66acf8265911" available="true">
         <name>Курсы современных стилей в татуировке</name>
         <url>https://almaty.ecole.kz/tatu-i-permanent/courses-tattoo-styles</url>
-        <price>283400</price>
+        <price>425100</price>
         <oldprice>708500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>7</categoryId>
@@ -1143,13 +1143,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">85</param>
         <param name="Срок обучения">1-2 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">23700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">35500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="87a91ac8-f0f5-e033-e620-6716697e99cd" available="true">
         <name>Курсы перманентного макияжа для начинающих</name>
         <url>https://almaty.ecole.kz/tatu-i-permanent/kursy-permanentnogo-makiyazha-nachalo</url>
-        <price>149100</price>
+        <price>223700</price>
         <oldprice>372900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>7</categoryId>
@@ -1159,13 +1159,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">37</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">12500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">18700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="cc00a9cc-af6f-2cd9-dd3f-67166c6bcced" available="true">
         <name>Курсы повышения квалификации по перманентному макияжу</name>
         <url>https://almaty.ecole.kz/tatu-i-permanent/kursy-permanentnogo-makiyazha-povyshenie</url>
-        <price>165800</price>
+        <price>248700</price>
         <oldprice>414500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>7</categoryId>
@@ -1175,13 +1175,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">42</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">13900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">20800</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="79ec4b70-f963-dfa6-2e52-69c545e6cde1" available="true">
         <name>Профессия «Стилист-имиджмейкер»</name>
         <url>https://almaty.ecole.kz/style-school/programm-stilist-imidzhmejker</url>
-        <price>146100</price>
+        <price>219220</price>
         <oldprice>365400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>8</categoryId>
@@ -1191,13 +1191,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">53</param>
         <param name="Срок обучения">1-3 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">12200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">18300</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="cb6d51e6-9d6b-1461-c5d2-69c540c454f2" available="true">
         <name>Курсы стилистов для начинающих</name>
         <url>https://almaty.ecole.kz/style-school/aspiring-stylist</url>
-        <price>59400</price>
+        <price>89155</price>
         <oldprice>148600</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>8</categoryId>
@@ -1206,13 +1206,13 @@
         <description>Сомневаетесь, что чувство стиля можно освоить? Это нормально. В Эколь системный подход: сначала вы разбираете теорию цвета, типы фигур и принципы композиции, затем учитесь сочетать фактуры и принты, работаете над образами и только после — берете первых клиентов</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">20</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9900</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">14900</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="9e240664-e3c4-9e0f-8f0c-69c543f91ff0" available="true">
         <name>Курсы капсульного гардероба</name>
         <url>https://almaty.ecole.kz/style-school/kursy-ehffektivnogo-shopinga</url>
-        <price>51300</price>
+        <price>76940</price>
         <oldprice>128300</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>8</categoryId>
@@ -1221,13 +1221,13 @@
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь обучение начинается с простых алгоритмов и честного разбора, затем вы разбираете свои вещи на практике, и только потом переходите к новым покупкам — с поддержкой и без чувства стыда.</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">12</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">8600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">12900</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="4f9df095-b4cc-49d1-0955-61654b9f5fd9" available="true">
         <name>Курсы консультирования по стилю</name>
         <url>https://almaty.ecole.kz/style-school/kursy-stilistiki-na-praktike</url>
-        <price>77000</price>
+        <price>115500</price>
         <oldprice>192500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>8</categoryId>
@@ -1237,13 +1237,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">21</param>
         <param name="Срок обучения">2-3 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="cf05379d-1fdc-dd18-4b72-651d395caf4e" available="true">
         <name>Профессия «Швея-портной»</name>
         <url>https://almaty.ecole.kz/sewing-school/programm-designer-of-clothes</url>
-        <price>287400</price>
+        <price>431100</price>
         <oldprice>718500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1253,13 +1253,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">148</param>
         <param name="Срок обучения">2-5 месяцев</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">24000</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">36000</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="a9507949-ed5d-7659-6c7d-651d9e5c6c61" available="true">
         <name>Профессия «Модельер-конструктор одежды»</name>
         <url>https://almaty.ecole.kz/sewing-school/programm-fashion-designer</url>
-        <price>282200</price>
+        <price>423300</price>
         <oldprice>705500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1269,13 +1269,13 @@
         <param name="Тип">Профессия</param>
         <param name="Академические часы">190</param>
         <param name="Срок обучения">3-7 месяцев</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">23600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">35300</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="95892b84-2ac9-201d-a1bf-670e71b4c874" available="true">
         <name>Базовый курс по кройке и шитью</name>
         <url>https://almaty.ecole.kz/sewing-school/bazovyj-kurs-po-krojke-i-shityu</url>
-        <price>55200</price>
+        <price>82800</price>
         <oldprice>138000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1285,13 +1285,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
         <param name="Срок обучения">1-2 недели</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13800</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="6597c814-f54f-c2dd-4d64-6229f4d7bc92" available="true">
         <name>Курсы по созданию своего бренда одежды</name>
         <url>https://almaty.ecole.kz/sewing-school/clothing-manufacturing</url>
-        <price>46000</price>
+        <price>69100</price>
         <oldprice>115200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1300,13 +1300,13 @@
         <description>Вы погрузитесь в процесс создания бренда: научитесь подбирать материалы, работать с командой, готовить ТЗ и формировать коллекцию. Практические модули и наставничество Эколь помогут уверенно запустить собственный бренд и начать зарабатывать на авторских изделиях</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">16</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">11600</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="e4a8e43a-b90e-d133-c219-670e759d1a6d" available="false">
         <name>Курсы дизайна и пошива нижнего белья</name>
         <url>https://almaty.ecole.kz/sewing-school/courses-sewing-underwear</url>
-        <price>84300</price>
+        <price>126500</price>
         <oldprice>210900</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1315,12 +1315,12 @@
         <description>Вы разберете процесс создания белья: мерки, конструирование, моделирование и пошив. Практика и поддержка наставников Эколь помогут собрать портфолио и начать зарабатывать на пошиве белья с идеальной посадкой</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">53</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">7100</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">10600</param>
       </offer>
       <offer id="482e0336-0711-da46-5621-651d85170add" available="true">
         <name>Курсы конструирования, моделирования и пошива женской рубашки</name>
         <url>https://almaty.ecole.kz/sewing-school/poshiv-rubashki</url>
-        <price>150800</price>
+        <price>226200</price>
         <oldprice>377000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1330,13 +1330,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">36</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">12600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">18900</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="4f810b17-6c62-1635-c5e6-651706b705f1" available="true">
         <name>Курсы конструирования, моделирования и пошива платья</name>
         <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-1</url>
-        <price>150800</price>
+        <price>226200</price>
         <oldprice>377000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1346,13 +1346,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">40</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">12600</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">18900</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="d8660e67-a1bc-f49b-d24c-6513e38e8fb8" available="true">
         <name>Курсы конструирования, моделирования и пошива брюк</name>
         <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-3</url>
-        <price>76500</price>
+        <price>114800</price>
         <oldprice>191400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1362,13 +1362,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">40</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6400</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9600</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="ddf3db0d-8486-75d9-2ff0-6513224cac04" available="true">
         <name>Курсы конструирования, моделирования и пошива юбки</name>
         <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-4</url>
-        <price>75000</price>
+        <price>112600</price>
         <oldprice>187700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1378,13 +1378,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">32</param>
         <param name="Срок обучения">1 месяц</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6300</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9400</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="edd7cb8a-112a-4bcd-751b-6229f9aa04ec" available="true">
         <name>Курсы дизайна одежды</name>
         <url>https://almaty.ecole.kz/sewing-school/sewing-clothes-5</url>
-        <price>77200</price>
+        <price>115900</price>
         <oldprice>193200</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>9</categoryId>
@@ -1394,13 +1394,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">40</param>
         <param name="Срок обучения">1-2 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">6500</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">9700</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="cfa84741-be6e-c97b-f587-6a71f730552f" available="true">
         <name>Курсы старта карьеры в сфере красоты</name>
         <url>https://almaty.ecole.kz/beauty-marketing/beauty-salon</url>
-        <price>54600</price>
+        <price>82000</price>
         <oldprice>136700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>10</categoryId>
@@ -1409,13 +1409,13 @@
         <description>Сомневаетесь, с чего начать работу после обучения на мастера? Это нормально. На курсе вы пошагово разберёте старт в сфере красоты: как выбрать формат работы, понять свою аудиторию, оформить себя как специалиста, найти первых клиентов, начать вести соцсети, общаться с клиентами и действовать уверенно даже в сложных ситуациях.</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">5</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9100</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13700</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="a853ac1d-2c99-2008-7eaf-667e7559576b" available="true">
         <name>Курсы маркетинга в сфере красоты: практический курс по продвижению салонов и мастеров</name>
         <url>https://almaty.ecole.kz/beauty-marketing/marketing-v-byuti</url>
-        <price>115600</price>
+        <price>173000</price>
         <oldprice>289000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>10</categoryId>
@@ -1425,13 +1425,13 @@
         <param name="Тип">Курс</param>
         <param name="Академические часы">52</param>
         <param name="Срок обучения">2-3 месяца</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9700</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">14500</param>
         <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="3737d1a7-53c4-db37-ea30-698da98dafff" available="true">
         <name>Курсы по нейросетям для мастеров красоты</name>
         <url>https://almaty.ecole.kz/beauty-marketing/nejroseti-dlya-masterov-krasoty</url>
-        <price>54800</price>
+        <price>82000</price>
         <oldprice>137000</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>10</categoryId>
@@ -1440,7 +1440,7 @@
         <description>Сомневаетесь, что сможете разобраться в нейросетях и применять их в работе без технических знаний? Это нормально. На курсе вы простыми словами разберете, как ИИ помогает бьюти-мастеру: создавать контент, писать тексты, делать визуал и видео, общаться с клиентами, повышать записи и экономить время каждый день</description>
         <param name="Тип">Курс</param>
         <param name="Академические часы">20</param>
-        <param name="Платёж в рассрочку" unit="₸/мес">9200</param>
+        <param name="Платёж в рассрочку" unit="₸/мес">13700</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="ea69f0aa-aca9-9572-60d0-5d77cad38a47" available="true">
