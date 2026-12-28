@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28T06:48:36+00:00">
+<yml_catalog date="2026-12-28T22:35:22+00:00">
   <shop>
     <name>Академия Эколь</name>
     <company>Академия красоты Эколь</company>
@@ -1086,7 +1086,7 @@
         <oldprice>573400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
-        <picture>https://ecole.kz/files/2026/08/f8192301eff8cfb2e28c0d267ab69415.jpg</picture>
+        <picture>https://ecole.kz/files/2026/12/1b8e9f7a9bd4cc9b68feba3261129c9c.jpg</picture>
         <vendor>Академия Эколь</vendor>
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала осваиваете базовые техники, затем тренируетесь на манекенах и моделях, и только после — работаете с клиентами</description>
         <param name="Тип">Курс</param>
