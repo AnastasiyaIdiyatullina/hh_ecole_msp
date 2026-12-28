@@ -1,0 +1,2458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-28T11:11:31+03:00">
+  <shop>
+    <name>МШП</name>
+    <company>Международная школа профессий</company>
+    <url>https://lipetsk.videoforme.ru</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Школа маркетинга</category>
+      <category id="2">Школа дизайна</category>
+      <category id="3">Школа программирования</category>
+      <category id="4">Школа психологии</category>
+      <category id="5">Школа актёрского мастерства</category>
+      <category id="6">Школа бизнеса</category>
+      <category id="7">Фотошкола</category>
+      <category id="8">Школа телевидения</category>
+    </categories>
+    <offers>
+      <offer id="eaa25e96-91be-1ddd-0b15-69cfbd6e9ed2" available="true">
+        <name>Профессия Интернет-маркетолог</name>
+        <url>https://lipetsk.videoforme.ru/market_school/marketing-course</url>
+        <price>41500</price>
+        <oldprice>69200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/28cdfc1ba042f06b1d3af336d800f67b.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Освой все сферы современного интернет-маркетинга: научись раскручивать бренд, настраивать таргет и контекстную рекламу, привлекать целевую аудиторию, проводить веб-аналитику и создавать лендинг на Tilda. Формат: онлайн. Срок обучения: 17 недель. Академических часов: 80.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 17 недель. Академических часов: 80. Освой все сферы современного интернет-маркетинга: научись раскручивать бренд, настраивать таргет и контекстную рекламу, привлекать целевую аудиторию, проводить веб-аналитику и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">80</param>
+        <param name="Срок обучения">17 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="a8467cbe-b667-ca07-c13e-6790a17ab109" available="true">
+        <name>Профессия Специалист по поисковой оптимизации сайтов (seo-продвижение сайтов)</name>
+        <url>https://lipetsk.videoforme.ru/market_school/seo-prof</url>
+        <price>29600</price>
+        <oldprice>49400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/e9167949344cb4f26c35292222734834.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Стань SEO-специалистом: научись писать продающие тексты, работать с мета-тегами и ключевыми словами. Продвигай сайты в топ поисковой выдачи с помощью семантического ядра и оптимизации контента. Формат: онлайн. Срок обучения: 9 недель. Академических часов: 42.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 9 недель. Академических часов: 42. Стань SEO-специалистом: научись писать продающие тексты, работать с мета-тегами и ключевыми словами. Продвигай сайты в топ поисковой выдачи с помощью семантического ядра и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">42</param>
+        <param name="Срок обучения">9 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5000</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="776351dc-394b-d1e2-fff3-6520267b3f1c" available="true">
+        <name>Профессия Менеджер по маркетингу в социальных сетях (SMM-менеджер)</name>
+        <url>https://lipetsk.videoforme.ru/market_school/smm-manager-prof</url>
+        <price>49900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/4d837a7929fc6adf65e7ddcff0acf3d1.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись планировать продвижение в соцсетях, писать тексты, создавать контент и настраивать рекламу. За 19 недель ты подготовишь материалы для учебного проекта и разберёшься, как связать публикации и рекламные объявления с задачами бизнеса. Формат: онлайн. Срок обучения: 19 недель. Академических часов: 108.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 19 недель. Академических часов: 108. Научись планировать продвижение в соцсетях, писать тексты, создавать контент и настраивать рекламу. За 19 недель ты подготовишь материалы для учебного проекта и разберёшься, как…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">108</param>
+        <param name="Срок обучения">19 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4159</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="47297e8c-8bb9-5746-55fd-69cfbc8ad24b" available="true">
+        <name>Профессия Специалист по таргетингу</name>
+        <url>https://lipetsk.videoforme.ru/market_school/targeting-prof</url>
+        <price>31500</price>
+        <oldprice>52500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/d23a1bf696ce6ec098c88fe1c8c78c0a.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь запускать таргетированную рекламу в соцсетях, создавать креативы и повышать эффективность рекламных кампаний. Обновленный в 2025 году практический курс с реальным кейсом для портфолио. Формат: онлайн. Срок обучения: 11 недель. Академических часов: 40.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 11 недель. Академических часов: 40. Научитесь запускать таргетированную рекламу в соцсетях, создавать креативы и повышать эффективность рекламных кампаний. Обновленный в 2025 году практический курс с реальным кейсом…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">11 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3500</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="d6be01f8-0b7d-e499-3f9a-5df212073dd7" available="true">
+        <name>Курсы по созданию контента</name>
+        <url>https://lipetsk.videoforme.ru/market_school/content-creation</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/da8328659c4c33e0f4ea330a4935b9d4.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь создавать креативный визуальный контент и контент-план для продвижения в социальных сетях. Соберете работы для портфолио: контент-план и 4 вида контента в разных форматах. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы научитесь создавать креативный визуальный контент и контент-план для продвижения в социальных сетях. Соберете работы для портфолио: контент-план и 4 вида контента в разных форматах</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="8f490701-406b-04e4-3ec0-6165a3565ffe" available="true">
+        <name>Курсы копирайтинга</name>
+        <url>https://lipetsk.videoforme.ru/market_school/copywriting-course-starter</url>
+        <price>19900</price>
+        <oldprice>33200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/4b1c985c57f40e2b67e8a80c9c4d80c0.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс, на котором вы научитесь писать продающие, рекламные, информационные тексты и посты для социальных сетей. Сможете писать коммерчески успешные тексты и начать зарабатывать на фрилансе. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Практический курс, на котором вы научитесь писать продающие, рекламные, информационные тексты и посты для социальных сетей. Сможете писать коммерчески успешные тексты и начать зарабатывать на фрилансе</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3400</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="306" available="true">
+        <name>Курсы контекстной рекламы</name>
+        <url>https://lipetsk.videoforme.ru/market_school/marketing-1</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/abf3a0aa81bc691df4ccd32bbb8233b4.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь запускать контекстную рекламу и анализировать её эффективность, управлять рекламными кампаниями и оптимизировать бюджет. Освоите новую специальность и сможете работать из любой точки мира. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Вы научитесь запускать контекстную рекламу и анализировать её эффективность, управлять рекламными кампаниями и оптимизировать бюджет. Освоите новую специальность и сможете работать из любой точки мира</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="24" available="true">
+        <name>Курсы продюсирования проектов</name>
+        <url>https://lipetsk.videoforme.ru/market_school/producer</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/cdf711d53cf6017a3eaa16ee652d0900.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь организовывать коммерческие видео- и фотосъемки: от идеи до постпродакшна. Сможете работать над сценарием, координировать съемки, рассчитывать бюджет и продвигать проекты в интернете. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы научитесь организовывать коммерческие видео- и фотосъемки: от идеи до постпродакшна. Сможете работать над сценарием, координировать съемки, рассчитывать бюджет и продвигать проекты в интернете</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="b3729b7e-0f14-b97a-97a3-6790a1f3926e" available="true">
+        <name>Курсы по поисковой оптимизации сайтов (seo-продвижение сайтов)</name>
+        <url>https://lipetsk.videoforme.ru/market_school/seo-copywriting-course</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/39a9b0cae2b939e848952ca617f3169d.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс, на котором вы пройдете путь SEO-специалиста за 5 недель, начнете продвигать сайты в поисковых системах и станете востребованным специалистом на рынке. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Практический курс, на котором вы пройдете путь SEO-специалиста за 5 недель, начнете продвигать сайты в поисковых системах и станете востребованным специалистом на рынке</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="cb1f041c-df6b-eced-bef5-65202323cab4" available="true">
+        <name>Курсы продвижения в социальных сетях</name>
+        <url>https://lipetsk.videoforme.ru/market_school/smm-marketing</url>
+        <price>29300</price>
+        <oldprice>48900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/12/112294c25136618f5f685a5f6a85e0f3.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь продвигать бренд и создавать вовлекающий контент в социальных сетях и пополните портфолио реальным кейсом. Формат: онлайн. Срок обучения: 6 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Научитесь продвигать бренд и создавать вовлекающий контент в социальных сетях и пополните портфолио реальным кейсом</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4900</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="5dd27796-79fd-ae45-f8b4-652022a47098" available="true">
+        <name>Курсы таргетированной рекламы</name>
+        <url>https://lipetsk.videoforme.ru/market_school/targeting-courses</url>
+        <price>15400</price>
+        <oldprice>25700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/2ae3150a164befa2d1315a6fc6871b26.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь настраивать таргетированную рекламу для продвижения бизнеса в популярных социальных сетях, подбирать креативы и отслеживать эффективность рекламных кампаний. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Вы научитесь настраивать таргетированную рекламу для продвижения бизнеса в популярных социальных сетях, подбирать креативы и отслеживать эффективность рекламных кампаний</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="1985f0ae-d62c-ab8a-3caa-5f194f6adb1a" available="true">
+        <name>Курсы создания и продвижения сайтов на Tilda</name>
+        <url>https://lipetsk.videoforme.ru/market_school/tilda-courses</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/02/6177a15d299cc70515bc1d9e351b80d8.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь разрабатывать маркетинговую стратегию, создавать продающие сайты на Tilda и продвигать их в топ поисковой выдачи. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Вы научитесь разрабатывать маркетинговую стратегию, создавать продающие сайты на Tilda и продвигать их в топ поисковой выдачи</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="461cc9e6-3e91-f491-f8f6-629767c3b89e" available="true">
+        <name>Профессия 2D-Художник</name>
+        <url>https://lipetsk.videoforme.ru/designschool/2d-artist-prof</url>
+        <price>39600</price>
+        <oldprice>66000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/75369ee6f9e85f96d29cd679fcdb5c89.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 3 месяца соберете портфолио из ярких иллюстраций, стилизованных персонажей и сможете начать карьеру 2D-иллюстратора на фрилансе или в геймдеве. Формат: онлайн. Срок обучения: 10 недель. Академических часов: 52.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 10 недель. Академических часов: 52. За 3 месяца соберете портфолио из ярких иллюстраций, стилизованных персонажей и сможете начать карьеру 2D-иллюстратора на фрилансе или в геймдеве</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">52</param>
+        <param name="Срок обучения">10 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4400</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="321303ff-201e-3155-5d5e-61adde77b3a1" available="true">
+        <name>Профессия 3Д-художник по созданию игр</name>
+        <url>https://lipetsk.videoforme.ru/designschool/3d-artist-prof</url>
+        <price>64900</price>
+        <oldprice>108200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/39c275c3125a26c4dd58f0d1f5b812c6.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За время обучения освоите разработку персонажаей и окружения в Adobe Photoshop и Adobe Animate, а также освоите Blender 3D, 3D max и соберете портфолио для гейм-студии. Формат: онлайн. Срок обучения: 26 недель. Академических часов: 118.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 26 недель. Академических часов: 118. За время обучения освоите разработку персонажаей и окружения в Adobe Photoshop и Adobe Animate, а также освоите Blender 3D, 3D max и соберете портфолио для гейм-студии</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">118</param>
+        <param name="Срок обучения">26 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3700</param>
+        <param name="Срок рассрочки" unit="мес">18</param>
+      </offer>
+      <offer id="148" available="true">
+        <name>Профессия 3Д-визуализатор интерьера</name>
+        <url>https://lipetsk.videoforme.ru/designschool/3d-modeling-expanded</url>
+        <price>29900</price>
+        <oldprice>49900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2020/12/db6f84bc61f4002f5d11c8e2359d1085.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Во время обучения вы освоите 3D max для полноценной работы дизайнером интерьера: соберете портфолио и сможете брать заказы уже в процессе учебы. Формат: онлайн. Срок обучения: 8 недель. Академических часов: 39.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Академических часов: 39. Во время обучения вы освоите 3D max для полноценной работы дизайнером интерьера: соберете портфолио и сможете брать заказы уже в процессе учебы</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">39</param>
+        <param name="Срок обучения">8 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5000</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="c1385a73-b18b-8ee4-c7ca-698b59b8d628" available="true">
+        <name>Профессия Мультипликатор</name>
+        <url>https://lipetsk.videoforme.ru/designschool/animation-artist-prof</url>
+        <price>60000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/8625b4e3411a28ce1ee813501a9bbe77.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 20 недель ты научишься работать с графикой в Photoshop и Illustrator, нарисуешь собственного 2D-персонажа, оживишь героя в Adobe Animate и попробуешь After Effects. В результате у тебя будут готовые иллюстрации, персонаж и анимационный ролик — первые работы для портфолио. Формат: офлайн и онлайн. Срок обучения: 20 недель. Академических часов: 117.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 20 недель. Академических часов: 117. За 20 недель ты научишься работать с графикой в Photoshop и Illustrator, нарисуешь собственного 2D-персонажа, оживишь героя в Adobe Animate и попробуешь After Effects. В…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Академические часы">117</param>
+        <param name="Срок обучения">20 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5000</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="e42d2351-b350-3d60-3666-630c76c9b353" available="true">
+        <name>Профессия Художник-иллюстратор</name>
+        <url>https://lipetsk.videoforme.ru/designschool/artist-illustrator-prof</url>
+        <price>36600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/63ee0eb13bbb2dbabb7dfbf06e8bd8ea.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 13 недель ты начнёшь рисовать в Photoshop и разберёшься, как создавать 2D-персонажей: работать с формой, объёмом, цветом, материалами и окружением. В финале останутся работы, которые можно оформить в учебное портфолио. Формат: онлайн. Срок обучения: 13 недель. Академических часов: 67.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 13 недель. Академических часов: 67. За 13 недель ты начнёшь рисовать в Photoshop и разберёшься, как создавать 2D-персонажей: работать с формой, объёмом, цветом, материалами и окружением. В финале останутся работы…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">67</param>
+        <param name="Срок обучения">13 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3050</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="ee8b4c05-10cd-0f1b-3c0b-668d0ec6cb3e" available="true">
+        <name>Профессия Графический дизайнер</name>
+        <url>https://lipetsk.videoforme.ru/designschool/computer_graphics</url>
+        <price>44700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/d96f52becfe555ac4f390b288c285fe2.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Создавай макеты и фирменный стиль для своих проектов. За 18 недель освоишь работу с изображением в Photoshop и векторной графикой в Illustrator, разберёшься в основах дизайна и работе ИИ — и подготовишь учебный проект айдентики. Формат: онлайн. Срок обучения: 18 недель. Академических часов: 93.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 18 недель. Академических часов: 93. Создавай макеты и фирменный стиль для своих проектов. За 18 недель освоишь работу с изображением в Photoshop и векторной графикой в Illustrator, разберёшься в основах дизайна и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">93</param>
+        <param name="Срок обучения">18 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3725</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="63541d1f-d796-d9c0-0b7e-698b5862f612" available="true">
+        <name>Профессия Коммерческий диджитал-иллюстратор</name>
+        <url>https://lipetsk.videoforme.ru/designschool/digital-illustrator-prof</url>
+        <price>38300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/04c0e83430c57a9d6479d3a1e1d7d66f.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 13 недель ты освоишь цифровой рисунок в Photoshop, создашь 2D-персонажа и научишься работать с векторной графикой в Illustrator. Попробуешь создавать иллюстрации и иконки для проектов и бизнеса и работать по брифу. Учебные проекты станут основой для первого портфолио. Формат: офлайн и онлайн. Срок обучения: 13 недель. Академических часов: 65.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 13 недель. Академических часов: 65. За 13 недель ты освоишь цифровой рисунок в Photoshop, создашь 2D-персонажа и научишься работать с векторной графикой в Illustrator. Попробуешь создавать иллюстрации и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Академические часы">65</param>
+        <param name="Срок обучения">13 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3192</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="badd327e-20ee-fe21-427e-66e19b8a9b3d" available="true">
+        <name>Профессия Флорист-дизайнер</name>
+        <url>https://lipetsk.videoforme.ru/designschool/florist-designer</url>
+        <price>51200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/48601fdd33205774633c3d1adb8fa59c.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Можно годами вдохновляться букетами профессионалов — а можно наконец попробовать собрать свою композицию. За 7 недель и 14 практических занятий ты освоишь основные материалы и техники, научишься выбирать свежие цветы и создавать букеты и композиции своими руками. Первые работы можно будет добавить в учебное портфолио. Формат: онлайн. Срок обучения: 7 недель. Академических часов: 37.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 7 недель. Академических часов: 37. Можно годами вдохновляться букетами профессионалов — а можно наконец попробовать собрать свою композицию. За 7 недель и 14 практических занятий ты освоишь основные материалы и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">37</param>
+        <param name="Срок обучения">7 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4267</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="c2e71b63-f359-99e8-ea3c-6634fb84de49" available="true">
+        <name>Профессия Специалист по подготовке недвижимости к продаже (хоумстейджер)</name>
+        <url>https://lipetsk.videoforme.ru/designschool/houmstejdzher-prof</url>
+        <price>35100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/4bc0911dfa58243bbf2a0d3eefe67fb3.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись показывать квартиру с выгодной стороны: за 10 недель ты разберёшься, как готовить квартиры к продаже или сдаче в аренду — оценивать их особенности, подбирать мебель, цвета и детали, организовывать съёмки и показы. Научишься выбирать недвижимость для перепродажи, планировать ремонт и организовывать сделки. Формат: онлайн. Срок обучения: 10 недель. Академических часов: 53.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 10 недель. Академических часов: 53. Научись показывать квартиру с выгодной стороны: за 10 недель ты разберёшься, как готовить квартиры к продаже или сдаче в аренду — оценивать их особенности, подбирать мебель, цвета и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">53</param>
+        <param name="Срок обучения">10 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2925</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="ad1ee758-d1f8-0c1e-2087-646f3c6a77b2" available="true">
+        <name>Профессия Дизайнер интерьера</name>
+        <url>https://lipetsk.videoforme.ru/designschool/interior_design</url>
+        <price>62600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/0f81a13e08ea8788bc4ba0ed6ecfb5e3.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Дойди до собственного интерьерного проекта. За 20 недель познакомишься с реальными задачами дизайнера и поймёшь, подходит ли тебе эта роль. Формат: онлайн. Срок обучения: 20 недель. Академических часов: 115.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 20 недель. Академических часов: 115. Дойди до собственного интерьерного проекта. За 20 недель познакомишься с реальными задачами дизайнера и поймёшь, подходит ли тебе эта роль.</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">115</param>
+        <param name="Срок обучения">20 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5217</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="a69d211d-ea00-041a-eb57-657977014235" available="true">
+        <name>Профессия Ландшафтный дизайнер</name>
+        <url>https://lipetsk.videoforme.ru/designschool/landscape-designer-prof</url>
+        <price>40600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/4a92eb2eda0c021e2c625280b9da5548.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Не нужно заранее разбираться в растениях, чертежах или 3D-программах. За 14 недель ты пройдёшь путь от плана участка до готовой визуализации: определишь, где будут зоны отдыха и дорожки, подберёшь растения, сделаешь чертежи и соберёшь объёмную модель проекта. Формат: онлайн. Срок обучения: 14 недель. Академических часов: 67.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 14 недель. Академических часов: 67. Не нужно заранее разбираться в растениях, чертежах или 3D-программах. За 14 недель ты пройдёшь путь от плана участка до готовой визуализации: определишь, где будут зоны отдыха и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">67</param>
+        <param name="Срок обучения">14 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3384</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="b83ec66d-1474-2863-72c6-6985d4c1c607" available="true">
+        <name>Профессия Дизайнер анимационной графики (Моушн-дизайнер)</name>
+        <url>https://lipetsk.videoforme.ru/designschool/motion_design</url>
+        <price>47000</price>
+        <oldprice>78400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/04/bd030aa8b9fe67fd96c6c7480805bafc.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс, на котором вы соберете первые работы для портфолио: визуальные эффекты, анимацию, 3D-графику. Начнете развиваться в цифровом творчестве и зарабатывать на моушн-дизайне. Формат: онлайн. Срок обучения: 10 недель. Академических часов: 37.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 10 недель. Академических часов: 37. Практический курс, на котором вы соберете первые работы для портфолио: визуальные эффекты, анимацию, 3D-графику. Начнете развиваться в цифровом творчестве и зарабатывать на…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">37</param>
+        <param name="Срок обучения">10 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5300</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="d4dc9c18-46e1-b6db-f365-61711d3e3740" available="true">
+        <name>Профессия Дизайнер сайтов на Tilda</name>
+        <url>https://lipetsk.videoforme.ru/designschool/tilda-webdesign-prof</url>
+        <price>48500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/84df806ea1a6f1b35d128c1dd73e77cf.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 15 недель спроектируешь страницы и пользовательские сценарии, создашь прототип в Figma и соберёшь учебный сайт на Tilda. Поработаешь с Zero Block, поисковой оптимизацией и веб-аналитикой, чтобы подготовить сайт к дальнейшему развитию. Формат: онлайн. Срок обучения: 15 недель. Академических часов: 72.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 15 недель. Академических часов: 72. За 15 недель спроектируешь страницы и пользовательские сценарии, создашь прототип в Figma и соберёшь учебный сайт на Tilda. Поработаешь с Zero Block, поисковой оптимизацией и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">72</param>
+        <param name="Срок обучения">15 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4042</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="18b652fb-149d-87ad-846a-639ae482e6ed" available="true">
+        <name>Профессия Веб-дизайнер с нуля до профи</name>
+        <url>https://lipetsk.videoforme.ru/designschool/web-designer-prof</url>
+        <price>67900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/85ad4904d5ea4b294b5621245aa9214b.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 30 недель пройдёшь путь от структуры и прототипа в Figma до адаптивной страницы на HTML и CSS. Подготовишь графику и анимацию, поработаешь с айдентикой и соберёшь учебные работы, которые можно доработать для портфолио. Формат: онлайн. Срок обучения: 30 недель. Академических часов: 150.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 30 недель. Академических часов: 150. За 30 недель пройдёшь путь от структуры и прототипа в Figma до адаптивной страницы на HTML и CSS. Подготовишь графику и анимацию, поработаешь с айдентикой и соберёшь учебные…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">150</param>
+        <param name="Срок обучения">30 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5659</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="145" available="true">
+        <name>Курсы 3D-моделирования</name>
+        <url>https://lipetsk.videoforme.ru/designschool/3d-modeling</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/10/39841c6ce64aa820c11057037501d432.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы с нуля научитесь создавать сложные трехмерные объекты и сцены из простых фигур и линий в программе 3D’s max. Пополните портфолио новыми работами и сможете поднять ценник на ваши услуги. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы с нуля научитесь создавать сложные трехмерные объекты и сцены из простых фигур и линий в программе 3D’s max. Пополните портфолио новыми работами и сможете поднять ценник на ваши услуги</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="146" available="true">
+        <name>Курсы 3D-визуализации</name>
+        <url>https://lipetsk.videoforme.ru/designschool/3d-modeling-advanced</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/10/d20d8031afd4a92e8d90bced5d3a7afd.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь создавать трехмерные сцены и работать с материалами V-ray, настраивать освещение и камеру в 3Ds Max. Пополните портфолио новыми работами и сможете поднять ценник на ваши услуги на 30%. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы научитесь создавать трехмерные сцены и работать с материалами V-ray, настраивать освещение и камеру в 3Ds Max. Пополните портфолио новыми работами и сможете поднять ценник на ваши услуги на 30%</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="147" available="true">
+        <name>Курсы 3DS MAX для дизайнеров интерьера</name>
+        <url>https://lipetsk.videoforme.ru/designschool/3d-modeling-advanced3</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/10/82db617be27977e1fee900b3a9524cbc.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Во время обучения на курсе 3D Max для дизайна интерьера научитесь создавать интерьерные визуализации с проработанными объектами для дизайн-проектов с нуля. Создавайте качественные финальные рендеры с библиотеками готовых материалов и моделей. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Во время обучения на курсе 3D Max для дизайна интерьера научитесь создавать интерьерные визуализации с проработанными объектами для дизайн-проектов с нуля. Создавайте качественные финальные рендеры с…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="252" available="true">
+        <name>Курсы Photoshop</name>
+        <url>https://lipetsk.videoforme.ru/designschool/adobe_photoshop</url>
+        <price>21400</price>
+        <oldprice>35700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/09/b14b3875cfe15db4f1b79352a0fc099f.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>На курсе вы пройдете путь от настройки интерфейса до упаковки дизайн-проекта. Вы научитесь редактировать фото и пополните портфолио шаблонами мокапов, визитками и афишами мероприятия. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. На курсе вы пройдете путь от настройки интерфейса до упаковки дизайн-проекта. Вы научитесь редактировать фото и пополните портфолио шаблонами мокапов, визитками и афишами мероприятия</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="60a8db10-acd9-11bd-cfbe-622342f5a109" available="true">
+        <name>Курсы по монтажу в After Effects</name>
+        <url>https://lipetsk.videoforme.ru/designschool/after_effects_1</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/10/281827a4560f60b0c2675464a8b09e37.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Создавайте анимацию и видеоэффекты любой сложности в After Effects и зарабатывайте на проектах в motion-дизайне. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Создавайте анимацию и видеоэффекты любой сложности в After Effects и зарабатывайте на проектах в motion-дизайне</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="f2b8f955-5234-a722-cfa4-629886f4c261" available="true">
+        <name>Курсы ArchiCad для дизайнеров интерьера</name>
+        <url>https://lipetsk.videoforme.ru/designschool/archicad-courses</url>
+        <price>15300</price>
+        <oldprice>25500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/06/409a77af50a859cef6216722c2c6de06.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь эргономично планировать пространство, создавать дизайн интерьера в разных стилях с помощью программы ArchiCAD. Создадите проект для реальной квартиры в портфолио, повысите свой профессионализм и привлечете новых клиентов. Формат: онлайн. Срок обучения: 4 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 4 недели. Научитесь эргономично планировать пространство, создавать дизайн интерьера в разных стилях с помощью программы ArchiCAD. Создадите проект для реальной квартиры в портфолио, повысите свой профессионализм и…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">4 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="5f78137d-1d82-85bc-d0ec-610162c1b569" available="true">
+        <name>Курсы Autodesk AutoCAD</name>
+        <url>https://lipetsk.videoforme.ru/designschool/autocad-course</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/09/774612d39d8740fb94176f9f4a4f7fc9.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Во время обучения на курсе автокада (AutoCAD) для начинающих Вы научитесь создавать планы зданий, фасады, разрезы и выводить их на печать. Вы сможете строить подробные 3D модели с большим количеством составных деталей. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Во время обучения на курсе автокада (AutoCAD) для начинающих Вы научитесь создавать планы зданий, фасады, разрезы и выводить их на печать. Вы сможете строить подробные 3D модели с большим количеством…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="5dd42307-6785-bd31-7785-601807f5b1f8" available="true">
+        <name>Курсы Блендера (Blender 3D)</name>
+        <url>https://lipetsk.videoforme.ru/designschool/blender-courses</url>
+        <price>22500</price>
+        <oldprice>37500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/03/d9e8475765e999ab26369a6f8fe4a8a2.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Во время обучения на курсе моделирования в блендер (blender 3d) для начинающих научитесь моделировать статичные сцены, персонажей и анимацию для кино, игр, мультфильмов. Создавайте персонажей с нуля с помощью скульптинга и сплайнов. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Во время обучения на курсе моделирования в блендер (blender 3d) для начинающих научитесь моделировать статичные сцены, персонажей и анимацию для кино, игр, мультфильмов. Создавайте персонажей с нуля с…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="269" available="true">
+        <name>Курсы флористики для начинающих</name>
+        <url>https://lipetsk.videoforme.ru/designschool/courses_florists</url>
+        <price>26700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/0083dc5e449902c4f88c02b2e5d980c6.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 3 недели разберёшься, как подбирать цветы и придавать букету нужную форму. Попробуешь разные техники сборки и сделаешь четыре работы: монобукет, круглый и свадебный букеты, а также композицию на флористической губке. Формат: офлайн и онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 3 недели. За 3 недели разберёшься, как подбирать цветы и придавать букету нужную форму. Попробуешь разные техники сборки и сделаешь четыре работы: монобукет, круглый и свадебный букеты, а также композицию на…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4450</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="70d26fdc-14f0-e418-3106-66c4584503d6" available="true">
+        <name>Курсы коммерческой флористики</name>
+        <url>https://lipetsk.videoforme.ru/designschool/courses_florists-2</url>
+        <price>24700</price>
+        <oldprice>41200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/09/56b8eed5639b67262317033ada8d1829.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Курс для флористов с небольшим опытом: освойте трендовые техники и научитесь составлять букеты и цветочные украшения. Превратите увлечение в прибыльное дело вместе с опытными педагогами-флористами. Формат: офлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн. Срок обучения: 3 недели. Курс для флористов с небольшим опытом: освойте трендовые техники и научитесь составлять букеты и цветочные украшения. Превратите увлечение в прибыльное дело вместе с опытными педагогами-флористами</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4200</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="dfe82d37-564f-9859-c587-62976662f2e1" available="true">
+        <name>Курсы создания 2Д-персонажей в Adobe Photoshop</name>
+        <url>https://lipetsk.videoforme.ru/designschool/drawing-2d-characters-courses</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/c59b1bcd1d1ceeb5d75241c7ef1a2e76.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>На курсе вы научитесь создавать 2D-героев и окружение для кино, игр и рекламы. Вы соберете портфолио из иллюстраций со стилизованными персонажами в разных стилях и сможете начать карьеру 2D-художника. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. На курсе вы научитесь создавать 2D-героев и окружение для кино, игр и рекламы. Вы соберете портфолио из иллюстраций со стилизованными персонажами в разных стилях и сможете начать карьеру 2D-художника</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="271" available="true">
+        <name>Курсы графического дизайна</name>
+        <url>https://lipetsk.videoforme.ru/designschool/graphic_design</url>
+        <price>16500</price>
+        <oldprice>27500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/09/81cd771dc37a977e818d592c3fee4d89.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Владеете фотошопом или иллюстратором, но не знаете как применить навыки? За 10 занятий соберете портфолио дизайнера: от плакатов и логотипа до брендированной продукции. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Владеете фотошопом или иллюстратором, но не знаете как применить навыки? За 10 занятий соберете портфолио дизайнера: от плакатов и логотипа до брендированной продукции</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="251" available="true">
+        <name>Курсы Adobe Illustrator (Иллюстратор), векторная графика</name>
+        <url>https://lipetsk.videoforme.ru/designschool/illustrator_courses</url>
+        <price>13300</price>
+        <oldprice>22200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/09/89e24c5dd99626b0a6c8cb5a82b7d0b4.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы пройдете путь от настройки интерфейса до создания иконок, логотипов, иллюстраций. Сделаете портфолио, сможете выполнять заказы для брендов, журналов, сайтов. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы пройдете путь от настройки интерфейса до создания иконок, логотипов, иллюстраций. Сделаете портфолио, сможете выполнять заказы для брендов, журналов, сайтов</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4500</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="19283606-67d3-b0a4-d9c3-646f3ce24700" available="true">
+        <name>Курсы дизайна интерьера</name>
+        <url>https://lipetsk.videoforme.ru/designschool/interior_design_1</url>
+        <price>27200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/4325baef2c74e85946f1d74181eeee3b.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 7 недель научишься планировать пространство, сочетать цвета, выбирать отделку, мебель и освещение. На занятиях соберёшь собственный учебный проект, который поможет воплотить идеи в жизнь. Формат: онлайн. Срок обучения: 7 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 7 недель. За 7 недель научишься планировать пространство, сочетать цвета, выбирать отделку, мебель и освещение. На занятиях соберёшь собственный учебный проект, который поможет воплотить идеи в жизнь.</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">7 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4534</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="49" available="true">
+        <name>Курсы анимации</name>
+        <url>https://lipetsk.videoforme.ru/designschool/kursy-animacii</url>
+        <price>21200</price>
+        <oldprice>35400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/10/7ae7ec9d70b613f7ab0b91a0353c31af.png</picture>
+        <vendor>МШП</vendor>
+        <description>Во время обучения на курсе компьютерной анимации и мультипликации в Adobe Animate освойте покадровую и полуавтоматическую анимацию. Создавайте собственных персонажей с характерами и анимируйте мультфильмы с нуля. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Во время обучения на курсе компьютерной анимации и мультипликации в Adobe Animate освойте покадровую и полуавтоматическую анимацию. Создавайте собственных персонажей с характерами и анимируйте мультфильмы с…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="17cb1e1e-b12d-c3d2-74f1-661e5bb11d7c" available="true">
+        <name>Курсы по заработку на перепродаже квартир (флиппинг)</name>
+        <url>https://lipetsk.videoforme.ru/designschool/kursy-flippinga</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/05/d10f5a4a4d9addae374aa7a737d05f1c.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Бизнес для тех, кто любит красивые дома и квартиры: научитесь перепродавать недвижимость после ремонта и давать стенам вторую жизнь. Освоите анализ рынка, документацию и формулу идеального ремонта. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Бизнес для тех, кто любит красивые дома и квартиры: научитесь перепродавать недвижимость после ремонта и давать стенам вторую жизнь. Освоите анализ рынка, документацию и формулу идеального ремонта</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="a4ae6dc6-04a0-6db5-ac4b-66018cbb361b" available="true">
+        <name>Курсы подготовки недвижимости к продаже (хоумстейджинг)</name>
+        <url>https://lipetsk.videoforme.ru/designschool/kursy-houmstejdzhinga</url>
+        <price>20700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/68db0beccf62490b947268c18e41be91.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 5 недель ты научишься готовить квартиру к продаже или сдаче: проанализируешь объект, продумаешь изменения, подготовишь коллаж, смету и план работ — и узнаешь, как подчеркнуть достоинства квартиры на фотографиях и показах. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. За 5 недель ты научишься готовить квартиру к продаже или сдаче: проанализируешь объект, продумаешь изменения, подготовишь коллаж, смету и план работ — и узнаешь, как подчеркнуть достоинства квартиры на…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3450</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="cc858556-a45e-77ba-252c-668d0ca61ad9" available="true">
+        <name>Курсы ИИ-дизайна: нейросети для работы и творчества</name>
+        <url>https://lipetsk.videoforme.ru/designschool/kursy-nejrosetej</url>
+        <price>22100</price>
+        <oldprice>36900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/02/d1ed5aa79f6caa249ba9a9a1d0e4a0aa.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Для начинающих копирайтеров, дизайнеров и предпринимателей: за 1,5 месяца освоите работу с промтами и научитесь делегировать часть работы нейросети, экономя до 80% времени. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Для начинающих копирайтеров, дизайнеров и предпринимателей: за 1,5 месяца освоите работу с промтами и научитесь делегировать часть работы нейросети, экономя до 80% времени</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="bd6a87e2-5ea4-d7fa-c580-65797ed98754" available="true">
+        <name>Курсы ландшафтного дизайна</name>
+        <url>https://lipetsk.videoforme.ru/designschool/landscaping</url>
+        <price>16300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/5d5651f156c1a22a2cbde4d8c4d84650.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 6 недель проработаешь основные решения для участка, подготовишь планировку и чертёж, составишь план посадок и продумаешь освещение. Оформишь чертёж в AutoCAD, соберёшь растительный коллаж и попробуешь создать 3D-модель в Homestyler. Формат: онлайн. Срок обучения: 6 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. За 6 недель проработаешь основные решения для участка, подготовишь планировку и чертёж, составишь план посадок и продумаешь освещение. Оформишь чертёж в AutoCAD, соберёшь растительный коллаж и попробуешь…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2717</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="7984f0fc-0534-2aa0-1105-629766dc837e" available="true">
+        <name>Курсы рисования в Photoshop</name>
+        <url>https://lipetsk.videoforme.ru/designschool/photoshop-drawing-courses</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/95ee2822c5ad244c4b18fb4862314cdb.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Создавайте яркие цифровые иллюстрации на фрилансе или начните карьеру digital-иллюстратора. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Создавайте яркие цифровые иллюстрации на фрилансе или начните карьеру digital-иллюстратора</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="a40098c3-d96f-3ead-22d7-646f3c2ab7cb" available="true">
+        <name>Практикум: интерьерные коллажи в Adobe Photoshop</name>
+        <url>https://lipetsk.videoforme.ru/designschool/photoshop-practicum</url>
+        <price>8200</price>
+        <oldprice>13700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/06/563086c4cd1f97c15ed9ba7710bf16f6.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь быстро собирать коллажи квартиры для наглядных визуализаций любых идей в интерьере. Сможете создавать реалистичные изображения и презентовать яркие интерьерные решения клиенту. Формат: онлайн. Срок обучения: 2 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 2 недели. Вы научитесь быстро собирать коллажи квартиры для наглядных визуализаций любых идей в интерьере. Сможете создавать реалистичные изображения и презентовать яркие интерьерные решения клиенту</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">2 недели</param>
+      </offer>
+      <offer id="32fe4631-6ccf-16d2-5677-5e5f947aad7d" available="true">
+        <name>Курсы дизайна интерфейсов</name>
+        <url>https://lipetsk.videoforme.ru/designschool/ux-design</url>
+        <price>22600</price>
+        <oldprice>37700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/10/e8593a9d7c01ad1f0f2b0696a0f5f432.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь проектировать удобные и привлекательные для пользователей продукты. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Научитесь проектировать удобные и привлекательные для пользователей продукты</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="272" available="true">
+        <name>Курсы веб-дизайна для начинающих</name>
+        <url>https://lipetsk.videoforme.ru/designschool/webdesign</url>
+        <price>20900</price>
+        <oldprice>34900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/08/834fa62b236967320853654acc29c7e8.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы создадите дизайн сайта в Figma для реального проекта и добавите кейс в портфолио. Сможете разрабатывать сайты с уникальным дизайном, продуманным UX и анимацией на фрилансе или в дизайн-студии. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Вы создадите дизайн сайта в Figma для реального проекта и добавите кейс в портфолио. Сможете разрабатывать сайты с уникальным дизайном, продуманным UX и анимацией на фрилансе или в дизайн-студии</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3500</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="dcb4b9c1-3031-8659-4848-633ef9407216" available="true">
+        <name>Профессия Специалист Excel</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/excel-specialist-prof</url>
+        <price>34300</price>
+        <oldprice>57200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/10/74ea9a1272779efe438e1a9e652c7465.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Станьте мастером MS Excel: с нуля начните создавать сводные таблицы, делать понятные визуализации, создавать макросы и сценарии для ускорения рабочих процессов. Начните программировать Excel под себя. Формат: онлайн. Срок обучения: 8 недель. Академических часов: 42.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Академических часов: 42. Станьте мастером MS Excel: с нуля начните создавать сводные таблицы, делать понятные визуализации, создавать макросы и сценарии для ускорения рабочих процессов. Начните…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">42</param>
+        <param name="Срок обучения">8 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3900</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="37b540de-c4f4-5ea1-dc34-632dc9c1bd11" available="true">
+        <name>Курсы Excel для начинающих</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/excel-courses</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/11/12bf093d4844f4e759dce9301f2e68fa.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 6 занятий вы научитесь упорядочивать данные, использовать формулы, собирать сводные отчеты и визуализировать результаты — и пройдете путь от базовых инструментов Excel до итогового дашборда. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. За 6 занятий вы научитесь упорядочивать данные, использовать формулы, собирать сводные отчеты и визуализировать результаты — и пройдете путь от базовых инструментов Excel до итогового дашборда</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="410b0f25-cb99-80f8-4a0d-632dca8ccca6" available="true">
+        <name>Курсы Excel: продвинутый уровень</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/excel-pro-courses</url>
+        <price>23900</price>
+        <oldprice>39900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/09/0876fad22ec3001d1cb5e06389204039.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 5 недель научитесь решать сложные задачи в Excel быстрее и освойте инструменты для автоматизации, обработки данных и построения сложных отчетов. Меньше ручных операций — больше готовой аналитики. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. За 5 недель научитесь решать сложные задачи в Excel быстрее и освойте инструменты для автоматизации, обработки данных и построения сложных отчетов. Меньше ручных операций — больше готовой аналитики</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4000</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="dee32937-139f-f3b6-6f30-5ea71cdf94ca" available="true">
+        <name>Курсы HTML и CSS для начинающих</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/html-and-css-for-beginners</url>
+        <price>15300</price>
+        <oldprice>25500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/06/a3385d1a7a273aa9a5398a5c00c9923d.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь верстать адаптивные веб-страницы, добавлять эффекты и анимацию. Сможете менять стиль любых элементов сайта и брать заказы по верстке на фрилансе. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы научитесь верстать адаптивные веб-страницы, добавлять эффекты и анимацию. Сможете менять стиль любых элементов сайта и брать заказы по верстке на фрилансе</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="5328498f-6f15-6493-23bb-6936c361fea5" available="true">
+        <name>Курсы нейросетей для офиса</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/kursy-nejrosetej-dlya-ofisa</url>
+        <price>18400</price>
+        <oldprice>30700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2025/12/7caa59275d98beb40e7847897b5e17c8.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь использовать ИИ как личного помощника для писем, документов, таблиц и презентаций. Сможете работать быстрее, снижать рутину на 10-12 часов в неделю и уверенно применять нейросети в задачах. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Научитесь использовать ИИ как личного помощника для писем, документов, таблиц и презентаций. Сможете работать быстрее, снижать рутину на 10-12 часов в неделю и уверенно применять нейросети в задачах</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="3b9428d8-72f6-1ced-44c1-6904d9e336e8" available="true">
+        <name>Курсы ИИ-программирования (вайб-кодинг)</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/kursy-vaibkodinga</url>
+        <price>11400</price>
+        <oldprice>19000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2025/11/13dad1abcf5131fc7e711c1c79d45920.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Освойте вайбкодинг и создавайте проекты с ИИ без стресса! Запускайте сайты, боты и базы, соберите портфолио за время обучения и начните зарабатывать. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Освойте вайбкодинг и создавайте проекты с ИИ без стресса! Запускайте сайты, боты и базы, соберите портфолио за время обучения и начните зарабатывать</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+      </offer>
+      <offer id="cb223316-481c-e84b-82e4-5db1d0fe93d5" available="true">
+        <name>Курсы Power BI</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/power_bi</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/09/fe83f58ddec3897e3fa37daff6bc86ef.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь анализировать данные, создавать дашборды, делать вычисления, работать по ключевым метрикам и находить взаимосвязи в удобном инструменте для бизнес-аналитики без программирования. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Научитесь анализировать данные, создавать дашборды, делать вычисления, работать по ключевым метрикам и находить взаимосвязи в удобном инструменте для бизнес-аналитики без программирования</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="7934dc2b-bfa8-9208-0325-66f2ce5e78a2" available="true">
+        <name>Курсы системного администратора</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/system-administrator-courses</url>
+        <price>36200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/11bf48029d5193983b99810e31422037.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 11 недель ты установишь операционную систему на виртуальную машину, соберёшь схему домашней сети и подключишь мониторинг серверов. Настроишь копирование файлов по расписанию и создашь систему приёма заявок с уведомлениями на почту. Формат: онлайн. Срок обучения: 11 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 11 недель. За 11 недель ты установишь операционную систему на виртуальную машину, соберёшь схему домашней сети и подключишь мониторинг серверов. Настроишь копирование файлов по расписанию и создашь систему приёма…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">11 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4023</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="b25330b2-486f-eefd-6405-62ce8c618cdf" available="true">
+        <name>Курсы веб-аналитики (Яндекс Метрика и Google Analytics)</name>
+        <url>https://lipetsk.videoforme.ru/computer-programming-school/web-analytics-courses</url>
+        <price>15300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/1f5a4087b85b845ae90ef9a1bc08ceff.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 4 недели ты начнешь настраивать Яндекс Метрику, сравнивать источники трафика и находить страницы, с которых уходят посетители. Оценишь рекламу, соберёшь дашборд и предложишь, что изменить на сайте. Формат: онлайн. Срок обучения: 4 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 4 недели. За 4 недели ты начнешь настраивать Яндекс Метрику, сравнивать источники трафика и находить страницы, с которых уходят посетители. Оценишь рекламу, соберёшь дашборд и предложишь, что изменить на сайте.</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">4 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2550</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="580e3055-cb24-07a2-6fa9-65c1f91757a1" available="true">
+        <name>Профессия Арт-терапевт</name>
+        <url>https://lipetsk.videoforme.ru/psychology/art-therapist-prof</url>
+        <price>59700</price>
+        <oldprice>99500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/808f18187789d0f27e2a7b67272f39d8.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Профессиональный практический курс, на котором вы освоите различные методы арт-терапии для бережной психологической работы с клиентами разного возраста. Сможете применять как дополнение к основной практике или как самостоятельный метод работы. Формат: онлайн. Срок обучения: 24 недели. Академических часов: 121.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 24 недели. Академических часов: 121. Профессиональный практический курс, на котором вы освоите различные методы арт-терапии для бережной психологической работы с клиентами разного возраста. Сможете применять как…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">121</param>
+        <param name="Срок обучения">24 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">6700</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="81dd5a30-ad05-b647-8bdf-6440124346c3" available="true">
+        <name>Профессия Детский психолог</name>
+        <url>https://lipetsk.videoforme.ru/psychology/child-psychologist-prof</url>
+        <price>50600</price>
+        <oldprice>84400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/061c0e5099069cedb5360879380afed0.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Станьте детским психологом: научитесь проводить психокоррекцию, используйте в работе инструменты нейродиагностики и нейрокоррекции, составляйте и реализуйте программы арт-терапии по запросу родителей. Формат: онлайн. Срок обучения: 20 недель. Академических часов: 76.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 20 недель. Академических часов: 76. Станьте детским психологом: научитесь проводить психокоррекцию, используйте в работе инструменты нейродиагностики и нейрокоррекции, составляйте и реализуйте программы арт-терапии по…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">76</param>
+        <param name="Срок обучения">20 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5700</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="9938acd5-8ed3-4611-4e36-643fffbc35be" available="true">
+        <name>Профессия Корпоративный психолог</name>
+        <url>https://lipetsk.videoforme.ru/psychology/corporate-psychologist-prof</url>
+        <price>41300</price>
+        <oldprice>68900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/f61241b68d0cf5540aae1c04bc46aa36.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Начните практику корпоративного психолога и проводите коуч-сессии в крупных компаниях для обучения и развития персонала. Формат: онлайн. Срок обучения: 19 недель. Академических часов: 74.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 19 недель. Академических часов: 74. Начните практику корпоративного психолога и проводите коуч-сессии в крупных компаниях для обучения и развития персонала</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">74</param>
+        <param name="Срок обучения">19 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4600</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="49900647-ceb2-184d-9ce1-643fed321a39" available="true">
+        <name>Профессия Семейный психолог</name>
+        <url>https://lipetsk.videoforme.ru/psychology/family-psychologist-prof</url>
+        <price>44600</price>
+        <oldprice>74400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/a88357ee6265267ba7c1696a34a0ae64.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс, на котором вы изучите психологические аспекты семейной жизни, научитесь вести консультацию семейной пары и сможете начать помогать семьям преодолевать сложные психологические ситуации. Формат: онлайн. Срок обучения: 16 недель. Академических часов: 66.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 16 недель. Академических часов: 66. Практический курс, на котором вы изучите психологические аспекты семейной жизни, научитесь вести консультацию семейной пары и сможете начать помогать семьям преодолевать сложные…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">66</param>
+        <param name="Срок обучения">16 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5000</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="9424b304-6c29-74b1-4f65-65c1eea1da6b" available="true">
+        <name>Профессия Игропрактик</name>
+        <url>https://lipetsk.videoforme.ru/psychology/game-therapist-prof</url>
+        <price>45800</price>
+        <oldprice>76400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/c6e57bb31e2b61fb8359b7b06404d21a.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Освойте актуальную практику в игротерапии: научитесь вести трансформационные игры, создайте авторскую игру под руководством опытного игротехника, используйте МАК в консультировании и игропрактике. Формат: онлайн. Срок обучения: 22 недели. Академических часов: 114.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 22 недели. Академических часов: 114. Освойте актуальную практику в игротерапии: научитесь вести трансформационные игры, создайте авторскую игру под руководством опытного игротехника, используйте МАК в консультировании…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">114</param>
+        <param name="Срок обучения">22 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5100</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="d0e0071c-24c1-544b-0515-654a4b100b95" available="true">
+        <name>Профессия КПТ-психолог</name>
+        <url>https://lipetsk.videoforme.ru/psychology/kpt-psiholog</url>
+        <price>70700</price>
+        <oldprice>117900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/11/273cdebbab6eb44f8ebccd33cfc47598.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Насыщенное обучение на психолога в КПТ-подходе: начните с основ и практикуйте когнитивно-поведенческую терапию как основной инструмент помощи клиентам. Формат: онлайн. Срок обучения: 40 недель. Академических часов: 187.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 40 недель. Академических часов: 187. Насыщенное обучение на психолога в КПТ-подходе: начните с основ и практикуйте когнитивно-поведенческую терапию как основной инструмент помощи клиентам</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">187</param>
+        <param name="Срок обучения">40 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4000</param>
+        <param name="Срок рассрочки" unit="мес">18</param>
+      </offer>
+      <offer id="9f016f3b-489d-0281-a04f-6662e2df62d0" available="true">
+        <name>Профессия НЛП-специалист</name>
+        <url>https://lipetsk.videoforme.ru/psychology/nlp-specialist-prof</url>
+        <price>41200</price>
+        <oldprice>68700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/06/de4b09ed8dde7ed4348166b4844dae61.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Устройте себе перезагрузку: отношения с деньгами, достижение успеха и раскрытие внутренних возможностей. Станьте экспертом в НЛП и освойте навыки создания позитивных состояний и управления эмоциями. Формат: онлайн. Срок обучения: 20 недель. Академических часов: 90.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 20 недель. Академических часов: 90. Устройте себе перезагрузку: отношения с деньгами, достижение успеха и раскрытие внутренних возможностей. Станьте экспертом в НЛП и освойте навыки создания позитивных состояний и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">90</param>
+        <param name="Срок обучения">20 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4600</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="d3add05d-5a2a-744b-5055-643ffd131590" available="true">
+        <name>Профессия Психолог-коуч</name>
+        <url>https://lipetsk.videoforme.ru/psychology/psychologist-coach-prof</url>
+        <price>30400</price>
+        <oldprice>50700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/f0d33995c62586e2f820a13634d0d6ed.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь легче достигать целей и строить доверительные отношения. Вы поймете, как работать со сложными эмоциями, и внедрите инструменты коучинга в работу с клиентами. Формат: онлайн. Срок обучения: 11 недель. Академических часов: 44.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 11 недель. Академических часов: 44. Научитесь легче достигать целей и строить доверительные отношения. Вы поймете, как работать со сложными эмоциями, и внедрите инструменты коучинга в работу с клиентами</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">44</param>
+        <param name="Срок обучения">11 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3400</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="ecad03b0-4cce-4cb9-0d91-643d1b56616d" available="true">
+        <name>Профессия Психолог-консультант</name>
+        <url>https://lipetsk.videoforme.ru/psychology/psychologist-consultant-prof</url>
+        <price>69900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/5185cf32cb314162b095405ffd8a71bd.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись уточнять запрос клиента и помогать ему разбираться в своих трудностях. За 8 месяцев изучишь подходы к консультированию, потренируешься вести беседу и составлять план дальнейшей работы. Формат: онлайн. Срок обучения: 32 недели. Академических часов: 170.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 32 недели. Академических часов: 170. Научись уточнять запрос клиента и помогать ему разбираться в своих трудностях. За 8 месяцев изучишь подходы к консультированию, потренируешься вести беседу и составлять план…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">170</param>
+        <param name="Срок обучения">32 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5825</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="dd66e81b-7f96-5736-3a9b-61fb8a675fb6" available="true">
+        <name>Курсы возрастной психологии</name>
+        <url>https://lipetsk.videoforme.ru/psychology/age-psychology-courses</url>
+        <price>15300</price>
+        <oldprice>25500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/4acb07e0e2e25c88f63a04fc2b72913e.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь работать с возрастными кризисами, ставить цели и определять ценность каждого периода жизни человека. Научитесь работать с клиентам разного возраста и сможете расширить клиентскую базу. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Научитесь работать с возрастными кризисами, ставить цели и определять ценность каждого периода жизни человека. Научитесь работать с клиентам разного возраста и сможете расширить клиентскую базу</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2600</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="ca938b96-2234-18e6-37f3-6482f880c532" available="true">
+        <name>Курсы по работе с тревогой и паническими атаками</name>
+        <url>https://lipetsk.videoforme.ru/psychology/anxiety-attack-courses</url>
+        <price>18200</price>
+        <oldprice>30400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/01/64ccf1e9558174688ebc71e4df90c99f.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Узнаете о тревоге и ПА, страхах и фобиях и о способах психологической работы с ними. Сможете укрепить ментальное здоровье клиента или заметить, когда лучше направить к психотерапевту. Формат: онлайн. Срок обучения: 6 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Узнаете о тревоге и ПА, страхах и фобиях и о способах психологической работы с ними. Сможете укрепить ментальное здоровье клиента или заметить, когда лучше направить к психотерапевту</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="731c3ef8-405e-117f-ca1e-667990dfca0f" available="true">
+        <name>Курсы арт-терапии для психологов</name>
+        <url>https://lipetsk.videoforme.ru/psychology/art-therapy-courses</url>
+        <price>18200</price>
+        <oldprice>30400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/b456615f20f4b0cc50081365d34197f5.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь проводить арт-терапию, соберите стартовый набор материалов для терапии, обустройте арт-терапевтическую зону и повысьте доход за счет услуг традиционной и инновационной арт-терапии. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Научитесь проводить арт-терапию, соберите стартовый набор материалов для терапии, обустройте арт-терапевтическую зону и повысьте доход за счет услуг традиционной и инновационной арт-терапии</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="5fe7d937-e945-7df7-c7d4-61fb8b5d3466" available="true">
+        <name>Курсы диагностики пограничных расстройств</name>
+        <url>https://lipetsk.videoforme.ru/psychology/borderline-disorders-courses</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/8207b08b52ab5f17950679b05fc55fb0.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Расширьте свою зону компетенций: научитесь отличать норму от патологий, различать нейропсихологические синдромы и клиентов с зависимостями и психическими расстройствами. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Расширьте свою зону компетенций: научитесь отличать норму от патологий, различать нейропсихологические синдромы и клиентов с зависимостями и психическими расстройствами</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="87de3967-1de2-9e2c-6936-61766eca2ced" available="true">
+        <name>Курсы бизнес-психологии для менеджеров по персоналу</name>
+        <url>https://lipetsk.videoforme.ru/psychology/business-psychology-courses</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/2bc0cded051850e7882add0b7d69de2a.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Повысьте квалификацию, пройдя курс, и начните консультировать бизнесменов и менеджеров по вопросам улучшения психологического климата в коллективе, решения конфликтов и повышения мотивации сотрудников. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Повысьте квалификацию, пройдя курс, и начните консультировать бизнесменов и менеджеров по вопросам улучшения психологического климата в коллективе, решения конфликтов и повышения мотивации сотрудников</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="237" available="true">
+        <name>Курсы детской психологии для родителей</name>
+        <url>https://lipetsk.videoforme.ru/psychology/children_psychology</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/07/0cfdb00b32ef272cb9e0295e4d5be174.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Как быть хорошим родителем? 5 лекций для мам и пап, как хвалить, решать конфликты и как пережить кризисы вместе с ребенком. Учимся прививать дисциплину, избегая наказаний, и осваиваем методы мотивации. Формат: офлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн. Срок обучения: 3 недели. Как быть хорошим родителем? 5 лекций для мам и пап, как хвалить, решать конфликты и как пережить кризисы вместе с ребенком. Учимся прививать дисциплину, избегая наказаний, и осваиваем методы мотивации</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="242" available="true">
+        <name>Курсы общения с людьми</name>
+        <url>https://lipetsk.videoforme.ru/psychology/communication_psychology</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/c9de192583061a5577dc908df9bf92cd.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Прокачайте навыки коммуникации: научитесь грамотной самопрезентации, преодолейте коммуникативные барьеры. Научитесь противостоять манипуляциям, охранять свои личные границы и понимать людей. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Прокачайте навыки коммуникации: научитесь грамотной самопрезентации, преодолейте коммуникативные барьеры. Научитесь противостоять манипуляциям, охранять свои личные границы и понимать людей</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="2ac0a666-95e0-1c6e-32b9-5ee9f5b06116" available="true">
+        <name>Курсы психологического консультирования</name>
+        <url>https://lipetsk.videoforme.ru/psychology/counseling-psychology</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/f408d79b0ca639831b402ff974739f17.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Начните консультационную практику! Шаг за шагом научитесь проводить сессии, выявлять запрос клиента, строить гипотезы, внедрять изменения в жизнь клиента и проводить оценку эффективности терапии. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Начните консультационную практику! Шаг за шагом научитесь проводить сессии, выявлять запрос клиента, строить гипотезы, внедрять изменения в жизнь клиента и проводить оценку эффективности терапии</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="94df5512-86ed-8104-3aac-6384a752b5fe" available="true">
+        <name>Курсы эффективной коммуникации</name>
+        <url>https://lipetsk.videoforme.ru/psychology/effective-communication-prof</url>
+        <price>31100</price>
+        <oldprice>51900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/3fa446b5e610804fa3cb2e6562a49f63.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс, на котором вы сможете прокачать soft skills, развить свой эмоциональный интеллект, проработать уверенность в себе и научитесь выстраивать гармоничное общение с окружающими людьми. Формат: онлайн. Срок обучения: 10 недель. Академических часов: 40.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 10 недель. Академических часов: 40. Практический курс, на котором вы сможете прокачать soft skills, развить свой эмоциональный интеллект, проработать уверенность в себе и научитесь выстраивать гармоничное общение с…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">10 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3500</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="27f13133-c30d-9606-840e-6315e89ee4b2" available="true">
+        <name>Курсы эмоционального интеллекта</name>
+        <url>https://lipetsk.videoforme.ru/psychology/emotional-intelligence-courses</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/8c6e89fccd697d1bc408d7bff5f466d9.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Погрузитесь в практику и узнайте нового себя: уверенного, открытого и смелого! Научитесь анализировать свои эмоции, противостоять негативу и манипуляциям, выражать свое мнение уверенно и конструктивно. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Погрузитесь в практику и узнайте нового себя: уверенного, открытого и смелого! Научитесь анализировать свои эмоции, противостоять негативу и манипуляциям, выражать свое мнение уверенно и конструктивно</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="5ff708ad-97fc-ab9c-85e4-62d69e5bd78e" available="true">
+        <name>Курсы эриксоновского гипноза</name>
+        <url>https://lipetsk.videoforme.ru/psychology/ericksonian-hypnosis-courses</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/a73779b3979c44d1e63f2f3ee5a799f8.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы сможете помочь клиентам преодолеть страх перед гипнозом. Научитесь проводить гипонотерапию в рамках эриксоновского гипноза, работать с травматичечскими событиями и детскими воспоминаниями клиентов. Формат: онлайн. Срок обучения: 4 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 4 недели. Вы сможете помочь клиентам преодолеть страх перед гипнозом. Научитесь проводить гипонотерапию в рамках эриксоновского гипноза, работать с травматичечскими событиями и детскими воспоминаниями клиентов</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">4 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="55743545-f023-7c0f-7070-61fb8b9186be" available="true">
+        <name>Курсы семейного консультирования</name>
+        <url>https://lipetsk.videoforme.ru/psychology/family-counseling-courses</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/3e9f1bc4476cf0f3d38d3eaacddb45db.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы сможете эффективно вывести пару из конфликта и помочь пережить разные этапы семейной жизни, научитесь помогать семьям в кризисе. Станете многопрофильным психологом. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы сможете эффективно вывести пару из конфликта и помочь пережить разные этапы семейной жизни, научитесь помогать семьям в кризисе. Станете многопрофильным психологом</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="3efb9dc9-786f-de6d-0761-643fea0cfd94" available="true">
+        <name>Полный курс психологии семейных отношений</name>
+        <url>https://lipetsk.videoforme.ru/psychology/family-relations-prof</url>
+        <price>40300</price>
+        <oldprice>67200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/9b2229fe906feec8f62d6b8c1e4402db.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь выстраивать коммуникацию с близкими с помощью доверия и заботы, сможете улаживать конфликты и распознавать ложь. Укрепите семейные отношения и создадите атмосферу любви и гармонии в семье. Формат: онлайн. Срок обучения: 15 недель. Академических часов: 64.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 15 недель. Академических часов: 64. Вы научитесь выстраивать коммуникацию с близкими с помощью доверия и заботы, сможете улаживать конфликты и распознавать ложь. Укрепите семейные отношения и создадите атмосферу любви…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">64</param>
+        <param name="Срок обучения">15 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4500</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="46f865f9-7203-454d-65e3-65c09bfc6c7b" available="true">
+        <name>Курсы игротерапии и психологических игр</name>
+        <url>https://lipetsk.videoforme.ru/psychology/game-psychology-courses</url>
+        <price>22300</price>
+        <oldprice>37200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/fd6ec1bc98a5bfb88f8a401b3d4ddbff.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь проводить трансформационные игры: как подружить коллег, как выйти из тупика в отношениях — ответы на эти вопросы можно получить в ходе игры. Расширьте линейку услуг для ваших клиентов. Формат: онлайн. Срок обучения: 8 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Вы научитесь проводить трансформационные игры: как подружить коллег, как выйти из тупика в отношениях — ответы на эти вопросы можно получить в ходе игры. Расширьте линейку услуг для ваших клиентов</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">8 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="c140a35e-9ebb-96a8-93a4-654a42774552" available="true">
+        <name>Курсы когнитивно-поведенческой терапии</name>
+        <url>https://lipetsk.videoforme.ru/psychology/kursy-kpt</url>
+        <price>22300</price>
+        <oldprice>37200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/11/03d480157b8e89ef27eb50b7a19c1b96.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс для психологов: освойте КПТ-подход за 2 месяца и начните помогать клиентам с тревожными расстройствами сразу после обучения с помощью эффективного метода. Формат: онлайн. Срок обучения: 8 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Практический курс для психологов: освойте КПТ-подход за 2 месяца и начните помогать клиентам с тревожными расстройствами сразу после обучения с помощью эффективного метода</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">8 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="d92c19ac-ec79-c645-00fe-665f5c139eea" available="true">
+        <name>Курсы профайлинга</name>
+        <url>https://lipetsk.videoforme.ru/psychology/kursy-profaylinga</url>
+        <price>24200</price>
+        <oldprice>40400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/06/2fd678f8a48c3ea51313c1df81e662a8.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Хотите распознавать ложь и намерения окружающих? Вы научитесь определять психотипы людей, освоите методы, которые помогут вам выстраивать эффективное взаимодействие и не поддаваться на манипуляции. Формат: онлайн. Срок обучения: 4 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 4 недели. Хотите распознавать ложь и намерения окружающих? Вы научитесь определять психотипы людей, освоите методы, которые помогут вам выстраивать эффективное взаимодействие и не поддаваться на манипуляции</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">4 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="e4ff164b-33d8-435d-f46d-66f6a0d59f20" available="true">
+        <name>Курсы психосоматики</name>
+        <url>https://lipetsk.videoforme.ru/psychology/kursy-psihosomatiki</url>
+        <price>20500</price>
+        <oldprice>34200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/09/ec9fd1322883ea14f4a7234dba8b6f02.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Освойте необходимую базу по психосоматике для психологической практики и помогайте вашим клиентам с еще большей эффективностью. За 12 занятий пройдете лекции, получите полезные тесты и чек-листы для самостоятельной работы. Формат: онлайн. Срок обучения: 6 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Освойте необходимую базу по психосоматике для психологической практики и помогайте вашим клиентам с еще большей эффективностью. За 12 занятий пройдете лекции, получите полезные тесты и чек-листы для…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3500</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="643b53b2-b6fc-f114-ca61-65f19bd22de5" available="true">
+        <name>Курсы свободного рисования</name>
+        <url>https://lipetsk.videoforme.ru/psychology/kursy-svobodnogo-risovaniya</url>
+        <price>9700</price>
+        <oldprice>16200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/03/9a627c1e50ef49d5ccbc9d79b2be396f.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Снять стресс и порадовать себя после тяжелого дня? Да, творчество доступно каждому, а мы поддержим: курс по рисованию в арт-терапевтическом подходе поможет вам творить без страха и получать удовольствие от процесса. Формат: офлайн. Срок обучения: 4 недели.</description>
+        <shortDescription>Формат: офлайн. Срок обучения: 4 недели. Снять стресс и порадовать себя после тяжелого дня? Да, творчество доступно каждому, а мы поддержим: курс по рисованию в арт-терапевтическом подходе поможет вам творить без страха и получать удовольствие от…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн</param>
+        <param name="Срок обучения">4 недели</param>
+      </offer>
+      <offer id="46ad9d23-0849-1675-da7c-66eae99ba5fb" available="true">
+        <name>Курсы телесно-ориентированной терапии</name>
+        <url>https://lipetsk.videoforme.ru/psychology/kursy-telesno-orientir-terapii</url>
+        <price>20200</price>
+        <oldprice>33700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/09/8f07360962442243a8d28ab1242e2cc0.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Тело помнит всё: освойте телесную терапию Вильгельма Райха и помогайте себе и клиентам на пути выздоровления. За 10 занятий изучите важную теорию и получите материалы с практиками и упражнениями для работы. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Тело помнит всё: освойте телесную терапию Вильгельма Райха и помогайте себе и клиентам на пути выздоровления. За 10 занятий изучите важную теорию и получите материалы с практиками и упражнениями для работы</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3400</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="685a2c49-67ea-5e27-1aa1-6347babf13f9" available="true">
+        <name>Курсы метафорических ассоциативных карт</name>
+        <url>https://lipetsk.videoforme.ru/psychology/metaphorical-cards-courses</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/017377375d53b8ca14869dd1a713775b.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь проводить диагностику с помощью МАК, работать с травмами и кризисами, использовать карты на тренингах и помогать своим клиентам находить ответы, прорабатывать травмы и достигать успеха. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы научитесь проводить диагностику с помощью МАК, работать с травмами и кризисами, использовать карты на тренингах и помогать своим клиентам находить ответы, прорабатывать травмы и достигать успеха</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="a9b53bcd-fd62-e858-6c6d-610175ac3669" available="true">
+        <name>Практический курс НЛП</name>
+        <url>https://lipetsk.videoforme.ru/psychology/neurolinguistic</url>
+        <price>18300</price>
+        <oldprice>30500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/143b413e54c331b95cdfdfb96a3ca936.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Внедрите техники НЛП в вашу жизнь: управляйте эмоциями и изменениями в вашей жизни, визуализируйте позитивный опыт и достигайте всех поставленных целей с помощью нейролингвистического программирования. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Внедрите техники НЛП в вашу жизнь: управляйте эмоциями и изменениями в вашей жизни, визуализируйте позитивный опыт и достигайте всех поставленных целей с помощью нейролингвистического программирования</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="7166d62c-2de1-8c91-bc52-6303581e467a" available="true">
+        <name>Курсы детской нейропсихологии и психокоррекции</name>
+        <url>https://lipetsk.videoforme.ru/psychology/pediatric-neuropsychology-courses</url>
+        <price>22300</price>
+        <oldprice>37200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/85244c82e407c47a4ae74de19882cf62.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь проводить детскую психокоррекцию и нейропсихологическую коррекцию: научитесь диагностировать детей, проводить нейрокоррекцию, узнайте техники коррекции в нейропсихологии и игротерапии. Формат: онлайн. Срок обучения: 8 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Научитесь проводить детскую психокоррекцию и нейропсихологическую коррекцию: научитесь диагностировать детей, проводить нейрокоррекцию, узнайте техники коррекции в нейропсихологии и игротерапии</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">8 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="366d2212-1f72-6e71-8350-61fb8b6fd734" available="true">
+        <name>Курсы продвижения психолога</name>
+        <url>https://lipetsk.videoforme.ru/psychology/promotion-of-a-psychologist</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/7d4e9acdfbbd939989843793f5fda1c8.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Начните продвигать услуги в соцсетях: преодолейте синдром самозванца, найдите вашу ЦА, научитесь грамотной самопрезентации, формируйте клиентскую базу и продавайте ваши услуги в интернете без усилий. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Начните продвигать услуги в соцсетях: преодолейте синдром самозванца, найдите вашу ЦА, научитесь грамотной самопрезентации, формируйте клиентскую базу и продавайте ваши услуги в интернете без усилий</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="1458c2f9-dc0d-bb79-9a0d-6985d2560a65" available="true">
+        <name>Курсы повышения квалификации психологов</name>
+        <url>https://lipetsk.videoforme.ru/psychology/psychologist-prof</url>
+        <price>74200</price>
+        <oldprice>123700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/bec028fbd9422e807b6a91e7294b1e5d.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс для психологов, на котором вы освоите альтернативные методики: психоанализ, КПТ, эриксоновский гипноз и арт-терапию. Расширите границы практики. Формат: онлайн. Срок обучения: 26 недель. Академических часов: 138.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 26 недель. Академических часов: 138. Практический курс для психологов, на котором вы освоите альтернативные методики: психоанализ, КПТ, эриксоновский гипноз и арт-терапию. Расширите границы практики</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">138</param>
+        <param name="Срок обучения">26 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4200</param>
+        <param name="Срок рассрочки" unit="мес">18</param>
+      </offer>
+      <offer id="e3699425-c4b7-0aa0-a30a-643d0eebb49f" available="true">
+        <name>Курсы психологии для начинающих</name>
+        <url>https://lipetsk.videoforme.ru/psychology/psychology</url>
+        <price>12900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/b392e3761fee0b6940c8323c052a5144.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 4 недели разберёшь основы психологии — от восприятия и эмоций до мотивации и характера. Составишь карту эмоций, исследуешь свои потребности и способности и начнёшь строить гармоничные отношения с собой и другими. Формат: онлайн. Срок обучения: 4 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 4 недели. За 4 недели разберёшь основы психологии — от восприятия и эмоций до мотивации и характера. Составишь карту эмоций, исследуешь свои потребности и способности и начнёшь строить гармоничные отношения с собой и…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">4 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="b33e82d5-7149-387e-e2cb-5ef5bd43494d" available="true">
+        <name>Курсы практической психодиагностики</name>
+        <url>https://lipetsk.videoforme.ru/psychology/psychology_diagnostics</url>
+        <price>12400</price>
+        <oldprice>20700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/879c5a3c34943d1cb9542a2c108d0ea0.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь составлять исследования, грамотно проводить психодиагностику, интерпретировать результаты и использовать их для работы с клиентом. Вы изучите незаменимый инструмент психолога-консультанта. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы научитесь составлять исследования, грамотно проводить психодиагностику, интерпретировать результаты и использовать их для работы с клиентом. Вы изучите незаменимый инструмент психолога-консультанта</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4200</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="543ea78f-c643-8812-9648-61fb8abf32ee" available="true">
+        <name>Курсы практической психологии: современные подходы</name>
+        <url>https://lipetsk.videoforme.ru/psychology/psychology_methodologies</url>
+        <price>18200</price>
+        <oldprice>30400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/bf54cf4260fec0718fd99e7a32fb5a5f.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы изучите методики для эффективной проработки психотравм, научитесь применять гештальт-терапию, психодинамический подход, экзистенциальную, телесно-ориентированную терапию и другие 5 уникальных методик. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Вы изучите методики для эффективной проработки психотравм, научитесь применять гештальт-терапию, психодинамический подход, экзистенциальную, телесно-ориентированную терапию и другие 5 уникальных методик</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="241" available="true">
+        <name>Курсы психологии отношений мужчины и женщины</name>
+        <url>https://lipetsk.videoforme.ru/psychology/psychology_of_relations</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/07/7bd7da9ee7de3b0a8ee0864bdd932e1a.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Курс подходит тем, кто в паре, и тем, кто еще в поиске: разобраться в себе, в своих ожиданиях от партнера, а также понять, как построить доверительные отношения, не повторяя ошибок прошлого. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Курс подходит тем, кто в паре, и тем, кто еще в поиске: разобраться в себе, в своих ожиданиях от партнера, а также понять, как построить доверительные отношения, не повторяя ошибок прошлого</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="babb157d-fc22-6514-2892-63513ac2ced2" available="true">
+        <name>Курсы сексологии</name>
+        <url>https://lipetsk.videoforme.ru/psychology/sexology-courses</url>
+        <price>12900</price>
+        <oldprice>21500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/835c8b28a2381071170bf971503dbfc0.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>База сексологии для начинающих психологов: узнаете, как формируется сексуальность, научитесь определять норму и патологию и освоите техники для применения в работе. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. База сексологии для начинающих психологов: узнаете, как формируется сексуальность, научитесь определять норму и патологию и освоите техники для применения в работе</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4300</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="5cab9884-98b9-eede-1279-62988946433b" available="true">
+        <name>Курсы коучинга</name>
+        <url>https://lipetsk.videoforme.ru/psychology/training-of-trainers</url>
+        <price>18100</price>
+        <oldprice>30200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/c30b910db25b0b5ab096cd206c25d400.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Эффективно применяйте коучинговые инструменты для достижения целей клиентов и повышения качества жизни. Научитесь зарабатывать на коуч-сессиях и работать с клиентами по личным и бизнес-запросам. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Эффективно применяйте коучинговые инструменты для достижения целей клиентов и повышения качества жизни. Научитесь зарабатывать на коуч-сессиях и работать с клиентами по личным и бизнес-запросам</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3100</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="9f576ebd-2f11-ea35-9a81-62b470506b67" available="true">
+        <name>Курсы актерского мастерства</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/actor-full</url>
+        <price>42100</price>
+        <oldprice>70200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/fefd22de8ef65510c20289fb18b4c677.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы освоите техники актёрского мастерства и избавитесь от внутренних зажимов. За 7 недель научитесь классно выступать на сцене и легко общаться в жизни без чувства стеснения и страха. Формат: офлайн. Срок обучения: 7 недель. Академических часов: 32.</description>
+        <shortDescription>Формат: офлайн. Срок обучения: 7 недель. Академических часов: 32. Вы освоите техники актёрского мастерства и избавитесь от внутренних зажимов. За 7 недель научитесь классно выступать на сцене и легко общаться в жизни без чувства стеснения и страха</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн</param>
+        <param name="Академические часы">32</param>
+        <param name="Срок обучения">7 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="112eaa83-e30a-10ef-d33a-62b46f75bd13" available="true">
+        <name>Курсы эмоционального раскрепощения</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/artist</url>
+        <price>30200</price>
+        <oldprice>50400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/e95c21050e1bbcc5fb029d6f3c171028.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Освойте техники снятия мышечных и эмоциональных зажимов, развивайте уверенность в себе и стрессоустойчивость и применяйте полученные навыки на сцене и в жизни. Формат: офлайн. Срок обучения: 4 недели.</description>
+        <shortDescription>Формат: офлайн. Срок обучения: 4 недели. Освойте техники снятия мышечных и эмоциональных зажимов, развивайте уверенность в себе и стрессоустойчивость и применяйте полученные навыки на сцене и в жизни</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн</param>
+        <param name="Срок обучения">4 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3400</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="a17412bd-d38d-e33a-922c-62b470ce87ae" available="true">
+        <name>Курсы театральной импровизации и пластики тела</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/artist-advanced</url>
+        <price>24800</price>
+        <oldprice>41400</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/58aca360f9cb147085dca35d2ca0c66c.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Освоите техники актерского мастерства, научитесь классно выступать на сцене и легко общаться в жизни без чувства стеснения и страха. Научитесь удерживать внимание зрителя во время выступления. Формат: офлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн. Срок обучения: 3 недели. Освоите техники актерского мастерства, научитесь классно выступать на сцене и легко общаться в жизни без чувства стеснения и страха. Научитесь удерживать внимание зрителя во время выступления</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4200</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="28" available="true">
+        <name>Курсы ведущих мероприятий</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/mc-events</url>
+        <price>23300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/f9bb16b774c7fb67b2505903e9dd32b5.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 3 недели ты потренируешь импровизацию, научишься взаимодействовать с аудиторией и составишь план мероприятия с таймингом. В финале выступишь перед зрителями по собственному сценарному плану и получишь разбор наставника. Формат: офлайн и онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 3 недели. За 3 недели ты потренируешь импровизацию, научишься взаимодействовать с аудиторией и составишь план мероприятия с таймингом. В финале выступишь перед зрителями по собственному сценарному плану и…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3884</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="7d911528-5612-af19-a288-62b47036b086" available="true">
+        <name>Курсы публичных выступлений</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/public-speaking-prof</url>
+        <price>76500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/2b53334efa73df69433449946ac913ef.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись свободно держаться и импровизировать перед публикой: за 14 недель поработаешь над голосом и дикцией, выступишь с собственной речью и начнёшь использовать пластику тела и навыки актёрского мастерства для более выразительной подачи. Формат: офлайн и онлайн. Срок обучения: 14 недель. Академических часов: 71.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 14 недель. Академических часов: 71. Научись свободно держаться и импровизировать перед публикой: за 14 недель поработаешь над голосом и дикцией, выступишь с собственной речью и начнёшь использовать пластику…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Академические часы">71</param>
+        <param name="Срок обучения">14 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">6375</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="15" available="true">
+        <name>Курсы техники речи</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/speech</url>
+        <price>22700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/cf5540db7886a710bba3e788dfbe6bd3.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 3 недели поработаешь с дикцией, дыханием и произношением, попробуешь менять интонацию, громкость и темп речи. Ты узнаешь, как использовать паузы и жесты, чтобы делать свою речь выразительнее и выделять главное. Формат: офлайн и онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 3 недели. За 3 недели поработаешь с дикцией, дыханием и произношением, попробуешь менять интонацию, громкость и темп речи. Ты узнаешь, как использовать паузы и жесты, чтобы делать свою речь выразительнее и…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3784</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="62" available="true">
+        <name>Курсы ораторского мастерства</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/speech-art</url>
+        <price>68800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/afa5d32bc802269dc99df045dfc352c4.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись говорить так, чтобы тебя слушали: за 8 недель ты поработаешь с голосом, дыханием и дикцией, научишься строить речь, убедительно отстаивать свою позицию и удерживать внимание слушателей. Формат: офлайн и онлайн. Срок обучения: 8 недель. Академических часов: 40.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 8 недель. Академических часов: 40. Научись говорить так, чтобы тебя слушали: за 8 недель ты поработаешь с голосом, дыханием и дикцией, научишься строить речь, убедительно отстаивать свою позицию и удерживать…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Академические часы">40</param>
+        <param name="Срок обучения">8 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5734</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="96" available="true">
+        <name>Курсы риторики</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/speech-art-2</url>
+        <price>22700</price>
+        <oldprice>37900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/359d503cabe3e7aa076635ef9d39ec23.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>На второй ступени курсов ораторского мастерства вы освоите навык аргументации и подготовки речи в сжатые сроки. Станете убедительным и уверенным спикером, сможете умело взаимодействовать с аудиторией. Формат: офлайн и онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 3 недели. На второй ступени курсов ораторского мастерства вы освоите навык аргументации и подготовки речи в сжатые сроки. Станете убедительным и уверенным спикером, сможете умело взаимодействовать с аудиторией</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="26" available="true">
+        <name>Курсы искусства речи</name>
+        <url>https://lipetsk.videoforme.ru/actors_school/speech2</url>
+        <price>22700</price>
+        <oldprice>37900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/39e038637a53b7540d03d324b947ff1b.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Третья ступень курсов ораторского мастерства наполнена практикой. Вы прокачаете свою речь и уверенность в себе, станете выступать интересно и убедительно, начнете наслаждаться выступлением. Формат: офлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн. Срок обучения: 3 недели. Третья ступень курсов ораторского мастерства наполнена практикой. Вы прокачаете свою речь и уверенность в себе, станете выступать интересно и убедительно, начнете наслаждаться выступлением</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="91fb9051-eafb-86ea-30f6-632dca16d90b" available="true">
+        <name>Профессия Менеджер бизнес-процессов</name>
+        <url>https://lipetsk.videoforme.ru/business_school/business-process-manager-prof</url>
+        <price>40900</price>
+        <oldprice>68200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/cae7d4683b4ba651caa7d66972b86e89.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Помогайте компаниям зарабатывать больше с помощью оптимизации бизнес-процессов и начните карьеру в сфере управления и бизнеса. Формат: онлайн. Срок обучения: 19 недель. Академических часов: 70.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 19 недель. Академических часов: 70. Помогайте компаниям зарабатывать больше с помощью оптимизации бизнес-процессов и начните карьеру в сфере управления и бизнеса</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">70</param>
+        <param name="Срок обучения">19 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4600</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="dd0b3da8-d739-8d6c-1566-65fabfc24a29" available="true">
+        <name>Профессия Руководитель отдела продаж</name>
+        <url>https://lipetsk.videoforme.ru/business_school/head-of-sales-prof</url>
+        <price>36400</price>
+        <oldprice>60700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/04/873611aafef40cb15689ae4926e10d3e.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Увеличьте процент крупных закрытых сделок и постройте успешную карьеру руководителя отдела продаж. Формат: онлайн. Срок обучения: 14 недель. Академических часов: 55.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 14 недель. Академических часов: 55. Увеличьте процент крупных закрытых сделок и постройте успешную карьеру руководителя отдела продаж</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">55</param>
+        <param name="Срок обучения">14 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4100</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="8481b0c6-2444-218b-17a7-651e9b13fb17" available="true">
+        <name>Профессия Менеджер маркетплейсов</name>
+        <url>https://lipetsk.videoforme.ru/business_school/marketplace-prof</url>
+        <price>37900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/201ff6b6659f804991cd1932e441d49b.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись работать с товарами на Wildberries и Ozon — оценивать спрос, готовить карточки и поставки, рассчитывать цены и разбираться в продвижении. За 12 недель ты поработаешь с задачами и подготовишь самопрезентацию для поиска работы. Формат: онлайн. Срок обучения: 12 недель. Академических часов: 64.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 12 недель. Академических часов: 64. Научись работать с товарами на Wildberries и Ozon — оценивать спрос, готовить карточки и поставки, рассчитывать цены и разбираться в продвижении. За 12 недель ты поработаешь с…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">64</param>
+        <param name="Срок обучения">12 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3159</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="c42ff828-4dc9-2905-cbd3-65afa5cd2561" available="true">
+        <name>Профессия Менеджер по персоналу</name>
+        <url>https://lipetsk.videoforme.ru/business_school/personnel-manager-courses</url>
+        <price>30900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/db79e395e7b5c9d398482d5b55562b3f.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись искать специалиста и правильно оформлять его в компанию. За 13 недель составишь вакансию, подготовишь собеседование и план адаптации, а затем отработаешь приём, отпуск, перевод и увольнение сотрудников на учебных примерах. Формат: онлайн. Срок обучения: 13 недель. Академических часов: 53.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 13 недель. Академических часов: 53. Научись искать специалиста и правильно оформлять его в компанию. За 13 недель составишь вакансию, подготовишь собеседование и план адаптации, а затем отработаешь приём, отпуск…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">53</param>
+        <param name="Срок обучения">13 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2575</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="daaa0ecb-75a0-70ea-0ccf-61a09a2abc1a" available="true">
+        <name>Профессия Менеджер по продажам</name>
+        <url>https://lipetsk.videoforme.ru/business_school/sales-manager</url>
+        <price>23400</price>
+        <oldprice>39000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/28eb991470cd638c4da097fa33986083.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы освоите техники продаж, узнаете, как увеличить средний чек, и научитесь работать с возражениями. Сможете успешно выполнять план, выстраивать воронку продаж и работать с самыми сложными клиентами. Формат: онлайн. Срок обучения: 5 недель. Академических часов: 20.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Академических часов: 20. Вы освоите техники продаж, узнаете, как увеличить средний чек, и научитесь работать с возражениями. Сможете успешно выполнять план, выстраивать воронку продаж и работать с самыми…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">20</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3900</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="d7a73542-47a4-8a5a-2963-63159a72ee7b" available="true">
+        <name>Курсы управления бизнес-процессами</name>
+        <url>https://lipetsk.videoforme.ru/business_school/business-process-courses</url>
+        <price>31000</price>
+        <oldprice>51700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/ce9ada17f90384c0ef702775b5bd99ef.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Во время обучения на курсе управления и автоматизации бизнес-процессов вы разработаете систему оценки эффективности, определите риски и пути их преодоления. Создадите кейс автоматизации бизнес-процесса для конкретной компании. Формат: онлайн. Срок обучения: 7 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 7 недель. Во время обучения на курсе управления и автоматизации бизнес-процессов вы разработаете систему оценки эффективности, определите риски и пути их преодоления. Создадите кейс автоматизации бизнес-процесса для…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">7 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3500</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="a415874b-e6dd-76a0-4cbf-65a7deef6eec" available="true">
+        <name>Курсы кадрового делопроизводства</name>
+        <url>https://lipetsk.videoforme.ru/business_school/document-management</url>
+        <price>22500</price>
+        <oldprice>37500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/01/8ee21e65cc286a0f980d84c67a05b243.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь вести кадровый документооборот, оформлять и увольнять сотрудников, вести личные дела. Практические задания на курсе построены на реальных кейсах с учётом профессиональных стандартов работы. Формат: онлайн. Срок обучения: 8 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Научитесь вести кадровый документооборот, оформлять и увольнять сотрудников, вести личные дела. Практические задания на курсе построены на реальных кейсах с учётом профессиональных стандартов работы</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">8 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="5057cfee-b5ab-71a9-0ab2-661fc6b0303a" available="true">
+        <name>Курсы менеджера по работе с Авито</name>
+        <url>https://lipetsk.videoforme.ru/business_school/kursy-menedzhera-avito</url>
+        <price>19900</price>
+        <oldprice>33200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/05/fc3b7f7203bb8893615b4f1d0d7cb665.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Начните зарабатывать на самой популярной площадке объявлений. Научитесь выстраивать работу с личным кабинетом Авито с нуля и организовывать поток продаж с помощью инструментов продвижения. Формат: онлайн. Срок обучения: 6 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Начните зарабатывать на самой популярной площадке объявлений. Научитесь выстраивать работу с личным кабинетом Авито с нуля и организовывать поток продаж с помощью инструментов продвижения</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3400</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="3f75fba8-ae2a-81c7-e2c6-6528050a8088" available="true">
+        <name>Курсы по заработку на Ozon и Wildberries для предпринимателей</name>
+        <url>https://lipetsk.videoforme.ru/business_school/marketplace-courses</url>
+        <price>42100</price>
+        <oldprice>70200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/11/f6addd78a5c5641a09a4d9355534f69c.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь вести торговлю на площадке, заполнять карточки товаров, работать с ассортиментом и анализировать продажи на Wb и Ozon. Научим работать с документацией и важными метриками для маркетплейсов. Формат: онлайн. Срок обучения: 7 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 7 недель. Научитесь вести торговлю на площадке, заполнять карточки товаров, работать с ассортиментом и анализировать продажи на Wb и Ozon. Научим работать с документацией и важными метриками для маркетплейсов</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">7 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">9</param>
+      </offer>
+      <offer id="b4672760-67d9-2ab9-dfaa-651d48e424c2" available="true">
+        <name>Курсы менеджера Ozon</name>
+        <url>https://lipetsk.videoforme.ru/business_school/menedzher-ozon</url>
+        <price>27900</price>
+        <oldprice>46500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/10/eabbae7f9d5b4e59a3e50f78e2989685.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс для тех, кто хочет освоить востребованные навыки и зарабатывать на Ozon — удаленно, системно, с понятным результатом. За 1,5 месяца изучите все: от дизайна карточек и документации до поиска продавца для долгосрочного сотрудничества. Формат: онлайн. Срок обучения: 6 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Практический курс для тех, кто хочет освоить востребованные навыки и зарабатывать на Ozon — удаленно, системно, с понятным результатом. За 1,5 месяца изучите все: от дизайна карточек и документации до поиска…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="495d1cc2-5287-0c2f-a7da-651d45da6638" available="true">
+        <name>Курсы менеджера Wildberries</name>
+        <url>https://lipetsk.videoforme.ru/business_school/menedzher-wildberries</url>
+        <price>27900</price>
+        <oldprice>46500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2023/10/e25542815e14269b42b57469d9fb6bed.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Курс для тех, кто хочет освоить ключевые навыки менеджера Wildberries и уверенно работать с одним из крупнейших маркетплейсов России. Вы научитесь уверенно вести все процессы: от аналитики и карточек до продаж и отчетов. Формат: онлайн. Срок обучения: 6 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Курс для тех, кто хочет освоить ключевые навыки менеджера Wildberries и уверенно работать с одним из крупнейших маркетплейсов России. Вы научитесь уверенно вести все процессы: от аналитики и карточек до…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="785a85fb-333e-c982-9964-638ddbd1435a" available="true">
+        <name>Курсы MS Office</name>
+        <url>https://lipetsk.videoforme.ru/business_school/ms-office-prof</url>
+        <price>22600</price>
+        <oldprice>37700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/45cde2df0973a2cc9fbd1e511b1347bf.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы с нуля сможете создавать таблицы в Excel, сортировать и анализировать данные, а также составлять презентации для начальства в PowerPoint. Повысите скорость и эффективность работы на 90%. Формат: онлайн. Срок обучения: 6 недель. Академических часов: 22.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Академических часов: 22. Вы с нуля сможете создавать таблицы в Excel, сортировать и анализировать данные, а также составлять презентации для начальства в PowerPoint. Повысите скорость и эффективность работы…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">22</param>
+        <param name="Срок обучения">6 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="c09e1f02-2f6f-37c0-664f-66263c4586f2" available="true">
+        <name>Курсы риелтора</name>
+        <url>https://lipetsk.videoforme.ru/business_school/realtor-courses</url>
+        <price>22500</price>
+        <oldprice>37500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/03/0cf799c2262f2aca36765df8ed721bd5.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь подбирать недвижимость под запрос клиентов, сопровождать все этапы сделки и составлять документы. Сможете стать экспертом на рынке и успешно заключать сделки с разными видами недвижимости. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Вы научитесь подбирать недвижимость под запрос клиентов, сопровождать все этапы сделки и составлять документы. Сможете стать экспертом на рынке и успешно заключать сделки с разными видами недвижимости</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="ecabcca9-4534-ddef-683a-5e749dd12575" available="true">
+        <name>Курсы подбора персонала</name>
+        <url>https://lipetsk.videoforme.ru/business_school/resources-manager-course</url>
+        <price>14900</price>
+        <oldprice>24900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/01/4140c1b3afd5dd7a37097ee64a955f6d.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Курс для тех, кто давно хочет изучить нюансы работы с персоналом, но не знает, с чего начать. На курсе вы получите все навыки, необходимые для успешной работы HR-специалиста. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Курс для тех, кто давно хочет изучить нюансы работы с персоналом, но не знает, с чего начать. На курсе вы получите все навыки, необходимые для успешной работы HR-специалиста</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">5000</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="6ba52085-08d9-c80f-2dcd-62fa67dd3867" available="true">
+        <name>Курсы управляющего рестораном</name>
+        <url>https://lipetsk.videoforme.ru/business_school/restaurant-management-courses</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/01/257e97c9d3b1bea821ab428ec35f6e04.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научитесь организовывать эффективную работу ресторана, собирать сильную команду и начните карьеру в ресторанном бизнесе. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. Научитесь организовывать эффективную работу ресторана, собирать сильную команду и начните карьеру в ресторанном бизнесе</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="16920a95-1ba6-2ad0-d5cc-61a0996a9841" available="true">
+        <name>Курсы продаж для начинающих</name>
+        <url>https://lipetsk.videoforme.ru/business_school/sales-beginner</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/ffe2dc92686692cd1c58780a5dbfaa30.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>На курсах обучения продажам с нуля научитесь грамотно устанавливать первый контакт с клиентом, проводить презентацию продукта и успешно завершать сделки. Освойте продажи для начинающих: технику ведения переговоров, правила грамотного завершения сделки. Формат: онлайн. Срок обучения: 2 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 2 недели. На курсах обучения продажам с нуля научитесь грамотно устанавливать первый контакт с клиентом, проводить презентацию продукта и успешно завершать сделки. Освойте продажи для начинающих: технику ведения…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="1bb96212-bc8b-5b88-a06e-61a099bbb8c1" available="true">
+        <name>Курсы техник продаж</name>
+        <url>https://lipetsk.videoforme.ru/business_school/sales-beginner-2</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2021/12/e505e42b4de050a194e92d57d34adfc2.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись использовать актуальные техники продаж и увеличения среднего чека, а также работать со сложными клиентами. Формат: онлайн. Срок обучения: 2 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 2 недели. Научись использовать актуальные техники продаж и увеличения среднего чека, а также работать со сложными клиентами</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="cc32ffe8-67ac-4676-7ef0-65faab9cdb5b" available="true">
+        <name>Курсы управления отделом продаж</name>
+        <url>https://lipetsk.videoforme.ru/business_school/sales-management-courses</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/04/82855daaa0ca16213bd15d37c52158c2.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс, на котором вы научитесь выстраивать работу команды, анализировать результаты работы и повышать показатели эффективности работы отдела продаж. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Практический курс, на котором вы научитесь выстраивать работу команды, анализировать результаты работы и повышать показатели эффективности работы отдела продаж.</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="df39076b-b488-3a17-368a-633ef8df2e97" available="true">
+        <name>Курсы диспетчера-логиста</name>
+        <url>https://lipetsk.videoforme.ru/business_school/transport-logistics</url>
+        <price>24900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/127e5f3a1fbd58b4fee0d37b68aa5373.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 5 недель научишься выбирать транспорт, рассчитывать стоимость доставки, планировать маршрут и выстраивать коммуникацию с водителем и экспедитором. Подготовишь информацию о грузе и заполнишь документы для перевозки на учебных примерах. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. За 5 недель научишься выбирать транспорт, рассчитывать стоимость доставки, планировать маршрут и выстраивать коммуникацию с водителем и экспедитором. Подготовишь информацию о грузе и заполнишь документы для…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4150</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="242708ba-0416-3993-7080-6316fa550860" available="true">
+        <name>Профессия Фотограф-ретушер от нуля до профи</name>
+        <url>https://lipetsk.videoforme.ru/photoschool/foto-prof</url>
+        <price>49900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/b896ef0b41a53c185bcbe616ee827c01.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись снимать, обрабатывать и доводить кадры до идеала. За 12 недель ты пройдёшь путь от настроек камеры и съёмок до обработки в Lightroom и Photoshop и ретуши — и поймёшь, какая часть работы фотографа тебе ближе. Начать можно с нуля: всему, что нужно, научишься на маршруте. Формат: офлайн и онлайн. Срок обучения: 12 недель. Академических часов: 55.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 12 недель. Академических часов: 55. Научись снимать, обрабатывать и доводить кадры до идеала. За 12 недель ты пройдёшь путь от настроек камеры и съёмок до обработки в Lightroom и Photoshop и ретуши — и…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Академические часы">55</param>
+        <param name="Срок обучения">12 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4159</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="41285970-26b6-da96-fc33-6316fa061abd" available="true">
+        <name>Профессия Фотограф-видеограф</name>
+        <url>https://lipetsk.videoforme.ru/photoschool/video-foto-prof</url>
+        <price>54400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/95f229ab9609fe9ecfa59c9892901e27.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись снимать и обрабатывать фотографии, создавать и монтировать видео. За 12 недель ты разберёшься с камерой и светом, попробуешь ретушь и анимацию и подготовишь разноплановые работы для первого портфолио. Формат: офлайн и онлайн. Срок обучения: 12 недель. Академических часов: 107.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 12 недель. Академических часов: 107. Научись снимать и обрабатывать фотографии, создавать и монтировать видео. За 12 недель ты разберёшься с камерой и светом, попробуешь ретушь и анимацию и подготовишь…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Академические часы">107</param>
+        <param name="Срок обучения">12 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4534</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="d31c0ba9-ec2e-3724-cc5e-6316facceeda" available="true">
+        <name>Курсы фотографии для начинающих</name>
+        <url>https://lipetsk.videoforme.ru/photoschool/photographer</url>
+        <price>13800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/4b8d8c8f50ce7ddfe845cbd69976e4ba.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 2 недели научишься выбирать настройки камеры, работать со светом и композицией. Попробуешь снимать статичные и движущиеся объекты, сделаешь более 15 фотографий и создашь собственный городской фотопроект. Формат: офлайн и онлайн. Срок обучения: 2 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 2 недели. За 2 недели научишься выбирать настройки камеры, работать со светом и композицией. Попробуешь снимать статичные и движущиеся объекты, сделаешь более 15 фотографий и создашь собственный городской…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">2 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4600</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="2" available="true">
+        <name>Курсы профессиональной фотографии</name>
+        <url>https://lipetsk.videoforme.ru/photoschool/photographer-advanced3</url>
+        <price>16200</price>
+        <oldprice>27000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/b87d31b4abccdf7eafaccdcf71177ff2.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь проводить студийные и стилизованные съемки, работать с любым освещением и моделями. Соберете &gt;10 работ для портфолио и сможете организовывать профессиональные фотосессии в студиях. Формат: офлайн и онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 3 недели. Вы научитесь проводить студийные и стилизованные съемки, работать с любым освещением и моделями. Соберете &gt;10 работ для портфолио и сможете организовывать профессиональные фотосессии в студиях</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2700</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="10" available="true">
+        <name>Курсы обработки фотографии</name>
+        <url>https://lipetsk.videoforme.ru/photoschool/photoshop</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/72e76b19e3060190106b8c767de383e0.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Практический курс, на котором вы обучитесь работе в Photoshop и Lightroom. Узнаете, как создать пресеты для быстрой обработки фотографий, и использовать ретушь для создания профессиональных снимков. Формат: офлайн и онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 3 недели. Практический курс, на котором вы обучитесь работе в Photoshop и Lightroom. Узнаете, как создать пресеты для быстрой обработки фотографий, и использовать ретушь для создания профессиональных снимков</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="75" available="true">
+        <name>Курсы профессиональной ретуши</name>
+        <url>https://lipetsk.videoforme.ru/photoschool/photoshop-advance</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/11/bc09f636ffd1793093f2b88606704815.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы изучите техники глубокой ретуши, научитесь обрабатывать фотографий качественно и быстро. За 3 недели обучения создадите &gt;5 работ для портфолио: портретная фотография, бьюти ретушь и ретушь для рекламных агентств. Формат: офлайн и онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 3 недели. Вы изучите техники глубокой ретуши, научитесь обрабатывать фотографий качественно и быстро. За 3 недели обучения создадите &gt;5 работ для портфолио: портретная фотография, бьюти ретушь и ретушь для…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="8c8cf132-3538-913e-3698-6148858e02fd" available="true">
+        <name>Профессия Режиссер</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/director-prof</url>
+        <price>29300</price>
+        <oldprice>48900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/bb2aec43d47eb97567dbd732cc710e2c.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы пройдете все этапы создания кинопроекта: от идеи, питчинга и работы над сценарием до подбора актеров и постпродакшена. На курсе вы напишите свой первый сценарий, а также смонтируете трейлер в Adobe Premiere Pro. Формат: онлайн. Срок обучения: 13 недель. Академических часов: 52.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 13 недель. Академических часов: 52. Вы пройдете все этапы создания кинопроекта: от идеи, питчинга и работы над сценарием до подбора актеров и постпродакшена. На курсе вы напишите свой первый сценарий, а также…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">52</param>
+        <param name="Срок обучения">13 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4900</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="4f50c6a3-c86a-bc70-2b91-636cd18a9b67" available="true">
+        <name>Профессия Актер дубляжа</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/dubbing-actor-prof</url>
+        <price>36300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/26101e6bf8dfde23ad95b004a302c28e.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Научись озвучивать героев фильмов и мультфильмов, записывать аудиокниги и подкасты. За 10 недель отточишь дикцию и интонацию, потренируешься подбирать голос под персонажа и попадать репликой в движение губ. Формат: онлайн. Срок обучения: 10 недель. Академических часов: 53.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 10 недель. Академических часов: 53. Научись озвучивать героев фильмов и мультфильмов, записывать аудиокниги и подкасты. За 10 недель отточишь дикцию и интонацию, потренируешься подбирать голос под персонажа и попадать…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">53</param>
+        <param name="Срок обучения">10 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3025</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="32930b7e-35cb-85ce-28a3-6384adcab21d" available="true">
+        <name>Профессия Организатор мероприятий</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/event-organizer-prof</url>
+        <price>22700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/abd865c78f98ea07230d51225c00a236.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Подготовься к своему первому мероприятию: за 10 недель ты потренируешься работать с гостями, придумаешь программу праздника и научишься координировать весь процесс его организации — от концепции и бюджета до подрядчиков и оценки результата. Формат: офлайн и онлайн. Срок обучения: 10 недель. Академических часов: 46.</description>
+        <shortDescription>Формат: офлайн и онлайн. Срок обучения: 10 недель. Академических часов: 46. Подготовься к своему первому мероприятию: за 10 недель ты потренируешься работать с гостями, придумаешь программу праздника и научишься координировать весь процесс его…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">офлайн и онлайн</param>
+        <param name="Академические часы">46</param>
+        <param name="Срок обучения">10 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">1892</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="5536d5e8-3339-e5ed-930d-63a2d5a9feba" available="true">
+        <name>Профессия Видеограф от нуля до профи</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/videograf-prof</url>
+        <price>42700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/f9721f6a9c359ba391e869070a923153.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Придумывай, снимай и монтируй ролики для себя и для брендов. За 15 недель научишься готовить съёмку, работать с камерой, монтировать видео в Premiere Pro и добавлять графику в After Effects. Снимешь учебный ролик и составишь план съёмочного проекта — от идеи до задания на монтаж. Формат: онлайн. Срок обучения: 15 недель. Академических часов: 65.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 15 недель. Академических часов: 65. Придумывай, снимай и монтируй ролики для себя и для брендов. За 15 недель научишься готовить съёмку, работать с камерой, монтировать видео в Premiere Pro и добавлять графику в After…</shortDescription>
+        <param name="Тип">Профессия</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Академические часы">65</param>
+        <param name="Срок обучения">15 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3559</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
+      </offer>
+      <offer id="b3d788b4-6984-021e-401e-613fbbb51b9c" available="true">
+        <name>Курсы режиссуры</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/director</url>
+        <price>19600</price>
+        <oldprice>32700</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/c5aeb4e17bea68401d6daf37eb1d94f9.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>На курсе вы пройдете все этапы работы над авторским фильмом: от замысла и работы над сценарием до подбора актеров, монтажа и постпродакшена. На практике создадите сценарий и черновой монтаж проекта. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. На курсе вы пройдете все этапы работы над авторским фильмом: от замысла и работы над сценарием до подбора актеров, монтажа и постпродакшена. На практике создадите сценарий и черновой монтаж проекта</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="4798a08b-2922-2829-c1b5-629f23890ce8" available="true">
+        <name>Курсы актерского дубляжа и озвучивания</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/dubbing-courses</url>
+        <price>13900</price>
+        <oldprice>23200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/929b7f13c01a291a370a38fc81596ad5.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Освоите базовые навыки озвучивания и сможете выбрать более чем из 10 профессий. Научим правильному дыханию, интонации и технике подачи голоса, попрактикуемся в озвучивании аудиокниги и трейлера. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Освоите базовые навыки озвучивания и сможете выбрать более чем из 10 профессий. Научим правильному дыханию, интонации и технике подачи голоса, попрактикуемся в озвучивании аудиокниги и трейлера</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="174abba5-9815-5337-c7cb-6298858ae331" available="true">
+        <name>Курсы ивент-менеджера</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/event-organizer</url>
+        <price>23300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/ea42fa6ec8f45471d09350f9eab7a642.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 5 недель ты научишься разрабатывать концепцию мероприятия, считать смету, искать команду и площадку. Составишь сценарий с таймингом, план работ и медиаплан. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. За 5 недель ты научишься разрабатывать концепцию мероприятия, считать смету, искать команду и площадку. Составишь сценарий с таймингом, план работ и медиаплан.</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3884</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="44" available="true">
+        <name>Курсы сценаристов</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/screenwriter</url>
+        <price>14300</price>
+        <oldprice>23900</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2024/06/149923deec8c43829e313bb2b2344a82.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>Вы научитесь создавать сценарии, писать синопсис, поэпизодник и рецензировать фильмы. Узнаете о продвижении своего творчества и научитесь взаимодействовать с участниками видеопродакшена. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. Вы научитесь создавать сценарии, писать синопсис, поэпизодник и рецензировать фильмы. Узнаете о продвижении своего творчества и научитесь взаимодействовать с участниками видеопродакшена</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4800</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="8c3cc9d7-3874-a80b-ab85-60549bc0458a" available="true">
+        <name>Курсы дикторов и создания подкастов</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/speaker</url>
+        <price>19800</price>
+        <oldprice>33000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2022/12/9ce55baf6e6cd834ac50966a0bc161a2.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>На курсе вы запустите свой подкаст, узнаете, как сделать проект заметным для слушателей, как продвигать и монетизировать его. Вы освоите технические навыки и начнете получать прибыль со своего проекта. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. На курсе вы запустите свой подкаст, узнаете, как сделать проект заметным для слушателей, как продвигать и монетизировать его. Вы освоите технические навыки и начнете получать прибыль со своего проекта</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3300</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="a2aa9854-5ab7-4279-c769-601ac52be309" available="true">
+        <name>Курсы по мобильной видеосъемке</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/video-editing</url>
+        <price>13900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/81b24e27aaf1143cb6d6aed555e6650c.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 3 недели ты научишься выбирать ракурсы, работать со светом, чередовать общие и крупные планы — и попробуешь эти приёмы на практике при съёмке на смартфон. Отберёшь удачные кадры и смонтируешь из них 30-секундный ролик с музыкой и цветокоррекцией. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. За 3 недели ты научишься выбирать ракурсы, работать со светом, чередовать общие и крупные планы — и попробуешь эти приёмы на практике при съёмке на смартфон. Отберёшь удачные кадры и смонтируешь из них…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">3 недели</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4634</param>
+        <param name="Срок рассрочки" unit="мес">3</param>
+      </offer>
+      <offer id="9087eb4c-f29b-7bd6-1cc9-605350af603b" available="true">
+        <name>Курсы видеосъёмки и монтажа</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/videograf</url>
+        <price>25500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/2d4d1ace781ad2f84d127b3f90fa9ea9.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>За 5 недель научишься настраивать камеру, работать со светом и композицией и записывать звук. Попробуешь разные приёмы съёмки, а затем смонтируешь отснятый материал в Adobe Premiere Pro. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. За 5 недель научишься настраивать камеру, работать со светом и композицией и записывать звук. Попробуешь разные приёмы съёмки, а затем смонтируешь отснятый материал в Adobe Premiere Pro.</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4250</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+      <offer id="8de30aab-112e-2261-56cf-610d5167bbdb" available="true">
+        <name>Курсы писательского мастерства</name>
+        <url>https://lipetsk.videoforme.ru/tvschool/writer-course</url>
+        <price>22400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/efae39b53dd98701c2e3412bfe99d32d.jpg</picture>
+        <vendor>МШП</vendor>
+        <description>На курсе ты попробуешь создавать сюжеты и персонажей в разных литературных жанрах, поработаешь над диалогами, монологами и эссе, узнаешь, как продвигать своё творчество, и составишь план работы над своим произведением. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. На курсе ты попробуешь создавать сюжеты и персонажей в разных литературных жанрах, поработаешь над диалогами, монологами и эссе, узнаешь, как продвигать своё творчество, и составишь план работы над своим…</shortDescription>
+        <param name="Тип">Курс</param>
+        <param name="Формат обучения">онлайн</param>
+        <param name="Срок обучения">5 недель</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3734</param>
+        <param name="Срок рассрочки" unit="мес">6</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

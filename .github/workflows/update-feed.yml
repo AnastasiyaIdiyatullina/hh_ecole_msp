@@ -40,12 +40,16 @@ jobs:
         if: "!cancelled()"
         run: python make_feed.py almaty.ecole.kz docs
 
+      - name: Пересобрать фид МШП Липецк
+        if: "!cancelled()"
+        run: python make_feed_mshp.py lipetsk.videoforme.ru docs
+
       - name: Закоммитить, если цены изменились
         if: "!cancelled()"
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add docs/feed.xml docs/feed_ecole.xml docs/feed_ecole_kz.xml docs/feed_ecole_kz.xlsx docs/feed_ecole_kz_meta.xml docs/img_ecole_kz docs/feed_almaty_ecole_kz.xml docs/feed_almaty_ecole_kz.xlsx docs/feed_almaty_ecole_kz_meta.xml docs/img_almaty_ecole_kz
+          git add docs/feed.xml docs/feed_ecole.xml docs/feed_ecole_kz.xml docs/feed_ecole_kz.xlsx docs/feed_ecole_kz_meta.xml docs/img_ecole_kz docs/feed_almaty_ecole_kz.xml docs/feed_almaty_ecole_kz.xlsx docs/feed_almaty_ecole_kz_meta.xml docs/img_almaty_ecole_kz docs/feed_lipetsk_videoforme_ru.xml docs/feed_lipetsk_videoforme_ru.xlsx
           if git diff --cached --quiet; then
             echo "Изменений нет"
           else
