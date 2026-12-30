@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30T06:42:17+00:00">
+<yml_catalog date="2026-12-30T19:40:59+00:00">
   <shop>
     <name>МШП</name>
     <company>Международная школа профессий</company>
@@ -856,52 +856,49 @@
         <name>Профессия Специалист Excel</name>
         <url>https://lipetsk.videoforme.ru/computer-programming-school/excel-specialist-prof</url>
         <price>34300</price>
-        <oldprice>57200</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://lipetsk.videoforme.ru/files/2022/10/74ea9a1272779efe438e1a9e652c7465.jpg</picture>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/6a7facf557dc459ca3c72900b08a950c.jpg</picture>
         <vendor>МШП</vendor>
-        <description>Станьте мастером MS Excel: с нуля начните создавать сводные таблицы, делать понятные визуализации, создавать макросы и сценарии для ускорения рабочих процессов. Начните программировать Excel под себя. Формат: онлайн. Срок обучения: 8 недель. Академических часов: 42.</description>
-        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Академических часов: 42. Станьте мастером MS Excel: с нуля начните создавать сводные таблицы, делать понятные визуализации, создавать макросы и сценарии для ускорения рабочих процессов. Начните…</shortDescription>
+        <description>Научись работать с таблицами, считать по формулам и готовить отчёты для бизнеса. За 8 недель соберёшь сводную таблицу и дашборд, объединишь данные из нескольких файлов и научишь Excel выполнять повторяющиеся действия за тебя. Формат: онлайн. Срок обучения: 8 недель. Академических часов: 42.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 8 недель. Академических часов: 42. Научись работать с таблицами, считать по формулам и готовить отчёты для бизнеса. За 8 недель соберёшь сводную таблицу и дашборд, объединишь данные из нескольких файлов и научишь…</shortDescription>
         <param name="Тип">Профессия</param>
         <param name="Формат обучения">онлайн</param>
         <param name="Академические часы">42</param>
         <param name="Срок обучения">8 недель</param>
-        <param name="Платёж в рассрочку" unit="₽/мес">3900</param>
-        <param name="Срок рассрочки" unit="мес">9</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">2859</param>
+        <param name="Срок рассрочки" unit="мес">12</param>
       </offer>
       <offer id="37b540de-c4f4-5ea1-dc34-632dc9c1bd11" available="true">
         <name>Курсы Excel для начинающих</name>
         <url>https://lipetsk.videoforme.ru/computer-programming-school/excel-courses</url>
         <price>13900</price>
-        <oldprice>23200</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://lipetsk.videoforme.ru/files/2021/11/12bf093d4844f4e759dce9301f2e68fa.jpg</picture>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/5a1124b03cae5abd642e3b63da02f7da.jpg</picture>
         <vendor>МШП</vendor>
-        <description>За 6 занятий вы научитесь упорядочивать данные, использовать формулы, собирать сводные отчеты и визуализировать результаты — и пройдете путь от базовых инструментов Excel до итогового дашборда. Формат: онлайн. Срок обучения: 3 недели.</description>
-        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. За 6 занятий вы научитесь упорядочивать данные, использовать формулы, собирать сводные отчеты и визуализировать результаты — и пройдете путь от базовых инструментов Excel до итогового дашборда</shortDescription>
+        <description>За 3 недели разберёшься с формулами, функциями и сводными таблицами. Сможешь рассчитывать сроки, находить повторы и показывать результат на диаграммах, а в конце соберёшь дашборд. Формат: онлайн. Срок обучения: 3 недели.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 3 недели. За 3 недели разберёшься с формулами, функциями и сводными таблицами. Сможешь рассчитывать сроки, находить повторы и показывать результат на диаграммах, а в конце соберёшь дашборд.</shortDescription>
         <param name="Тип">Курс</param>
         <param name="Формат обучения">онлайн</param>
         <param name="Срок обучения">3 недели</param>
-        <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">4634</param>
         <param name="Срок рассрочки" unit="мес">3</param>
       </offer>
       <offer id="410b0f25-cb99-80f8-4a0d-632dca8ccca6" available="true">
         <name>Курсы Excel: продвинутый уровень</name>
         <url>https://lipetsk.videoforme.ru/computer-programming-school/excel-pro-courses</url>
         <price>23900</price>
-        <oldprice>39900</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://lipetsk.videoforme.ru/files/2022/09/0876fad22ec3001d1cb5e06389204039.jpg</picture>
+        <picture>https://lipetsk.videoforme.ru/files/2026/12/7493149b3a20cd21613d3a767d9968b6.jpg</picture>
         <vendor>МШП</vendor>
-        <description>За 5 недель научитесь решать сложные задачи в Excel быстрее и освойте инструменты для автоматизации, обработки данных и построения сложных отчетов. Меньше ручных операций — больше готовой аналитики. Формат: онлайн. Срок обучения: 5 недель.</description>
-        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. За 5 недель научитесь решать сложные задачи в Excel быстрее и освойте инструменты для автоматизации, обработки данных и построения сложных отчетов. Меньше ручных операций — больше готовой аналитики</shortDescription>
+        <description>За 5 недель разберёшься со сложными формулами, Power Query и моделью данных. Сможешь объединять файлы, создавать свои функции и собирать дашборды, а в конце напишешь макрос. Формат: онлайн. Срок обучения: 5 недель.</description>
+        <shortDescription>Формат: онлайн. Срок обучения: 5 недель. За 5 недель разберёшься со сложными формулами, Power Query и моделью данных. Сможешь объединять файлы, создавать свои функции и собирать дашборды, а в конце напишешь макрос.</shortDescription>
         <param name="Тип">Курс</param>
         <param name="Формат обучения">онлайн</param>
         <param name="Срок обучения">5 недель</param>
-        <param name="Платёж в рассрочку" unit="₽/мес">4000</param>
+        <param name="Платёж в рассрочку" unit="₽/мес">3984</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="dee32937-139f-f3b6-6f30-5ea71cdf94ca" available="true">
