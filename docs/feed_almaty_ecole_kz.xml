@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-29T07:18:27+00:00">
+<yml_catalog date="2026-12-30T06:41:26+00:00">
   <shop>
     <name>Академия Эколь</name>
     <company>Академия красоты Эколь</company>
@@ -1012,7 +1012,7 @@
         <oldprice>495700</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
-        <picture>https://almaty.ecole.kz/files/2026/12/09722374177e1be5cc7227937d8ffd26.jpg</picture>
+        <picture>https://almaty.ecole.kz/files/2026/12/5787962907d8f64b187d8e0d5476e000.jpg</picture>
         <vendor>Академия Эколь</vendor>
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы разбираете работу с блондом и осветлением, техники градиента и рельефного окрашивания на манекенах, а после отрабатываете окрашивание на моделях под контролем преподавателя</description>
         <param name="Тип">Курс</param>
@@ -1043,7 +1043,7 @@
         <oldprice>613500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>6</categoryId>
-        <picture>https://almaty.ecole.kz/files/2026/12/21d4c3d44f0cbfd617b01ac3fc7c5a88.jpg</picture>
+        <picture>https://almaty.ecole.kz/files/2026/12/a4e3378426c599f822595e2866bdf2a4.jpg</picture>
         <vendor>Академия Эколь</vendor>
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь учат входить в профессию постепенно: сначала осваиваете базовые техники, затем тренируетесь на манекенах и моделях, и только после — работаете с клиентами</description>
         <param name="Тип">Курс</param>

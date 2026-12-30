@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28T11:11:31+03:00">
+<yml_catalog date="2026-12-30T06:42:17+00:00">
   <shop>
     <name>МШП</name>
     <company>Международная школа профессий</company>
@@ -2013,24 +2013,6 @@
         <param name="Формат обучения">онлайн</param>
         <param name="Срок обучения">6 недель</param>
         <param name="Платёж в рассрочку" unit="₽/мес">4700</param>
-        <param name="Срок рассрочки" unit="мес">6</param>
-      </offer>
-      <offer id="785a85fb-333e-c982-9964-638ddbd1435a" available="true">
-        <name>Курсы MS Office</name>
-        <url>https://lipetsk.videoforme.ru/business_school/ms-office-prof</url>
-        <price>22600</price>
-        <oldprice>37700</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>6</categoryId>
-        <picture>https://lipetsk.videoforme.ru/files/2022/12/45cde2df0973a2cc9fbd1e511b1347bf.jpg</picture>
-        <vendor>МШП</vendor>
-        <description>Вы с нуля сможете создавать таблицы в Excel, сортировать и анализировать данные, а также составлять презентации для начальства в PowerPoint. Повысите скорость и эффективность работы на 90%. Формат: онлайн. Срок обучения: 6 недель. Академических часов: 22.</description>
-        <shortDescription>Формат: онлайн. Срок обучения: 6 недель. Академических часов: 22. Вы с нуля сможете создавать таблицы в Excel, сортировать и анализировать данные, а также составлять презентации для начальства в PowerPoint. Повысите скорость и эффективность работы…</shortDescription>
-        <param name="Тип">Курс</param>
-        <param name="Формат обучения">онлайн</param>
-        <param name="Академические часы">22</param>
-        <param name="Срок обучения">6 недель</param>
-        <param name="Платёж в рассрочку" unit="₽/мес">3800</param>
         <param name="Срок рассрочки" unit="мес">6</param>
       </offer>
       <offer id="c09e1f02-2f6f-37c0-664f-66263c4586f2" available="true">
