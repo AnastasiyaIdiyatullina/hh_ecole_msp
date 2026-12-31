@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30T06:40:31+00:00">
+<yml_catalog date="2026-12-31T19:56:31+00:00">
   <shop>
     <name>Академия Эколь</name>
     <company>Академия красоты Эколь</company>
@@ -804,7 +804,7 @@
         <oldprice>429500</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>5</categoryId>
-        <picture>https://ecole.kz/files/2026/08/fa5c83f64d7d3cc71a871e52ce4dbcdb.jpg</picture>
+        <picture>https://ecole.kz/files/2026/12/cfea211f5ca593156b9041b28c5b88ce.jpg</picture>
         <vendor>Академия Эколь</vendor>
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь системный подход: сначала вы осваиваете техники макияжа — от естественного до свадебного и лифтинга — затем переходите к архитектуре, коррекции и окрашиванию бровей. Каждая техника отрабатывается на живых моделях под контролем преподавателя</description>
         <param name="Тип">Профессия</param>
@@ -820,7 +820,7 @@
         <oldprice>156400</oldprice>
         <currencyId>KZT</currencyId>
         <categoryId>5</categoryId>
-        <picture>https://ecole.kz/files/2026/05/17e479b1739eb0ddf85c814a82ee841b.jpg</picture>
+        <picture>https://ecole.kz/files/2026/12/6ba2c294a874a124ccf85ff395b287fc.jpg</picture>
         <vendor>Академия Эколь</vendor>
         <description>Сомневаетесь, что у вас получится? Это нормально. В Эколь мы разбираем все шаги с нуля: сначала изучаете теорию, затем отрабатываете техники на моделях, и только почувствовав уверенность, переходите к работе с реальными людьми</description>
         <param name="Тип">Курс</param>
